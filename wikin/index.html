@@ -73,7 +73,7 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
 <canvas id="scene" width="240" height="135"></canvas>
 <div id="ui">
 <div id="top">
- <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.2.1<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
+ <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.2.2<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
  <div id="cats"></div>
 </div>
 <section id="left">
@@ -130,8 +130,9 @@ const R=(c,x,y,w,h,col)=>{c.fillStyle=col;c.fillRect(x,y,w,h)};
 // open book on the lectern, sloped toward the witch: column 0 is her (low) side, rising one pixel every two columns
 const BX=147,deskY=c=>92-(c>>1);
 function inkLine(c,i,len,far,col){const k=18-i*4;R(c,BX+k,deskY(k)-(far?7:1)-len,far?1:2,len,col)} // line 0 at the top of her page
-const PCOL="#261008",PX0=66,PX1=174; // pentagram: a circle and star lying flat on the floor, seen in perspective
-const PENTA=(()=>{const cx=120,cy=121,rx=54,ry=13,m=new Map(),put=(x,y)=>{x=Math.round(x);y=Math.round(y);m.set(x+","+y,[x,y])};
+// pentagram scorched into the wall behind the witch: barely there until it flashes
+const PX0=94,PX1=148;let PSEEN=null;
+const PENTA=(()=>{const cx=121,cy=57,rx=26,ry=26,m=new Map(),put=(x,y)=>{x=Math.round(x);y=Math.round(y);m.set(x+","+y,[x,y])};
   for(let a=0;a<720;a++){const t=a*Math.PI/360;put(cx+rx*Math.cos(t),cy+ry*Math.sin(t))}
   const v=k=>{const t=(-90+72*k)*Math.PI/180;return [cx+rx*Math.cos(t),cy+ry*Math.sin(t)]};
   for(let k=0;k<5;k++){const [x0,y0]=v(k),[x1,y1]=v(k+2);for(let i=0;i<=240;i++){const x=x0+(x1-x0)*i/240,y=y0+(y1-y0)*i/240;put(x,y);put(x+1,y)}}
@@ -163,6 +164,7 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
   // wall planks
   for(let x=0;x<W;x+=12){R(g,x,0,12,FLOOR,x%24?"#3f2616":"#46291a");R(g,x,0,1,FLOOR,"#22130b");R(g,x+1,0,1,FLOOR,"#5a3822")}
   for(let i=0;i<260;i++){R(g,Math.floor(rnd()*W),Math.floor(rnd()*FLOOR),1+Math.floor(rnd()*2),1,"#2c1a0f")}
+  PENTA.forEach(([x,y])=>R(g,x,y,1,1,"rgba(18,4,0,.13)"));PSEEN=g.getImageData(0,0,W,H).data;
   // ceiling beams
   R(g,0,0,W,9,"#2a170c");R(g,0,9,W,2,"#170b05");for(let x=0;x<W;x+=40){R(g,x,0,4,9,"#1b0e06")}
   R(g,0,5,W,1,"#3a2214");
@@ -205,8 +207,11 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
   // lantern frame (light and flame are drawn live)
   R(g,LX-1,8,3,1,"#c8a040");R(g,LX,9,1,4,"#2a2a34");R(g,LX-1,12,3,1,"#2a2a34");R(g,LX-2,14,5,1,"#3a3a48");R(g,LX-3,15,7,1,"#2a2a34");
   R(g,LX-4,16,1,10,"#2a2a34");R(g,LX+4,16,1,10,"#2a2a34");R(g,LX-3,16,7,1,"#2a2a34");R(g,LX-3,25,7,1,"#2a2a34");R(g,LX-3,26,7,1,"#3a3a48");R(g,LX-2,27,5,1,"#2a2a34");
-  // pentagram painted on the boards, the cauldron standing in its middle
-  PENTA.forEach(([x,y])=>R(g,x,y,1,1,PCOL));
+  // rug in front of the hearth (clear of the fire), widening toward the viewer, fringed at both ends; the cat sits on its corner
+  for(let y=0;y<9;y++){const x0=80-y,x1=160+y;
+    for(let x=x0;x<=x1;x++){const e=y<1||y>7||x<x0+2||x>x1-2;R(g,x,125+y,1,1,e?"#ffd24a":(Math.floor((x-120)/(8+y*.2))+(y>>1))&1?"#7a2a1a":"#a8461e")}
+    if(y%2===0){R(g,x0-2,125+y,2,1,"#d8b878");R(g,x1+1,125+y,2,1,"#d8b878")}}
+  R(g,71,134,99,1,"#2e1b0e");
   // recipe book on a wooden lectern beside the cat, sloped toward the witch (low edge on her side)
   {const W="#8a5a2c",Wl="#b8803f",Wd="#573415",p=(x,y,w,h,c)=>R(g,x,y,w,h,c);
    p(148,118,21,1,"#24130a");p(149,115,19,3,W);p(149,115,19,1,Wl);p(149,117,19,1,Wd);p(152,112,13,3,W);p(152,112,13,1,Wl);p(163,113,2,2,Wd); // foot
@@ -221,12 +226,12 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
    for(let i=0;i<5;i++)inkLine(g,i,[4,3,4,3,4][i],true,"#a88a58");
   }
 })();
-// the painted pixels still showing once the lectern stands on them; these light up in the flash
-const PLIT=(()=>{const d=bg.getContext("2d").getImageData(0,0,W,H).data;return PENTA.filter(([x,y])=>{const i=(y*W+x)*4;return d[i]===0x26&&d[i+1]===0x10&&d[i+2]===0x08})})();
-// a red flash that rolls through the pentagram from left to right, leaving a fading ember trail
+// the parts of it not covered by shelf, skull or book; only these light up
+const PLIT=(()=>{const d=bg.getContext("2d").getImageData(0,0,W,H).data;return PENTA.filter(([x,y])=>{const i=(y*W+x)*4;return d[i]===PSEEN[i]&&d[i+1]===PSEEN[i+1]&&d[i+2]===PSEEN[i+2]})})();
+// a red flash that rolls through the pentagram from left to right in choppy steps, leaving a fading ember trail
 function pentaFlash(q){
-  const front=PX0-6+q*(PX1-PX0+60);
-  PLIT.forEach(([x,y])=>{const d=front-x;if(d<-5||d>46)return;const v=d<0?1+d/5:Math.pow(1-d/46,1.4);
+  const front=PX0-2+Math.floor(q*18)*5.4;
+  PLIT.forEach(([x,y])=>{const d=front-x;if(d<-5||d>36)return;const v=d<0?1+d/5:Math.pow(1-d/36,1.2);
     sc.globalAlpha=.16*v;R(sc,x-1,y-1,3,3,"#ff2a10");
     sc.globalAlpha=Math.min(1,v*1.5);R(sc,x,y,1,1,v>.82?"#ff7a4a":v>.45?"#f02a18":"#a81810")});
   sc.globalAlpha=1}
@@ -415,8 +420,9 @@ function twinkle(sec,slot,every,life,at,last=Infinity){ // at(r1,r2) -> [x,y,max
 }
 var burstCol="#ffb347";
 function drawScene(){
-  sc.drawImage(bg,0,0);sc.drawImage(narrow.matches?HERBSNARROW:HERBS,0,0);tickEv(slow());
+  sc.drawImage(bg,0,0);tickEv(slow());
   {const pp=prog('penta');if(pp>=0)pentaFlash(pp)}
+  sc.drawImage(narrow.matches?HERBSNARROW:HERBS,0,0);
   const lvl=guesses.length, sec=slow();
   // stars (window at 172,20) - steady dim dots, twinkling one by one in their slot
   const sp=prog('stars');
