@@ -130,6 +130,12 @@ const R=(c,x,y,w,h,col)=>{c.fillStyle=col;c.fillRect(x,y,w,h)};
 // open book on the lectern, sloped toward the witch: column 0 is her (low) side, rising one pixel every two columns
 const BX=147,deskY=c=>92-(c>>1);
 function inkLine(c,i,len,far,col){const k=18-i*4;R(c,BX+k,deskY(k)-(far?7:1)-len,far?1:2,len,col)} // line 0 at the top of her page
+const PCOL="#261008",PX0=66,PX1=174; // pentagram: a circle and star lying flat on the floor, seen in perspective
+const PENTA=(()=>{const cx=120,cy=121,rx=54,ry=13,m=new Map(),put=(x,y)=>{x=Math.round(x);y=Math.round(y);m.set(x+","+y,[x,y])};
+  for(let a=0;a<720;a++){const t=a*Math.PI/360;put(cx+rx*Math.cos(t),cy+ry*Math.sin(t))}
+  const v=k=>{const t=(-90+72*k)*Math.PI/180;return [cx+rx*Math.cos(t),cy+ry*Math.sin(t)]};
+  for(let k=0;k<5;k++){const [x0,y0]=v(k),[x1,y1]=v(k+2);for(let i=0;i<=240;i++){const x=x0+(x1-x0)*i/240,y=y0+(y1-y0)*i/240;put(x,y);put(x+1,y)}}
+  return [...m.values()]})();
 const LX=229; // lantern centre x (far upper right)
 let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
 const jarCols=["#ffb347","#ff7a5a","#ffd24a","#d9703a","#e8a23a"];
@@ -171,10 +177,8 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
   // moonlit swamp: crescent moon, far treeline, mist, water, bare mossy cypress, cattails, lily pads, fireflies
   const p=(x,y,w,h,c)=>{const x0=Math.max(0,x),y0=Math.max(0,y),x1=Math.min(ww,x+w),y1=Math.min(wh,y+h);if(x1>x0&&y1>y0)R(g,wx+x0,wy+y0,x1-x0,y1-y0,c)};
   const sky=b=>b.forEach(([y,c],i)=>p(0,y,ww,(b[i+1]?b[i+1][0]:wh)-y,c));
-  const disc=(cx,cy,r,c)=>{for(let y=-r;y<=r;y++){const w=Math.floor(Math.sqrt(r*r+r*.6-y*y));p(cx-w,cy+y,w*2+1,1,c)}};
   const ln=(x0,y0,x1,y1,w,c)=>{const n=Math.max(Math.abs(x1-x0),Math.abs(y1-y0))||1;for(let i=0;i<=n;i++)p(Math.round(x0+(x1-x0)*i/n),Math.round(y0+(y1-y0)*i/n),w,1,c)};
   sky([[0,"#0e1a28"],[9,"#152838"],[16,"#1f3c46"],[23,"#315652"]]);
-  disc(27,12,8,"#1f3444");
   for(let y=-6;y<=6;y++)for(let x=-6;x<=6;x++)if(x*x+y*y<=38&&(x-3)*(x-3)+(y+2)*(y+2)>29)p(27+x,12+y,1,1,"#f6e8b4"); // crescent moon
   for(let x=0;x<ww;x++)p(x,26-Math.round(2*Math.abs(Math.sin(x*.55))+1.5*Math.sin(x*.21)),1,8,"#18302e");
   p(0,31,ww,13,"#10242a");p(0,30,ww,1,"#5a7a6c");p(0,29,ww,1,"#3a5a54");
@@ -201,8 +205,8 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
   // lantern frame (light and flame are drawn live)
   R(g,LX-1,8,3,1,"#c8a040");R(g,LX,9,1,4,"#2a2a34");R(g,LX-1,12,3,1,"#2a2a34");R(g,LX-2,14,5,1,"#3a3a48");R(g,LX-3,15,7,1,"#2a2a34");
   R(g,LX-4,16,1,10,"#2a2a34");R(g,LX+4,16,1,10,"#2a2a34");R(g,LX-3,16,7,1,"#2a2a34");R(g,LX-3,25,7,1,"#2a2a34");R(g,LX-3,26,7,1,"#3a3a48");R(g,LX-2,27,5,1,"#2a2a34");
-  // rug
-  for(let x=0;x<72;x++)for(let y=0;y<10;y++){const e=(x<2||x>69||y<1||y>8);R(g,84+x,FLOOR+17+y,1,1,e?"#ffd24a":((x>>3)+(y>>1))%2?"#7a2a1a":"#a8461e")}
+  // pentagram painted on the boards, the cauldron standing in its middle
+  PENTA.forEach(([x,y])=>R(g,x,y,1,1,PCOL));
   // recipe book on a wooden lectern beside the cat, sloped toward the witch (low edge on her side)
   {const W="#8a5a2c",Wl="#b8803f",Wd="#573415",p=(x,y,w,h,c)=>R(g,x,y,w,h,c);
    p(148,118,21,1,"#24130a");p(149,115,19,3,W);p(149,115,19,1,Wl);p(149,117,19,1,Wd);p(152,112,13,3,W);p(152,112,13,1,Wl);p(163,113,2,2,Wd); // foot
@@ -217,6 +221,15 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
    for(let i=0;i<5;i++)inkLine(g,i,[4,3,4,3,4][i],true,"#a88a58");
   }
 })();
+// the painted pixels still showing once the lectern stands on them; these light up in the flash
+const PLIT=(()=>{const d=bg.getContext("2d").getImageData(0,0,W,H).data;return PENTA.filter(([x,y])=>{const i=(y*W+x)*4;return d[i]===0x26&&d[i+1]===0x10&&d[i+2]===0x08})})();
+// a red flash that rolls through the pentagram from left to right, leaving a fading ember trail
+function pentaFlash(q){
+  const front=PX0-6+q*(PX1-PX0+60);
+  PLIT.forEach(([x,y])=>{const d=front-x;if(d<-5||d>46)return;const v=d<0?1+d/5:Math.pow(1-d/46,1.4);
+    sc.globalAlpha=.16*v;R(sc,x-1,y-1,3,3,"#ff2a10");
+    sc.globalAlpha=Math.min(1,v*1.5);R(sc,x,y,1,1,v>.82?"#ff7a4a":v>.45?"#f02a18":"#a81810")});
+  sc.globalAlpha=1}
 // herbs on the rod: a tight row on desktop (the title covers the left), spread across the ceiling on phones
 const herbLayer=(rod,at)=>{const cv=document.createElement("canvas");cv.width=W;cv.height=H;const g=cv.getContext("2d");
   R(g,rod[0],9,rod[1],1,"#6b4a22");
@@ -254,6 +267,9 @@ const WINFRONT=(()=>{const cv=document.createElement("canvas");cv.width=W;cv.hei
   for(let x=-5;x<ww+5;x++){const d=4+Math.round(2*Math.abs(Math.sin((x+5)*Math.PI/8)));R(g,wx+x,wy-3,1,d,CUR);R(g,wx+x,wy-3,1,1,CURl);R(g,wx+x,wy-3+d-1,1,1,CURd)}
   R(g,wx-7,wy-6,ww+14,3,"#3a2214");R(g,wx-8,wy-6,2,3,"#c8a040");R(g,wx+ww+6,wy-6,2,3,"#c8a040");
   return cv})();
+// the glass alone: indoor lantern light must not fall on the sky behind it
+const GLASS=(()=>{const cv=document.createElement("canvas");cv.width=W;cv.height=H;const g=cv.getContext("2d");R(g,172,20,40,44,"#fff");g.globalCompositeOperation="destination-out";g.drawImage(WINFRONT,0,0);return cv})();
+const lcv=document.createElement("canvas");lcv.width=W;lcv.height=H;const lc=lcv.getContext("2d");
 // fireflies wander slowly on their own loops and pulse: [x,y,range x,range y,speed,phase] relative to the window
 const FLIES=[[13,28,5,3,.31,0],[22,27,7,4,.23,2.1],[17,37,6,3,.27,4.4],[28,25,4,5,.19,1.3],[26,38,6,3,.35,5.2],[12,35,3,4,.22,3.3]];
 function fireflies(sec){
@@ -342,7 +358,7 @@ function stirPose(k){ // arms + spoon for pose k, drawn once and kept
 // ---- animation timeline: one thing moves at a time (fire stays lit) ----
 // ---- intermittent animations: quasi-random order and gaps, never overlapping ----
 const slow=()=>performance.now()/1000;
-const EV={stir:7,cat:4,wink:2.2,stars:2.5,bat:5,blink:4.5,frog:3};   // durations (s)
+const EV={stir:7,cat:4,wink:2.2,stars:2.5,bat:5,blink:4.5,frog:3,penta:2.8};   // durations (s)
 let curEv=null,nextAt=slow()+2,bag=[],lastEv="";
 function pickEv(){
   if(!bag.length){bag=Object.keys(EV).sort(()=>Math.random()-.5);if(Math.random()<.4)bag=bag.filter(n=>n!=='bat');if(bag[bag.length-1]===lastEv)bag.unshift(bag.pop())} // shuffled bag: no fixed rotation, no immediate repeat
@@ -355,7 +371,7 @@ function tickEv(sec){
 const prog=n=>curEv&&curEv.n===n?Math.min(.999,(slow()-curEv.s)/curEv.d):-1;
 window.WIKIN_FORCE=n=>{curEv={n,s:slow(),d:EV[n]}};  // for testing
 // fire, candles, lantern, bubbles are always on
-const STARS=[[6,5],[14,4],[30,4],[33,9],[23,4],[11,6],[34,15]]; // clear sky only (not on the moon or tree)
+const STARS=[[6,10],[13,16],[23,19],[36,13],[17,10],[17,3],[38,19],[17,18],[34,8],[2,19],[5,3],[27,2],[34,3],[30,19],[7,15]]; // spread over all the open sky, clear of the moon, tree and curtains
 const CAT=[
 "...k.......k.....","...kk.....kk.....","...kpk...kpk.....","...kkkkkkkkk.....","..kkkkkkkkkkk....",
 "..kkekkkkkekk....","..kkkkkpkkkkk....","...hkkkkkkkh.....","....kkkkkkk......","....kkkkkkk......",
@@ -392,19 +408,20 @@ const rarity=score=>TIERS[score>95?4:score>85?3:score>70?2:score>45?1:0];
 const LEGEND=TIERS[4];
 // sparkles for orange: each slot twinkles at its own pace, somewhere new every time
 const hash=(a,b)=>{const v=Math.sin(a*127.1+b*311.7)*43758.5453;return v-Math.floor(v)};
-function twinkle(sec,slot,every,life,at){ // at(r1,r2) -> [x,y,maxSize]
-  const c=sec/every+hash(slot,7),n=Math.floor(c),q=(c-n)*every/life;if(q>=1)return;
+function twinkle(sec,slot,every,life,at,last=Infinity){ // at(r1,r2) -> [x,y,maxSize]
+  const c=sec/every+hash(slot,7),n=Math.floor(c),q=(c-n)*every/life;if(q>=1||sec-(c-n)*every>last)return; // none may start after `last`
   const [x,y,m]=at(hash(slot,n),hash(slot+50,n)),z=Math.round(Math.sin(q*Math.PI)*m);
   if(z){R(sc,x-z,y,z*2+1,1,"#ffd24a");R(sc,x,y-z,1,z*2+1,"#ffd24a")}if(z>1){R(sc,x-1,y,3,1,"#fff1b0");R(sc,x,y-1,1,3,"#fff1b0")}R(sc,x,y,1,1,"#ffffff");
 }
 var burstCol="#ffb347";
 function drawScene(){
   sc.drawImage(bg,0,0);sc.drawImage(narrow.matches?HERBSNARROW:HERBS,0,0);tickEv(slow());
+  {const pp=prog('penta');if(pp>=0)pentaFlash(pp)}
   const lvl=guesses.length, sec=slow();
   // stars (window at 172,20) - steady dim dots, twinkling one by one in their slot
   const sp=prog('stars');
   STARS.forEach(([sx,sy],i)=>{const X=172+sx,Y=20+sy;let tw=0;
-    if(sp>=0){const lt=sp*5-i*.4;if(lt>0&&lt<1.2)tw=ease(lt/1.2)}
+    if(sp>=0){const lt=sp*5-i*3.8/STARS.length;if(lt>0&&lt<1.2)tw=ease(lt/1.2)}
     R(sc,X,Y,1,1,tw>.25?"#ffffff":"#d8c8b0");
     if(tw>.4){R(sc,X-1,Y,3,1,"#fff1d6");R(sc,X,Y-1,1,3,"#fff1d6")}
     if(tw>.8){R(sc,X-2,Y,1,1,"#ffb347");R(sc,X+2,Y,1,1,"#ffb347")}});
@@ -414,7 +431,8 @@ function drawScene(){
     if(guesses[i]&&guesses[i].col===LEGEND)twinkle(sec,90+i,1.7,.7,(a,b)=>[p.x+1+Math.floor(a*5),p.y+3+Math.floor(b*5),2])});
   // lantern: warm glass, steady flame with a slow flicker, soft glow on the wall
   stepF(FL.lan,sec);{const fx=LX+FL.lan.sw,fh=FL.lan.h;
-   for(let k=3;k>=1;k--){const r=k*9;sc.fillStyle=`rgba(255,190,90,${.04+.012*(FL.lan.h-2)})`;for(let dy=-r;dy<=r;dy+=1){const w=Math.round(Math.sqrt(r*r-dy*dy));sc.fillRect(LX-w,21+dy,w*2+1,1)}}
+   lc.clearRect(0,0,W,H);for(let k=3;k>=1;k--){const r=k*9;lc.fillStyle=`rgba(255,190,90,${.04+.012*(FL.lan.h-2)})`;for(let dy=-r;dy<=r;dy+=1){const w=Math.round(Math.sqrt(r*r-dy*dy));lc.fillRect(LX-w,21+dy,w*2+1,1)}
+   lc.globalCompositeOperation="destination-out";lc.drawImage(GLASS,0,0);lc.globalCompositeOperation="source-over";sc.drawImage(lcv,0,0)}
    R(sc,LX-3,17,7,8,"#7a4a1a");R(sc,LX-2,18,5,6,"#e8a23a");R(sc,LX-2,18,5,2,"#ffcf6a");
    R(sc,fx,24-fh,1,fh,"#ffd24a");R(sc,LX,24-fh+1,1,fh-1,"#fff1d6");R(sc,LX-1,24,3,1,"#8a6a3a");
    R(sc,LX-4,16,1,10,"#2a2a34");R(sc,LX+4,16,1,10,"#2a2a34");R(sc,LX,17,1,1,"#2a2a34")}
@@ -500,10 +518,10 @@ function drawScene(){
     R(sc,px,py,z,z,brew);if(o.big){R(sc,px,py+2,3,1,"rgba(30,8,20,.22)");R(sc,px+2,py,1,2,"rgba(30,8,20,.22)")}R(sc,px,py,1,1,"#fff");if(q<.12){sc.globalAlpha=.5;R(sc,px-1,cy+6,z+2,1,"#fff6e0");sc.globalAlpha=1}}
   for(let i=0;i<3;i++){const q=(sec*.22+i/3)%1;sc.fillStyle=`rgba(255,230,190,${(bursting?.4:.22)*(1-q)})`;sc.fillRect(cx+10+i*10+Math.round(Math.sin(q*4+i)*3),cy-Math.round(q*28),4,2)}
   if(flash>0){sc.globalAlpha=flash/60;sc.fillStyle=burstCol;sc.fillRect(cx-2,cy-30,40,36);sc.globalAlpha=1;flash--}
-  // orange brew: the potion glitters and sparkles ring the cauldron (thicker right after the guess)
+  // orange brew: the potion glitters and sparkles ring the cauldron briefly after the guess
   if(lvl&&guesses[lvl-1].col===LEGEND){
     for(let i=0;i<5;i++)twinkle(sec,i,1.1,.6,(a,b)=>[cx+3+Math.floor(a*30),cy+6+Math.floor(b*2),1]);
-    for(let i=0;i<24;i+=bursting?1:2)twinkle(sec,10+i,1.6,.9,(a,b)=>{const an=(-205+230*(i+a)/24)*Math.PI/180,k=1+.35*b;return [Math.round(cx+17.5+Math.cos(an)*25*k),Math.round(cy+14+Math.sin(an)*21*k),b>.45?2:1]})}
+    if(bursting)for(let i=0;i<24;i++)twinkle(sec,10+i,1.6,.9,(a,b)=>{const an=(-205+230*(i+a)/24)*Math.PI/180,k=1+.35*b;return [Math.round(cx+17.5+Math.cos(an)*25*k),Math.round(cy+14+Math.sin(an)*21*k),b>.45?2:1]},burstUntil-3.5)}
   // cat: tail swish only in its slot
   const cp=prog('cat');drawCat(sc,152,FLOOR+10,cp>=0?Math.sin(cp*Math.PI*3)*ease(cp)*1.6:0);
   // candles
