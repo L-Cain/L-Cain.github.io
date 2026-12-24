@@ -85,7 +85,7 @@ body.dark #veil{opacity:1;pointer-events:auto}body.dark #snd{opacity:0!important
 <div id="ui">
 <div id="veil"></div>
 <div id="top">
- <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.3.9<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
+ <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.3.10<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
  <div id="cats"></div>
 </div>
 <section id="left">
@@ -120,7 +120,7 @@ function setCat(key){
   sorted=[...links].sort((a,b)=>a-b);maxL=Math.log10(Math.max(...links)+1);minL=Math.max(0,Math.log10(Math.max(1,Math.min(...links)))-0.15);
   counts=new Array(NB).fill(0);links.forEach(x=>counts[bin(x)]++);
   $("sub").innerHTML=`Brew <b>5 ${cat.plural}</b>. The more obscure, the more potent the potion.`;
-  $("histcap").innerHTML=`Where your guesses fall among <a href="https://en.wikipedia.org/wiki/${cat.list}" target="_blank" rel="noopener">all ${cat.label}</a> on Wikipedia (more obscure on the left):`;
+  $("histcap").innerHTML=`Where your reagents fall among <a href="https://en.wikipedia.org/wiki/${cat.list}" target="_blank" rel="noopener">all ${cat.label}</a> on Wikipedia (more obscure on the left):`;
   $("catnoun").textContent=cat.label;$("catnote").textContent=cat.note;$("q").placeholder=`Name ${cat.ph}…`;
   $("ticks").innerHTML="";[1,10,100,1000,10000,100000].filter(v=>v<=Math.max(...links)*1.5&&v>=Math.pow(10,minL)*0.9).forEach(v=>{const d=document.createElement("div");d.textContent=v>=1e6?(v/1e6)+"M":v>=1000?(v/1000)+"k":v;d.style.cssText=`position:absolute;transform:translateX(-50%);left:${(16+bin(v)*3+1)/160*100}%`;$("ticks").appendChild(d)});
   document.querySelectorAll("#cats button").forEach(b=>b.style.opacity=b.dataset.k===key?1:.45);
@@ -591,7 +591,7 @@ function drawHist(){
 }
 function render(){
   $("log").innerHTML=guesses.map((g,i)=>`<div class="row"><span><span style="color:${g.col}">${i+1}.</span> ${g.name} <span class="small">(${links[g.i]} links)</span></span><span class="score" style="color:${g.col}">${g.s}</span></div>`).join("");
-  $("past").firstChild.textContent=`Your guesses (${guesses.length})`;$("past").classList.toggle("none",!guesses.length);
+  $("past").firstChild.textContent=`Your reagents (${guesses.length})`;$("past").classList.toggle("none",!guesses.length);
   const tot=guesses.reduce((a,g)=>a+g.s,0);
   $("total").textContent=guesses.length?`Potency: ${tot}`:"";
   drawHist();
@@ -605,7 +605,7 @@ function submit(txt){
   if(used.has(i)){m.textContent="Already in the cauldron!";lift();return}
   used.add(i); const s=score(i); const col=rarity(s); guesses.push({i,s,col,name:pages[i][0]}); burstCol=col; glowT=slow();burstUntil=slow()+5;
   m.style.color="#ffb347";m.textContent=`${pages[i][0]}: ${s}% of ${cat.label} are more famous.`;
-  if(soundOn&&engine)engine.sploosh(audio.currentTime+.02);
+  if(soundOn&&engine){engine.sploosh(audio.currentTime+.02);if(col===LEGEND)engine.sparkle(audio.currentTime+.18)}
   $("q").value="";hideS();render();
   if(phone.matches){$("q").blur();scrollTo(0,0)} // put the keyboard away and show the cabin reacting
 }
@@ -668,6 +668,12 @@ function makeSound(ac){
   // steady beds: the fire's low roar and a faint night breeze
   const bed=(type,f,v)=>{const src=ac.createBufferSource(),fl=filt(type,f,.5),g=gain(v);src.buffer=brown;src.loop=true;src.connect(fl);fl.connect(g);g.connect(out);src.start(0,rand(0,3))};
   bed("lowpass",320,.24);bed("bandpass",750,.07);bed("bandpass",180,.1);bed("bandpass",2600,.012);
+  // orange answers: a quick run of tiny glass chimes up the scale, then stray glints that thin out with the sparkles
+  const fairy=reverb(gain(1),1.9,.6,.8);
+  const chime=(t,f,v)=>{tone(t,"sine",f,f,.003,rand(.35,.7),v,fairy);tone(t,"sine",f*2.76,f*2.76,.002,.12,v*.22,fairy)};
+  const sparkle=t=>{const N=[1319,1480,1760,1976,2217,2637,2960,3520,3951,4435];
+    N.forEach((f,i)=>chime(t+i*.052+rand(0,.012),f,.05+.03*i/9));
+    for(let i=0;i<13;i++){const q=Math.pow(Math.random(),1.4);chime(t+.6+q*1.5,N[4+Math.floor(Math.random()*6)],rand(.03,.06)*(1-.6*q))}};
   const hoot=t=>{[[0,.34,1],[.62,.14,.8],[.82,.75,1]].forEach(([d,len,v])=>{
     tone(t+d,"sine",405,362,.08,len,.3*v,far);tone(t+d,"sine",810,724,.08,len*.7,.035*v,far);tone(t+d,"triangle",402,360,.09,len,.07*v,far)})};
   // an ingredient dropping into the pot: a recorded splosh, pitched a touch differently each time
@@ -679,7 +685,7 @@ function makeSound(ac){
   const sploosh=t=>{if(!splash)return;const src=ac.createBufferSource(),g=gain(.8);src.buffer=splash;src.playbackRate.value=rand(.94,1.06);src.connect(g);g.connect(out);src.start(t)};
   const next={},at=(k,first)=>next[k]===undefined?(next[k]=ac.currentTime+first):(next[k]=Math.max(next[k],ac.currentTime));
   function run(k,first,until,fn){let t=at(k,first);while(t<until)t+=fn(t);next[k]=t}
-  return {ribbit,hoot,sploosh,ready,
+  return {ribbit,sparkle,hoot,sploosh,ready,
     hush(){out.gain.value=0},fadeIn(sec){const t=ac.currentTime;out.gain.cancelScheduledValues(0);out.gain.setValueAtTime(0,t);out.gain.linearRampToValueAtTime(.8,t+sec)},
     schedule(until,busy){
       // fire: small ticks in clusters, with the odd loud snap
