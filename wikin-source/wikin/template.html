@@ -130,13 +130,14 @@ const R=(c,x,y,w,h,col)=>{c.fillStyle=col;c.fillRect(x,y,w,h)};
 // open book on the lectern, sloped toward the witch: column 0 is her (low) side, rising one pixel every two columns
 const BX=147,deskY=c=>92-(c>>1);
 function inkLine(c,i,len,far,col){const k=18-i*4;R(c,BX+k,deskY(k)-(far?7:1)-len,far?1:2,len,col)} // line 0 at the top of her page
-// pentagram scorched into the wall, off to one side behind the witch: barely there until it glows
+// pentagram scorched into the wall: barely there until it glows
 let PSEEN=null;
-const PENTA=(()=>{const cx=145,cy=53,rx=17,ry=17,m=new Map(),put=(x,y)=>{x=Math.round(x);y=Math.round(y);m.set(x+","+y,[x,y])};
+const pentagram=(cx,cy,rx,ry)=>{const m=new Map(),put=(x,y)=>{x=Math.round(x);y=Math.round(y);m.set(x+","+y,[x,y])};
   for(let a=0;a<720;a++){const t=a*Math.PI/360;put(cx+rx*Math.cos(t),cy+ry*Math.sin(t))}
-  const v=k=>{const t=(-90+72*k)*Math.PI/180;return [cx+rx*Math.cos(t),cy+ry*Math.sin(t)]};
+  const v=k=>{const t=(-90-50+72*k)*Math.PI/180; // point up, turned 50 degrees counterclockwise
+   return [cx+rx*Math.cos(t),cy+ry*Math.sin(t)]};
   for(let k=0;k<5;k++){const [x0,y0]=v(k),[x1,y1]=v(k+2);for(let i=0;i<=240;i++){const x=x0+(x1-x0)*i/240,y=y0+(y1-y0)*i/240;put(x,y);put(x+1,y)}}
-  return [...m.values()]})();
+  return [...m.values()]};
 const LX=229; // lantern centre x (far upper right)
 let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
 const jarCols=["#ffb347","#ff7a5a","#ffd24a","#d9703a","#e8a23a"];
@@ -163,7 +164,7 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
   // wall planks
   for(let x=0;x<W;x+=12){R(g,x,0,12,FLOOR,x%24?"#3f2616":"#46291a");R(g,x,0,1,FLOOR,"#22130b");R(g,x+1,0,1,FLOOR,"#5a3822")}
   for(let i=0;i<260;i++){R(g,Math.floor(rnd()*W),Math.floor(rnd()*FLOOR),1+Math.floor(rnd()*2),1,"#2c1a0f")}
-  PENTA.forEach(([x,y])=>R(g,x,y,1,1,"rgba(18,4,0,.13)"));PSEEN=g.getImageData(0,0,W,H).data;
+  PSEEN=g.getImageData(0,0,W,H).data;
   // ceiling beams
   R(g,0,0,W,9,"#2a170c");R(g,0,9,W,2,"#170b05");for(let x=0;x<W;x+=40){R(g,x,0,4,9,"#1b0e06")}
   R(g,0,5,W,1,"#3a2214");
@@ -225,12 +226,15 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
    for(let i=0;i<5;i++)inkLine(g,i,[4,3,4,3,4][i],true,"#a88a58");
   }
 })();
-// the parts of it not covered by shelf, skull or book; only these light up
-const PLIT=(()=>{const d=bg.getContext("2d").getImageData(0,0,W,H).data;return PENTA.filter(([x,y])=>{const i=(y*W+x)*4;return d[i]===PSEEN[i]&&d[i+1]===PSEEN[i+1]&&d[i+2]===PSEEN[i+2]})})();
-// the whole pentagram swells to a dim red and fades again, once per event
-function pentaPulse(q){
-  const v=Math.pow(Math.sin(q*Math.PI),2);
-  PLIT.forEach(([x,y])=>{sc.globalAlpha=.07*v;R(sc,x-1,y-1,3,3,"#ff2a10");sc.globalAlpha=.55*v;R(sc,x,y,1,1,"#d42a18")});
+// only the parts showing on bare wall, not where shelf, books or skull are in front (the jars are drawn over it later)
+const onWall=(()=>{const d=bg.getContext("2d").getImageData(0,0,W,H).data;return px=>px.filter(([x,y])=>{const i=(y*W+x)*4;return d[i]===PSEEN[i]&&d[i+1]===PSEEN[i+1]&&d[i+2]===PSEEN[i+2]})})();
+const PENTA=onWall(pentagram(33,27,12,12)),      // behind the books and the first potion
+      PENTANARROW=onWall(pentagram(148,47,12,12)); // phones crop the books off, so there it hangs beside the witch
+// the whole pentagram swells to a dim red and fades, twice in quick succession
+function drawPenta(q){ // q: -1 at rest, else 0..1
+  const px=narrow.matches?PENTANARROW:PENTA;px.forEach(([x,y])=>R(sc,x,y,1,1,"rgba(18,4,0,.13)"));if(q<0)return;
+  const v=Math.pow(Math.sin(q*Math.PI*2),2);
+  px.forEach(([x,y])=>{sc.globalAlpha=.07*v;R(sc,x-1,y-1,3,3,"#ff2a10");sc.globalAlpha=.55*v;R(sc,x,y,1,1,"#d42a18")});
   sc.globalAlpha=1}
 // herbs on the rod: a tight row on desktop (the title covers the left), spread across the ceiling on phones
 const herbLayer=(rod,at)=>{const cv=document.createElement("canvas");cv.width=W;cv.height=H;const g=cv.getContext("2d");
@@ -357,7 +361,7 @@ function stirPose(k){ // arms + spoon for pose k, drawn once and kept
 // ---- animation timeline: one thing moves at a time (fire stays lit) ----
 // ---- intermittent animations: quasi-random order and gaps, never overlapping ----
 const slow=()=>performance.now()/1000;
-const EV={stir:7,cat:4,wink:2.2,stars:2.5,bat:5,blink:4.5,frog:3,penta:4};   // durations (s)
+const EV={stir:7,cat:4,wink:2.2,stars:2.5,bat:5,blink:4.5,frog:3,penta:1.8};   // durations (s)
 let curEv=null,nextAt=slow()+2,bag=[],lastEv="";
 function pickEv(){
   if(!bag.length){bag=Object.keys(EV).sort(()=>Math.random()-.5);if(Math.random()<.4)bag=bag.filter(n=>n!=='bat');if(bag[bag.length-1]===lastEv)bag.unshift(bag.pop())} // shuffled bag: no fixed rotation, no immediate repeat
@@ -415,7 +419,7 @@ function twinkle(sec,slot,every,life,at,last=Infinity){ // at(r1,r2) -> [x,y,max
 var burstCol="#ffb347";
 function drawScene(){
   sc.drawImage(bg,0,0);tickEv(slow());
-  {const pp=prog('penta');if(pp>=0)pentaPulse(pp)}
+  drawPenta(prog('penta'));
   sc.drawImage(narrow.matches?HERBSNARROW:HERBS,0,0);
   const lvl=guesses.length, sec=slow();
   // stars (window at 172,20) - steady dim dots, twinkling one by one in their slot
