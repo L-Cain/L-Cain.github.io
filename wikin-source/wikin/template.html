@@ -130,9 +130,9 @@ const R=(c,x,y,w,h,col)=>{c.fillStyle=col;c.fillRect(x,y,w,h)};
 // open book on the lectern, sloped toward the witch: column 0 is her (low) side, rising one pixel every two columns
 const BX=147,deskY=c=>92-(c>>1);
 function inkLine(c,i,len,far,col){const k=18-i*4;R(c,BX+k,deskY(k)-(far?7:1)-len,far?1:2,len,col)} // line 0 at the top of her page
-// pentagram scorched into the wall behind the witch: barely there until it flashes
-const PX0=94,PX1=148;let PSEEN=null;
-const PENTA=(()=>{const cx=121,cy=57,rx=26,ry=26,m=new Map(),put=(x,y)=>{x=Math.round(x);y=Math.round(y);m.set(x+","+y,[x,y])};
+// pentagram scorched into the wall, off to one side behind the witch: barely there until it glows
+let PSEEN=null;
+const PENTA=(()=>{const cx=145,cy=53,rx=17,ry=17,m=new Map(),put=(x,y)=>{x=Math.round(x);y=Math.round(y);m.set(x+","+y,[x,y])};
   for(let a=0;a<720;a++){const t=a*Math.PI/360;put(cx+rx*Math.cos(t),cy+ry*Math.sin(t))}
   const v=k=>{const t=(-90+72*k)*Math.PI/180;return [cx+rx*Math.cos(t),cy+ry*Math.sin(t)]};
   for(let k=0;k<5;k++){const [x0,y0]=v(k),[x1,y1]=v(k+2);for(let i=0;i<=240;i++){const x=x0+(x1-x0)*i/240,y=y0+(y1-y0)*i/240;put(x,y);put(x+1,y)}}
@@ -153,8 +153,7 @@ function toad(c,x,y,p){ // p: -1 idle, else 0..1 progress of the throat-puff eve
   // vocal sac: balloons under the chin in two pulses while the eyes squeeze to slits
   const puff=p>=0?Math.abs(Math.sin(p*Math.PI*2))*Math.min(1,p*6)*Math.min(1,(1-p)*6):0,r=Math.round(puff*3);
   if(r){const W=[[5,5],[5,7,5],[7,9,9,7]][r-1];
-    W.forEach((w,j)=>{R(c,x+5-(w>>1),y+5+j,w,1,j===W.length-1?"#b89a50":"#dcc67c");R(c,x+5+(w>>1),y+5+j,1,1,"#b89a50")});
-    R(c,x+3,y+5+(r>1?1:0),2,1,"#f8eeb8");
+    W.forEach((w,j)=>R(c,x+5-(w>>1),y+5+j,w,1,"#cdbd7e"));
     if(r>1){R(c,x+2,y+1,2,1,C.l);R(c,x+7,y+1,2,1,C.l)}}
 }
 function skull(c,x,y){R(c,x+1,y,5,1,"#e8e0cc");R(c,x,y+1,7,3,"#e8e0cc");R(c,x+1,y+4,5,2,"#cfc6ae");R(c,x+1,y+2,2,2,"#1a1020");R(c,x+4,y+2,2,2,"#1a1020");R(c,x+3,y+4,1,1,"#1a1020")}
@@ -228,12 +227,10 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
 })();
 // the parts of it not covered by shelf, skull or book; only these light up
 const PLIT=(()=>{const d=bg.getContext("2d").getImageData(0,0,W,H).data;return PENTA.filter(([x,y])=>{const i=(y*W+x)*4;return d[i]===PSEEN[i]&&d[i+1]===PSEEN[i+1]&&d[i+2]===PSEEN[i+2]})})();
-// a red flash that rolls through the pentagram from left to right in choppy steps, leaving a fading ember trail
-function pentaFlash(q){
-  const front=PX0-2+Math.floor(q*18)*5.4;
-  PLIT.forEach(([x,y])=>{const d=front-x;if(d<-5||d>36)return;const v=d<0?1+d/5:Math.pow(1-d/36,1.2);
-    sc.globalAlpha=.16*v;R(sc,x-1,y-1,3,3,"#ff2a10");
-    sc.globalAlpha=Math.min(1,v*1.5);R(sc,x,y,1,1,v>.82?"#ff7a4a":v>.45?"#f02a18":"#a81810")});
+// the whole pentagram swells to a dim red and fades again, once per event
+function pentaPulse(q){
+  const v=Math.pow(Math.sin(q*Math.PI),2);
+  PLIT.forEach(([x,y])=>{sc.globalAlpha=.07*v;R(sc,x-1,y-1,3,3,"#ff2a10");sc.globalAlpha=.55*v;R(sc,x,y,1,1,"#d42a18")});
   sc.globalAlpha=1}
 // herbs on the rod: a tight row on desktop (the title covers the left), spread across the ceiling on phones
 const herbLayer=(rod,at)=>{const cv=document.createElement("canvas");cv.width=W;cv.height=H;const g=cv.getContext("2d");
@@ -302,11 +299,9 @@ function drawWitch(c,x,y){
   f(11,18,2,3,SKm);f(12,20,3,2,SKd);f(14,21,1,1,SKd); // long hooked nose
   f(15,19,1,1,"#8a4a2a"); // wart
   f(10,22,4,1,"#7a1f2a");f(14,22,1,1,"#7a1f2a"); // calm, slightly smug mouth
-  // robe: rounded shoulders, slight waist, apron bib; the arms are drawn later, in front of the pot
-  f(7,24,10,1,"#a8502e");f(5,25,14,6,"#7a2a1c");f(6,31,12,6,"#7a2a1c");f(5,37,14,16,"#7a2a1c");
-  f(5,25,2,1,"#a8502e");f(17,25,2,1,"#a8502e");f(17,27,2,4,"#5a1a14");f(16,31,2,6,"#5a1a14");f(17,37,2,16,"#5a1a14");
-  f(8,26,8,20,"#641f17");f(9,25,6,1,"#641f17");f(8,26,1,20,"#8f3a24");f(15,26,1,20,"#4a140f"); // darker front panel
-  f(11,27,1,19,"#4a140f");f(12,29,1,1,"#d8a840");f(12,32,1,1,"#d8a840");f(12,35,1,1,"#d8a840");f(12,38,1,1,"#d8a840"); // seam, buttons
+  // robe: flat color, one seam and three buttons; the arms are drawn later, in front of the pot
+  f(7,24,10,1,"#8a3422");f(5,25,14,6,"#6e2519");f(6,31,12,6,"#6e2519");f(5,37,14,16,"#6e2519");
+  f(12,27,1,19,"#5c1d14");[29,33,37].forEach(b=>f(12,b,1,1,"#d8a840"));
   f(11,24,2,2,"#ffd24a");f(11,24,1,1,"#fff1c0"); // brooch
 }
 // ---- stirring: a long wooden spoon held in both hands ----
@@ -331,18 +326,17 @@ function poseGeo(k){
   const sR=[17+sway,28+dip],sL=[7+sway,28+dip];
   return {a,sway,dip,up,lo,top,tip,sR,sL,eR:elbowOf(sR,up,8,7.5,1),eL:elbowOf(sL,lo,8,7.5,-1)};
 }
-function limb(c,A,B,ra,rb,hang,cuff,open){ // tapered, shaded, outlined; no outline on the first `open` share (the joint)
+function limb(c,A,B,ra,rb,hang,cuff){ // tapered, flat color
   const dx=B[0]-A[0],dy=B[1]-A[1],L=Math.hypot(dx,dy);
   for(let y=0;y<56;y++)for(let x=0;x<64;x++){
     const X=x+.5-A[0],Y=y+.5-A[1],t=(X*dx+Y*dy)/(L*L),u=Math.max(0,Math.min(1,t)),ox=X-dx*u,oy=Y-dy*u,d=Math.hypot(ox,oy);
     const r=ra+(rb-ra)*u+(oy>0?hang*u:0);if(cuff&&t>1)continue;
-    if(d<=r){const lit=(-oy*.85-ox*.4)/r;R(c,x,y,1,1,cuff&&(1-t)*L<1.2?"#a8502e":lit>.38?"#a8502e":lit<-.45?"#5a1a14":"#7a2a1c")}
-    else if(d<=r+1&&t>open&&!(cuff&&(1-t)*L<1))R(c,x,y,1,1,"#3a0f0a");
+    if(d<=r){R(c,x,y,1,1,cuff&&(1-t)*L<1.2?"#a04a2c":"#873321")} // flat sleeve a shade lighter than the robe, no outline
   }
 }
 function arm(c,S,E,H){ // upper arm, then a bell sleeve that widens and hangs toward the wrist
   const f=Math.hypot(H[0]-E[0],H[1]-E[1]),W=[H[0]-(H[0]-E[0])/f*2,H[1]-(H[1]-E[1])/f*2]; // cuff stops short of the hand
-  limb(c,S,E,2,2,0,false,.3);limb(c,E,W,2,2.1,1,true,.12);
+  limb(c,S,E,2,2,0,false);limb(c,E,W,2,2.1,1,true);
   for(let i=0;i<=4;i++){const x=W[0]+(H[0]-W[0])*i/4,y=W[1]+(H[1]-W[1])*i/4;R(c,Math.floor(x-.5),Math.floor(y-.5),2,2,"#8a9a30")} // wrist
 }
 function fist(c,H){const x=Math.round(H[0]-1.5),y=Math.round(H[1]-1.5);
@@ -363,7 +357,7 @@ function stirPose(k){ // arms + spoon for pose k, drawn once and kept
 // ---- animation timeline: one thing moves at a time (fire stays lit) ----
 // ---- intermittent animations: quasi-random order and gaps, never overlapping ----
 const slow=()=>performance.now()/1000;
-const EV={stir:7,cat:4,wink:2.2,stars:2.5,bat:5,blink:4.5,frog:3,penta:2.8};   // durations (s)
+const EV={stir:7,cat:4,wink:2.2,stars:2.5,bat:5,blink:4.5,frog:3,penta:4};   // durations (s)
 let curEv=null,nextAt=slow()+2,bag=[],lastEv="";
 function pickEv(){
   if(!bag.length){bag=Object.keys(EV).sort(()=>Math.random()-.5);if(Math.random()<.4)bag=bag.filter(n=>n!=='bat');if(bag[bag.length-1]===lastEv)bag.unshift(bag.pop())} // shuffled bag: no fixed rotation, no immediate repeat
@@ -376,7 +370,7 @@ function tickEv(sec){
 const prog=n=>curEv&&curEv.n===n?Math.min(.999,(slow()-curEv.s)/curEv.d):-1;
 window.WIKIN_FORCE=n=>{curEv={n,s:slow(),d:EV[n]}};  // for testing
 // fire, candles, lantern, bubbles are always on
-const STARS=[[6,10],[13,16],[23,19],[36,13],[17,10],[17,3],[38,19],[17,18],[34,8],[2,19],[5,3],[27,2],[34,3],[30,19],[7,15]]; // spread over all the open sky, clear of the moon, tree and curtains
+const STARS=[[5,3],[14,5],[3,13],[17,18],[24,3],[33,6],[36,14],[32,19]]; // a few, spread over the open sky, clear of the moon, tree and curtains
 const CAT=[
 "...k.......k.....","...kk.....kk.....","...kpk...kpk.....","...kkkkkkkkk.....","..kkkkkkkkkkk....",
 "..kkekkkkkekk....","..kkkkkpkkkkk....","...hkkkkkkkh.....","....kkkkkkk......","....kkkkkkk......",
@@ -421,7 +415,7 @@ function twinkle(sec,slot,every,life,at,last=Infinity){ // at(r1,r2) -> [x,y,max
 var burstCol="#ffb347";
 function drawScene(){
   sc.drawImage(bg,0,0);tickEv(slow());
-  {const pp=prog('penta');if(pp>=0)pentaFlash(pp)}
+  {const pp=prog('penta');if(pp>=0)pentaPulse(pp)}
   sc.drawImage(narrow.matches?HERBSNARROW:HERBS,0,0);
   const lvl=guesses.length, sec=slow();
   // stars (window at 172,20) - steady dim dots, twinkling one by one in their slot
