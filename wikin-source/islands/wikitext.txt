@@ -1,0 +1,796 @@
+{{Short description|Islands larger than 1,000 sq. km}}
+{{Use dmy dates|date=August 2024}}
+
+This list includes 329 islands in the world larger than {{Cvt|1,000|km2}}. For size and location reference, the four [[continent]]al landmasses are also included. All [[landmass]]es are arranged in descending order.
+
+{{Multiple images
+|direction = vertical
+|align = right
+|image1 = Fuller projection with largest islands.svg
+|caption1 = [[Dymaxion map]] (Fuller map) showing the continental [[landmass]]es (I, II, III, and IV) and the largest islands (1–30) roughly to scale
+|width1 = 480
+|alt1 = 
+|image2 = 25 Largest Islands on Earth.png
+|caption2 = Map of the world showing the 25 largest islands ([[Robinson projection]])
+|width2 = 480
+|alt2 = 
+|footer = 
+}}
+
+==Continental landmasses==
+Generally, the continental landmasses are not all classified as islands despite being completely surrounded by water.{{refn|group="Note"|The [[United States Geological Survey]] is a notable exception. The United States-based scientific agency classifies all landmasses (including all continental [[mainland]]s except Antarctica) surrounded by water as islands. Under their definition, Africa, Australia, [[Eurasia]], North America, and South America are classified as continental mainland islands.<ref>{{cite web |title= USGS – Global Islands Explorer |url=https://rmgsc.cr.usgs.gov/gie/ |website=Global Islands Explorer |publisher=US Geological Survey |archive-url=https://web.archive.org/web/20250220122612/https://rmgsc.cr.usgs.gov/gie/|archive-date= 20 February 2025}}</ref>}} However, because the definition of continent varies between geographers, the [[Americas]] are sometimes defined as two separate continents while [[mainland Australia]] is sometimes defined as an island as well as a continent.{{refn|group="Note"|Geoscience Australia notes that 'Australia is often referred to as an island continent'<ref name="GA-Islands">{{Cite web|url=https://www.ga.gov.au/scientific-topics/national-location-information/landforms/islands#heading-2|title=Islands|author=[[Geoscience Australia]]|date=2014-05-15|website=www.ga.gov.au|language=EN|access-date=2020-01-09}}</ref>}}
+
+Nevertheless, for the purposes of this list, mainland Australia along with the other three major landmasses have been listed as continental landmasses for comparison. The figures are approximations and are for the four continental landmasses only.{{refn|group="Note"|Physiographically, there are only four continents (including offshore [[Island#Continental islands|continental islands]] which sit on the nearby [[continental shelf|continental shelves]]) that are completely surrounded by the ocean: [[Afro-Eurasia|Africa-Eurasia]] (57% of the global land area), the Americas (28.5%), Antarctica (9%), and [[Australia (continent)|Australia]] (5%). The remaining 0.5% is made up of remote [[Island#Oceanic islands|oceanic islands]], mostly scattered within [[Oceania]] in the central and south [[Pacific Ocean]].<ref>{{cite book| title = Unlocking the Universe | author1 = Stephen Hawking | author-link = Stephen Hawking | author2 = Lucy Hawking | author2-link = Lucy Hawking | chapter = Earth: What's It Made Of? | date = 9 January 2020 | page = 62 | publisher = Puffin | isbn = 9780241418864}}</ref>}} 
+{{clear}}
+<!-- Please do not break this list into separate continents - the article is about landmasses surrounded by water, and continental status is irrelevant. -->
+{{Sticky header}}
+{| class="wikitable sortable sticky-header-multi"
+|-
+! rowspan=2 |Rank
+! rowspan=2 |Continental landmass{{refn|group="Note"|Including continental landmasses which are above water and over {{cvt|2,500,000|km2}}. The [[submerged continent]] of [[Zealandia]] (approx. {{cvt|5,000,000|km2}}) is excluded.<ref>[https://data.gns.cri.nz/tez/index.html?content=/mapservice/Content/Zealandia/StartHere.html GNS Science – Earth's 8th Continent]</ref>}}
+! colspan=2 | Area
+! rowspan=2 | Nation(s)
+! rowspan=2 | Notes
+|-
+! (km<sup>2</sup>)
+! {{nowrap|(sq mi)}}
+|-
+| I
+| [[Afro-Eurasia]]<br />([[Africa]]-[[Eurasia]])
+| 79,810,726{{refn|group="Note"|Figure derived from the [https://rmgsc.cr.usgs.gov/gie/gie.shtml Global Islands Explorer] website, by adding the areas of mainland Africa ({{cvt|29,370,907|km2}}) and mainland [[Eurasia]] ({{cvt|50,439,819|km2}}).}}
+| {{cvt|79810726|km2|disp=number}}
+| <!-- Please do not change these numbers unless there are any newly-formed countries or territories. Entities included are the countries and dependent territories on the mainland of each continent, as well as overseas territories which are located on a separate continent. -->
+126 countries<br />{{nowrap|[[list of states with limited recognition|6 de facto states]]}}
+| 48 countries and two de facto states on mainland Africa.{{refn|group="Note"|Egypt has [[Sinai Peninsula|a small portion]] of its land located on mainland Eurasia.}}<br />78 countries and four de facto states on mainland Eurasia:<br />• 38 countries and two de facto states on continental Asia.{{refn|group="Note"|[[Azerbaijan]], [[Georgia (country)|Georgia]], Kazakhstan, and Turkey each have [[Boundaries between the continents#Asia and Europe|a small portion]] of their land located on continental Europe. Malaysia has [[East Malaysia|a significant portion]] of its land located on [[Borneo|an island]].}}{{refn|group="Note"|[[Abkhazia]] and [[South Ossetia]] are both located south of the [[Greater Caucasus#Watershed|Greater Caucasus watershed]], and thus they are geographically parts of Asia.}}<br />• 40 countries and two de facto states on [[continental Europe]]{{refn|group="Note"|Russia has [[Siberia|a big portion]] of its land located on continental Asia. Denmark's [[Copenhagen|capital city]] is located on [[Zealand|an island]].}}
+|-
+| II
+| [[Americas|America (landmass)]]
+| 37,699,623{{refn|group="Note"|Figure derived from the [https://rmgsc.cr.usgs.gov/gie/gie.shtml Global Islands Explorer] website, by adding the areas of mainland North America ({{cvt|20,090,075|km2}}) and mainland South America ({{cvt|17,609,548|km2}}).}}
+| {{cvt|37,699,623|km2|disp=number}}
+| <!-- Please do not change these numbers unless there are any newly-formed countries or territories. -->
+22 countries<br />{{nowrap|[[French Guiana|1 overseas territory]]}}
+| 10 countries on mainland North America.{{refn|group="Note"|Depending on the definition, a significant portion of [[Panama]] (land east of the [[Panama Canal]]) could be considered a part of mainland South America.}}<br />12 countries and [[French Guiana]] (an [[overseas departments and regions of France|overseas department and region]] of [[French Fifth Republic|France]]) on mainland South America.
+|-
+| III
+| [[Antarctica]]
+| 12,272,800{{refn|group="Note"|Area of mainland Antarctica, without the ice shelves and nearby islands.<ref>{{Cite web |title=Antarctica in Context |url=https://lima.usgs.gov/documents/antarctica_in_context.pdf |website=Landsat Image Mosaic Of Antarctica |publisher=[[United States Geological Survey]]}}</ref>}}
+| {{cvt|12,272,800|km2|disp=number}}
+| ''None''{{refn|group="Note"|Seven countries have made eight [[territorial claims in Antarctica|territorial claims]]. All territorial claims in Antarctica are in abeyance under the [[Antarctic Treaty System]].}}
+| [[Antarctica]] is a special case, for if its ice is considered not as land, but as water, it is not a single landmass, but several landmasses of much smaller area, since the ice-bedrock boundary is below sea level in many regions of the continent.<ref>[https://www.asg.ed.tum.de/fileadmin/w00cip/iapg/Forschung/Earth/Earth2014_03.jpg 3D visualisations of the Earth2014 SUR, BED, TBI and RET topography layers over the Southern Hemisphere, centred to Antarctica]</ref> If its ice cover were to be lifted, some rocks that are currently below sea level would [[post-glacial rebound|rise as the weight of the ice would be removed]],<ref>[http://www.geo.utexas.edu/courses/387h/PAPERS/Oppenheimer%201998%20Nature.pdf ''Global warming and the stability of the West Antarctic Ice Sheet''], Michael Oppenheimer, 1998 (see map of Antarctica showing regions where bedrock is below sea level)</ref> although this would in part be counteracted, and in some areas of the continent overtaken, by [[eustatic sea level|eustatic]] rises in [[sea level]].<ref>{{cite journal|author1=Jonathan L. Bamber|author2=River|author3=Vermeersen|author4= LeBrocq|title=Reassessment of the Potential Sea-Level Rise from a Collapse of the West Antarctic Ice Sheet|journal=Science|date=May 2009|volume=324|issue=59295|pages=901–903|doi=10.1126/science.1169335|pmid=19443778|bibcode=2009Sci...324..901B|s2cid=11083712}}</ref>
+|-
+| IV
+| [[Mainland Australia|Australia (landmass)]]
+| 7,591,608{{refn|group="Note"|Figure derived from the [[Geoscience Australia]] website, the area of mainland [[Tasmania]] ({{cvt|64,519|km2}}) has been deducted.<ref>{{cite web|url=http://www.ga.gov.au/scientific-topics/national-location-information/dimensions/area-of-australia-states-and-territories |title=Area of Australia – States and Territories |publisher=[[Geoscience Australia]] |date= 15 May 2014|access-date=3 November 2021}}</ref> The [https://rmgsc.cr.usgs.gov/gie/gie.shtml Global Islands Explorer] website has given a slightly larger figure of {{cvt|7,618,696|km2}} for the area of mainland Australia.}}
+| {{cvt|7,591,608|km2|disp=number}}
+| [[Australia]]
+| [[Mainland Australia]] is more than three times the size of [[Greenland]], the largest island.<ref name=greenlarge/> Australia is sometimes dubbed "The Island Continent" or "Earth's largest island, but its smallest continent".<ref>{{cite web|url=http://www.dfat.gov.au/aib/island_continent.html |archive-url=https://web.archive.org/web/20030820155859/http://www.dfat.gov.au/aib/island_continent.html |archive-date=20 August 2003 |title=Australia in Brief - Department of Foreign Affairs and Trade |publisher=Dfat.gov.au |access-date=30 August 2010 }}</ref>
+|}
+
+==Islands with areas of {{cvt|1000|km2}} or greater==
+{{Row numbers|
+{{Sticky header}}
+{| class{{=}}"wikitable sortable sticky-header-multi"
+|-
+! rowspan{{=}}2 | Rank
+! rowspan{{=}}2 | Island{{efn-ua|Area of all islands are from 2026 unless indicated in brackets in column.}} 
+! colspan{{=}}2 | Area (2026){{efn-ua|All areas from the [[United States Geological Survey]], [[Esri]], and the [[United Nations Environment Programme]] - [[World Conservation Monitoring Centre]] unless indicated otherwise.<ref>{{cite web |url=https://data-gis.unep-wcmc.org/portal/home/item.html?id=f98e179ec3f448e59dfe9bda248ff4b6 |title=Global Islands (USGS, ESRI, UNEP-WCMC) |date=16 March 2026 |access-date=19 July 2026}}</ref>}}<ref>{{cite web |url=https://data-gis.unep-wcmc.org/portal/apps/mapviewer/index.html?layers=f98e179ec3f448e59dfe9bda248ff4b6&layerId=2 |title=Global Islands (USGS, ESRI, UNEP-WCMC) - USGSEsriWCMC GlobalIslandsv3 BigIslands |date=16 March 2026 |access-date=19 July 2026}}</ref>
+! rowspan{{=}}2 | Nation(s)
+! rowspan{{=}}2 | Subnational divisions
+! rowspan{{=}}2 | Notes
+|-
+! (km<sup>2</sup>)
+! {{nowrap|(sq mi)}}
+|-
+|_row_count || [[Geography of Greenland|Greenland]]<br/>({{lang|kl|Kalaallit Nunaat}}, main island) || {{convert|2108459.47|km2|disp=table}} || [[Danish Realm]]<br>(Kingdom of Denmark) || [[Greenland]] || Largest island in [[North America]]{{efn-ua|name=fn1|Based on the [[Continent#Number|seven continent]] model.}}<ref name=greenlarge>{{cite web |url=https://geographyclassroom.com/greenland-north-americas-largest-island-and-an-autonomous-territory/ |title=Greenland: North America’s Largest Island and an Autonomous Territory |date=13 November 2024 |access-date=19 July 2026}}</ref>
+|-
+|_row_count || [[New Guinea]] || {{convert|773751.01|km2|disp=table}} || [[Indonesia]]<br/>[[Papua New Guinea]] || [[Papua (province)|Papua]] and [[Central Papua|Central]], [[Highland Papua|Highland]], [[South Papua|South]], [[West Papua (province)|West]], and [[Southwest Papua|Southwest]] Papua<br />[[Highlands Region|Highlands]], [[Momase Region|Momase]], and [[Southern Region, Papua New Guinea|Southern]] regions || Largest island in [[Oceania]]{{efn-ua|name=fn1}}<ref>{{Cite web |url=https://www.globalgeografia.com/en/oceania/largest-islands-oceania.htm |title=Oceania Biggest Islands |access-date=19 July 2026}}</ref>
+|-
+|_row_count || [[Borneo]] || {{convert|723154.07|km2|disp=table}} || [[Brunei]]<br/>[[Indonesia]]<br/>[[Malaysia]] || —<br/>[[Central Kalimantan|Central]], [[East Kalimantan|East]], [[North Kalimantan|North]], [[South Kalimantan|South]], and [[West Kalimantan]]<br/>[[Sabah]] and [[Sarawak]] || Largest island in [[Asia]]{{efn-ua|name=fn1}}<ref>{{cite web |url=https://www.globalgeografia.com/en/asia/largest-islands-asia.htm |title=Asia Biggest Islands |access-date=19 July 2026}}</ref>
+|-
+|_row_count || [[Geography of Madagascar|Madagascar]]<br/>(main island) || {{convert|592521.41|km2|disp=table}} || [[Madagascar]] || || Largest island in [[Africa]]{{efn-ua|name=fn1}}<ref>{{cite web |url=https://www.globalgeografia.com/en/africa/largest-islands-africa.htm |title=Africa Biggest Islands |access-date=19 July 2026}}</ref>
+|-
+|_row_count || [[Baffin Island]] || {{convert|507204.95|km2|disp=table}} || [[Canada]] || [[Nunavut]] || Largest island in the [[Arctic Archipelago]]<ref>{{cite web|url=https://thecanadianencyclopedia.ca/en/article/baffin-island |title=Baffin Island |date=4 March 2015 |access-date=19 July 2026 |publisher=[[The Canadian Encyclopedia]]}}</ref>
+|-
+|_row_count || [[Sumatra]] || {{convert|428134.16|km2|disp=table}} || [[Indonesia]] || [[Aceh]], [[Bengkulu]], [[Jambi]], [[Lampung]], [[Riau]], [[North Sumatra|North]], [[South Sumatra|South]], and [[West Sumatra]] || 
+|-
+|_row_count || [[Honshu]] || {{convert|228296.26|km2|disp=table}} || [[Japan]] || [[Chūbu region|Chūbu]], [[Chūgoku region|Chūgoku]], [[Kansai region|Kansai]], [[Kantō region|Kantō]], and [[Tōhoku region|Tōhoku]] regions || 
+|-
+|_row_count || [[Victoria Island]] || {{convert|219191.31|km2|disp=table}} || [[Canada]] || [[Northwest Territories]] and [[Nunavut]] || 
+|-
+|_row_count || [[Great Britain]] || {{convert|218634.50|km2|disp=table}} || [[United Kingdom]] || [[England]], [[Scotland]], and [[Wales]] || Largest island in [[Europe]]{{efn-ua|name=fn1}}<ref name="Great Britain">{{cite web |url=https://www.worldatlas.com/geography/largest-islands-of-europe-by-area.html |title=Largest Islands Of Europe By Area |access-date=19 July 2026}}</ref>
+|-
+|_row_count || [[Ellesmere Island]] || {{convert|197790.33|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Sulawesi]] || {{convert|169981.39|km2|disp=table}} || [[Indonesia]] || [[Gorontalo]], [[Central Sulawesi|Central]], [[North Sulawesi|North]], [[South Sulawesi|South]], [[Southeast Sulawesi|Southeast]], and [[West Sulawesi]] || 
+|-
+|_row_count || [[South Island]]<br/>{{nowrap|({{lang|mi|Te Waipounamu}})}} || {{convert|150683.06|km2|disp=table}} || [[New Zealand]] || [[Nelson, New Zealand|Nelson]], [[Tasman District|Tasman]], [[Marlborough District|Marlborough]], [[West Coast Region|West Coast]], [[Canterbury Region|Canterbury]], [[Otago]], and [[Southland Region|Southland]] || 
+|-
+|_row_count || [[Java]] || {{convert|127467.41|km2|disp=table}} || [[Indonesia]] || [[Banten]], [[Jakarta]], [[Special Region of Yogyakarta|Yogyakarta]], [[Central Java|Central]], [[East Java|East]], and [[West Java]] || 
+|-
+|_row_count || [[North Island]]<br/>({{lang|mi|Te Ika-a-Māui}}) || {{convert|114573.11|km2|disp=table}} || [[New Zealand]] || [[Auckland Region|Auckland]], [[Bay of Plenty Region|Bay of Plenty]], [[Gisborne District|Gisborne]], [[Hawke's Bay]], [[Manawatū-Whanganui]], [[Northland Region|Northland]], [[Taranaki]], [[Waikato]], and [[Wellington Region|Wellington]] regions || 
+|-
+|_row_count || [[Newfoundland (island)|Newfoundland]] || {{convert|108878.06|km2|disp=table}} || [[Canada]] || [[Newfoundland and Labrador]] || 
+|-
+|_row_count || [[Geography of Cuba|Cuba]]<br/>(main island) || {{convert|105468.33|km2|disp=table}} || [[Cuba]] ||   ||
+|-
+|_row_count || [[Luzon]]<br/>(main island) || {{convert|104835.31|km2|disp=table}} || [[Philippines]] || [[Bicol Region|Bicol]], [[Cagayan Valley]], [[Calabarzon]], [[Central Luzon]], [[Cordillera Administrative Region|Cordillera]], [[Ilocos Region|Ilocos]], and [[Metro Manila]] || 
+|-
+|_row_count || [[Geography of Iceland|Iceland]]<br/>(main island) || {{convert|100260.91|km2|disp=table}} || [[Iceland]] ||   || 
+|-
+|_row_count || [[Mindanao]]<br/>(main island) || {{convert|94468.78|km2|disp=table}} || [[Philippines]] || [[Caraga]], [[Davao Region|Davao]], [[Bangsamoro]], [[Northern Mindanao]], [[Soccsksargen]], and [[Zamboanga Peninsula]] || 
+|-
+|_row_count || [[Ireland]] || {{convert|83720.80|km2|disp=table}} || [[Republic of Ireland]]<br/>[[United Kingdom]] || —<br/>[[Northern Ireland]] || 
+|-
+|_row_count || [[Hokkaido]] || {{convert|77658.66|km2|disp=table}} || [[Japan]] || [[Hokkaido]] || 
+|-
+|_row_count || [[Hispaniola]] || {{convert|74365.90|km2|disp=table}} || {{nowrap|[[Dominican Republic]]}}<br/>[[Haiti]] ||   || 
+|-
+|_row_count || [[Sakhalin]] || {{convert|74237.11|km2|disp=table}} || [[Russia]] || [[Sakhalin Oblast]] || 
+|-
+|_row_count || [[Banks Island]] || {{convert|70191.02|km2|disp=table}} || [[Canada]] || [[Northwest Territories]] || 
+|-
+|_row_count || [[Geography of Sri Lanka|Sri Lanka]]<br/>(main island) || {{convert|65916.13|km2|disp=table}} || [[Sri Lanka]] ||   || 
+|-
+|_row_count || [[Geography of Tasmania|Tasmania]]<br/>(main island) || {{convert|64333.21|km2|disp=table}} || [[Australia]] || [[Tasmania]] || 
+|-
+|_row_count || [[Devon Island]] || {{convert|55535.39|km2|disp=table}} || [[Canada]] || [[Nunavut]] || Largest [[uninhabited island]] in the world<ref>{{cite web|url=https://www.nationalgeographic.com/history/article/devon-island-arctic-explorers-nasa-mars-missions |title=The tragic history of the largest uninhabited island on Earth |date=10 October 2024 |access-date=19 July 2026 |publisher=[[National Geographic]]}}</ref>
+|-
+|_row_count || [[Alexander Island]]<br>(Adelaïde) || {{convert|51947.36|km2|disp=table}} ||  || [[Antarctica]] || Largest island in [[Antarctica]]{{efn-ua|name=fn1}}<ref>{{cite web |url=https://www.worldatlas.com/articles/the-10-largest-antarctic-islands.html |title=The 10 Largest Antarctic Islands |access-date=19 July 2026}}</ref>
+|-
+|_row_count || {{nowrap|[[Isla Grande de Tierra del Fuego]]}} || {{convert|47271.77|km2|disp=table}} || [[Argentina]]<br/>[[Chile]] || [[Tierra del Fuego Province, Argentina|Tierra del Fuego Province]]<br/>[[Magallanes Region]] || Largest island in [[South America]]{{efn-ua|name=fn1}}<ref name='gg-sa'>{{cite web |url=https://www.globalgeografia.com/en/south-america/largest-islands-south-america.htm |title=South America Biggest Islands |access-date=19 July 2026 |archive-url= https://web.archive.org/web/20251005102204/https://www.globalgeografia.com/en/south-america/largest-islands-south-america.htm |archive-date=5 October 2025}}</ref>
+|-
+|_row_count || {{nowrap|[[Severny Island]]<br/>(northern [[Novaya Zemlya]])}} || {{convert|45245.73|km2|disp=table}} || [[Russia]] || [[Arkhangelsk Oblast]] || 
+|-
+|_row_count || [[Berkner Island]]{{efn-ua|name=fn2|Area (and possibly island) not shown on USGS, Esri and UNEP-WCMC map.}}<ref>{{cite web |url=https://yabaha.net/dahl/isldb/INY.htm#62 |title=Berkner |date=28 May 1989 |access-date=19 July 2026 |publisher=Dahl, Arthur Lyon. 1991. IUCN/UNEP Island Directory. UNEP Regional Seas Directories and Bibliographies, No. 35, Nairobi, Kenya. 573 p.}}</ref> || {{convert|43873.1|km2|disp=table}} ||  || [[Antarctica]] || [[Territorial claims in Antarctica|Antarctic territorial claims]] by Argentina (partial), Chile, and the United Kingdom
+|-
+|_row_count || [[Southampton Island]] || {{convert|43069.35|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Melville Island (Northwest Territories and Nunavut)|Melville Island]] || {{convert|42330.26|km2|disp=table}} || [[Canada]] || [[Northwest Territories]] and [[Nunavut]] || 
+|-
+|_row_count || [[Axel Heiberg Island]] || {{convert|42276.97|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Spitsbergen]] || {{convert|37379.69|km2|disp=table}} || [[Norway]] || [[Svalbard]] || 
+|-
+|_row_count || [[Kyushu]] || {{convert|36837.80|km2|disp=table}} || [[Japan]] || [[Kyushu]]  || 
+|-
+|_row_count || [[Geography of Taiwan|Taiwan]]<br/>(main island) || {{convert|35935.90|km2|disp=table}} || [[Taiwan]] ||  || 
+|-
+|_row_count || [[New Britain]] || {{convert|35593.19|km2|disp=table}} || [[Papua New Guinea]] || [[East New Britain Province|East]] and [[West New Britain Province]]s || 
+|-
+|_row_count || [[Hainan]]<br/>(main island) || {{convert|34242.70|km2|disp=table}} || [[China]] || [[Hainan]] || 
+|-
+|_row_count || [[Prince of Wales Island (Nunavut)|Prince of Wales Island]] || {{convert|33307.98|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || {{nowrap|[[Yuzhny Island]]<br/>(southern [[Novaya Zemlya]])}} || {{convert|32342.54|km2|disp=table}} || [[Russia]] || [[Arkhangelsk]] || 
+|-
+|_row_count || [[Vancouver Island]] || {{convert|31815.31|km2|disp=table}} || [[Canada]] || [[British Columbia]] || 
+|-
+|_row_count || [[Marajó]] || {{convert|31,387.76|km2|disp=table}} || [[Brazil]] || [[Pará]] || World's largest [[river island]]<ref>{{cite web |url=https://now.humboldt.edu/news/researchers-trace-origins-wildlife-worlds-largest-river-island |title=Researchers Trace Origins of Wildlife on the World’s Largest River Island |date=6 June 2025 |access-date=19 July 2026}}</ref>
+|-
+|_row_count || [[Timor]] || {{convert|28791.02|km2|disp=table}} || [[Timor-Leste]]<br/>[[Indonesia]] || —<br/>[[East Nusa Tenggara]] || 
+|-
+|_row_count || [[Sicily]]<br>(Sicilia) || {{convert|25498.34|km2|disp=table}} || [[Italy]] || [[Sicily]] || 
+|-
+|_row_count || [[Somerset Island (Nunavut)|Somerset Island]] || {{convert|24754.51|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Sardinia]]<br>(Sardegna) || {{convert|23826.57|km2|disp=table}} || [[Italy]] || [[Sardinia]] || 
+|-
+|_row_count || [[Kotelny Island]]<br>(Kotel'nyy) || {{convert|23553.48|km2|disp=table}} || [[Russia]] || [[Sakha Republic]] || 
+|-
+|_row_count || [[Bananal Island]]{{efn-ua|name=fn2}}<ref name=Bananal>{{cite web |url=https://danieldelacalle.com/BANANAL-ISLAND |title=Bananal Island |access-date=19 July 2026}}</ref> || {{convert|19162.25|km2|disp=table}} || [[Brazil]] || [[Tocantins]] || World's second largest [[river island]] and largest without ocean access<ref name=Bananal/>
+|-
+|_row_count || [[Shikoku]] || {{convert|18372.83|km2|disp=table}} || [[Japan]] || [[Shikoku]] || 
+|-
+|_row_count || [[Halmahera]] || {{convert|18110.20|km2|disp=table}} || [[Indonesia]] || [[North Maluku]] || 
+|-
+|_row_count || [[Seram Island]] || {{convert|17510.68|km2|disp=table}} || [[Indonesia]] || [[Maluku (province)|Maluku]] || 
+|-
+|_row_count || [[Grande Terre (New Caledonia)|Grande Terre]] || {{convert|16368.26|km2|disp=table}} || [[France]] || [[New Caledonia]] || [[Overseas France#Sui generis collectivity|Sui generis collectivity]]
+|-
+|_row_count || [[Bathurst Island (Nunavut)|Bathurst Island]] || {{convert|16050.61|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Prince Patrick Island]] || {{convert|15792.19|km2|disp=table}} || [[Canada]] || [[Northwest Territories]] || 
+|-
+|_row_count || [[Sumbawa]] || {{convert|14510.79|km2|disp=table}} || [[Indonesia]] || [[West Nusa Tenggara]] || 
+|-
+|_row_count || [[Nordaustlandet]] || {{convert|14213.90|km2|disp=table}} || [[Norway]] || [[Svalbard]] || 
+|-
+|_row_count || [[Flores]] || {{convert|14127.78|km2|disp=table}} || [[Indonesia]] || [[East Nusa Tenggara]] || 
+|-
+|_row_count || [[October Revolution Island]]<br>(Oktyabr'skoy Revolyutsi) || {{convert|14119.63|km2|disp=table}} || [[Russia]] || [[Krasnoyarsk Krai]] || 
+|-
+|_row_count || [[King William Island]] || {{convert|13174.63|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Negros]] || {{convert|12849.94|km2|disp=table}} || [[Philippines]] || [[Negros Island Region]] || 
+|-
+|_row_count || [[Thurston Island]]<br>(Pierre le Grand, Peter the Great) || {{convert|12690.82|km2|disp=table}} ||  || [[Antarctica]] || Unclaimed island.
+|-
+|_row_count || [[Samar]] || {{convert|12518.20|km2|disp=table}} || [[Philippines]] || [[Eastern Visayas]] || 
+|-
+|_row_count || [[Yos Sudarso Island]]<br/>(Dolok, Frederik Hendrik) || {{convert|11694.60|km2|disp=table}} || [[Indonesia]] || [[Papua (province)|Papua]] || 
+|-
+|_row_count || [[Bangka Island]] || {{convert|11611.88|km2|disp=table}} || [[Indonesia]] || [[Bangka Belitung Islands]] || 
+|-
+|_row_count || [[Palawan (island)|Palawan]] || {{convert|11498.00|km2|disp=table}} || [[Philippines]] || [[Mimaropa]] || 
+|-
+|_row_count || [[Panay]] || {{convert|11489.76|km2|disp=table}} || [[Philippines]] || [[Western Visayas]] || 
+|-
+|_row_count || [[Ellef Ringnes Island]] || {{convert|11350.45|km2|disp=table}} || [[Canada]] || [[Nunavut]] || {{efn-ua|Listed as Elleg Ringens.}}
+|-
+|_row_count || [[Bolshevik Island]] || {{convert|11206.59|km2|disp=table}} || [[Russia]] || [[Krasnoyarsk Krai]] ||  
+|-
+|_row_count || [[Bylot Island]] || {{convert|11057.96|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Geography of Jamaica|Jamaica]]<br/>(main island) || {{convert|11037.29|km2|disp=table}} || [[Jamaica]] ||   || 
+|-
+|_row_count || [[Sumba]] || {{convert|10979.56|km2|disp=table}} || [[Indonesia]] || [[East Nusa Tenggara]] || 
+|-
+|_row_count || [[Viti Levu]] || {{convert|10691.25|km2|disp=table}} || [[Fiji]] || [[Central Division, Fiji|Central]] and [[Western Division, Fiji|Western Division]]s || 
+|-
+|_row_count || [[Cape Breton Island]] || {{convert|10513.17|km2|disp=table}} || [[Canada]] || [[Nova Scotia]] || 
+|-
+|_row_count || [[Hawaiʻi (island)|Hawaiʻi]]<br/>(Big Island) || {{convert|10492.91|km2|disp=table}} || [[United States]] || [[Hawaii]] || 
+|-
+|_row_count || [[Mindoro]] || {{convert|9859.38|km2|disp=table}} || [[Philippines]] || [[Mimaropa]] || 
+|-
+|_row_count || Unnamed Island || {{convert|9794.21|km2|disp=table}} ||  || [[Antarctica]] || Located at {{coord|77|37|31|S|78|21|05|W|type:isle_region:AQ|name=Unnamed island (9794.21)}}
+|-
+|_row_count || [[Prince Charles Island]] || {{convert|9665.87|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Kodiak Island]] || {{convert|9395.14|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Geography of Cyprus|Cyprus]]<br/>(main island) || {{convert|9283.52|km2|disp=table}} || [[Cyprus]] || [[Akrotiri and Dhekelia]] || Sovereign Base Areas of the United Kingdom and [[Northern Cyprus]]. The Turkish Republic of Northern Cyprus claims and controls one third of the island of Cyprus although this is not recognised by any country except [[Turkey]]
+|-
+|_row_count || [[Komsomolets Island]] || {{convert|8948.02|km2|disp=table}} || [[Russia]] || [[Krasnoyarsk Krai]] || 
+|-
+|_row_count || [[Geography of Puerto Rico|Puerto Rico]]<br/>(main island) || {{convert|8759.47|km2|disp=table}} || [[Puerto Rico]] ||  || [[Insular area]] of the United States
+|-
+|_row_count || [[Bougainville Island]] || {{convert|8750.75|km2|disp=table}} || [[Papua New Guinea]] || [[Autonomous Region of Bougainville]] || 
+|-
+|_row_count || [[Corsica]]<br>(Corse) || {{convert|8729.67|km2|disp=table}} || [[France]] || [[Corsica]] || 
+|-
+|_row_count || [[Buru]] || {{convert|8584.82|km2|disp=table}} || [[Indonesia]] || [[Maluku (province)|Maluku]] || 
+|-
+|_row_count || [[Roosevelt Island, Antarctica|Roosevelt Island]] || {{convert|8452.07|km2|disp=table}} ||  || [[Antarctica]] || [[Territorial claims in Antarctica|Antarctic territorial claim]] by New Zealand. Status as an island is disputed
+|-
+|_row_count || [[Disko Island]] || {{convert|8449.43|km2|disp=table}} || [[Danish Realm]]<br/>{{nowrap|(Kingdom of Denmark)}} || [[Greenland]] || 
+|-
+|_row_count || [[Chiloé Island]] || {{convert|8320.61|km2|disp=table}} || [[Chile]] || [[Los Lagos Region]] || 
+|-
+|_row_count || [[Crete]]<br>(Kriti) || {{convert|8296.38|km2|disp=table}} || [[Greece]] || [[Crete]] || 
+|-
+|_row_count || [[Anticosti Island]] || {{convert|7953.55|km2|disp=table}} || [[Canada]] || [[Quebec]] || 
+|-
+|_row_count || [[Tupinambarana]]{{efn-ua|name=fn2}}<ref name='gg-sa'/><br>(western part) || {{convert|7700|km2|disp=table}} || [[Brazil]] || [[Amazonas (Brazilian state)|Amazonas]] || 
+|-
+|_row_count || [[Wrangel Island]]<br/>(Vrangelya) || {{convert|7614.84|km2|disp=table}} || [[Russia]] || [[Chukotka Autonomous Okrug]] || 
+|-
+|_row_count || [[Carney Island]]<br>(Île de l'Ours) || {{convert|7311.65|km2|disp=table}} ||  || [[Antarctica]] || Unclaimed island
+|-
+|_row_count || [[Prince of Wales Island (Alaska)|Prince of Wales Island]] || {{convert|7232.07|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Zealand]]<br>(Sjaelland) || {{convert|7161.09|km2|disp=table}} || [[Danish Realm]]<br/>(Kingdom of Denmark) || [[Denmark]], [[Region Zealand|Zealand]] and [[Capital Region of Denmark|Capital]] regions || 
+|-
+|_row_count || [[New Ireland (island)|New Ireland]] || {{convert|7073.13|km2|disp=table}} || [[Papua New Guinea]] || [[New Ireland Province]] || 
+|-
+|_row_count || [[Cornwallis Island (Nunavut)|Cornwallis Island]] || {{convert|7070.11|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Leyte]] || {{convert|7056.36|km2|disp=table}} || [[Philippines]] || [[Eastern Visayas]] || 
+|-
+|_row_count || [[Arga Muora Sise]] || {{convert|6962.44|km2|disp=table}} || [[Russia]] || [[Sakha Republic]] || Claimed to be the largest island in the [[Lena River#Delta|Lena delta]]{{Citation needed|date=July 2026|reason=Is it the largest island}} which is the largest delta in the [[Arctic]]<ref>{{cite web |url=https://science.nasa.gov/earth/earth-observatory/the-arctics-largest-delta-148899/ |title=The Arctic’s Largest Delta |access-date=21 July 2026 |publisher=[[NASA]] |date=31 January 2026}}</ref>
+|-
+|_row_count || [[Kerguelen Islands#Grande Terre|Grande Terre]]<br/>(Kerguelen) || {{convert|6576.19|km2|disp=table}} || [[France]] || [[French Southern and Antarctic Lands]] [[Overseas territory (France)|overseas territory]] || 
+|-
+|_row_count || [[Graham Island]] || {{convert|6552.25|km2|disp=table}} || [[Canada]] || [[British Columbia]] || 
+|-
+|_row_count || [[East Falkland]] || {{convert|6502.10|km2|disp=table}} || [[Falkland Islands]] ||  || A [[British Overseas Territories|British Overseas Territory]] administered by the United Kingdom and [[Falkland Islands sovereignty dispute|disputed by Argentina]] who refer to them as ''Islas Malvinas''<ref name=falkdis>{{Cite web |url=https://lordslibrary.parliament.uk/sovereignty-since-the-ceasefire-the-falklands-40-years-on/ |title=Sovereignty since the ceasefire: The Falklands 40 years on |access-date=21 July 2026 |quote=Conflict over sovereignty rights to the Falkland Islands has been ongoing for centuries. In the modern era this dispute has been between the United Kingdom and Argentina, which escalated into war 40 years ago, when Argentina invaded the Islands. This article examines the competing sovereignty claims over the Falkland Islands. |date=1 August 2022 |location=[[House of Lords Library]]}}</ref>
+|-
+|_row_count || [[New Siberia]]<br/>(Novaya Sibir) || {{convert|6240.45|km2|disp=table}} || [[Russia]] || [[Sakha Republic]] || 
+|-
+|_row_count || [[Wellington Island]] || {{convert|5864.04|km2|disp=table}} || [[Chile]] || [[Magallanes Region]] || 
+|-
+|_row_count || [[Vanua Levu]] || {{convert|5816.86|km2|disp=table}} || [[Fiji]] || [[Northern Division, Fiji|Northern Division]] || 
+|-
+|_row_count || [[Prince Edward Island]] || {{convert|5740.96|km2|disp=table}} || [[Canada]] || [[Prince Edward Island]] || 
+|-
+|_row_count || [[Coats Island]] || {{convert|5708.64|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Melville Island (Northern Territory)|Melville Island]] || {{convert|5656.95|km2|disp=table}} || [[Australia]] || [[Northern Territory]] || 
+|-
+|_row_count || [[Siple Island]]<br>(Île de l'Ours) || {{convert|5629.96|km2|disp=table}} ||  || [[Antarctica]] || Unclaimed island
+|-
+|_row_count || [[Bali]] || {{convert|5413.42|km2|disp=table}} || [[Indonesia]] || [[Bali]] || 
+|-
+|_row_count || [[Guadalcanal]] || {{convert|5394.04|km2|disp=table}} || [[Solomon Islands]] || [[Guadalcanal Province]] and [[Honiara|Capital Territory]] || 
+|-
+|_row_count || [[Chichagof Island]]<br>(Shee Kaax, Chicagof) || {{convert|5393.02|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Amund Ringnes Island]] || {{convert|5289.51|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || {{nowrap|[[Bolshoy Lyakhovsky Island]]}}<br>Great Lyakhovsky) || {{convert|5271.27|km2|disp=table}} || [[Russia]] || [[Sakha Republic]] || 
+|-
+|_row_count || [[Riesco Island]]{{efn-ua|name=fn2}}<ref name="jc2">{{cite web|url=http://www.worldislandinfo.com/REGIONV1.html |title=Largest Islands of the World by Region |website=Joshua Calder's World Island Info |access-date=30 January 2016 |archive-url=https://web.archive.org/web/20150907175845/http://www.worldislandinfo.com/REGIONV1.html |archive-date=7 September 2015}}</ref> || {{convert|5110|km2|disp=table}} || [[Chile]] || [[Magallanes Region]] || 
+|-
+|_row_count || [[Kolguyev Island]] || {{convert|5070.58|km2|disp=table}} || [[Russia]] || [[Nenets Autonomous Okrug]] || 
+|-
+|_row_count || [[Mackenzie King Island]] || {{convert|5056.27|km2|disp=table}} || [[Canada]] || [[Northwest Territories]] and [[Nunavut]] || 
+|-|
+|_row_count || [[Thwaites Glacier#Thwaites Glacier Tongue and Thwaites Iceberg Tongue|Thwaites Iceberg Tongue]]<!--see talk page --><br>(Île de l'Ours) || {{convert|5041.55|km2|disp=table}} ||  || [[Antarctica]] || Located at {{coord|74|01|36|S|108|40|06|W|type:isle_region:AQ|name=Île de l'Ours}}
+|-
+
+|_row_count || [[Edgeøya]] || {{convert|4988.68|km2|disp=table}} || [[Norway]] || [[Svalbard]] || 
+|-
+|_row_count || [[Trinidad]] || {{convert|4859.33|km2|disp=table}} || [[Trinidad and Tobago]] ||   || 
+|-
+|_row_count || [[Isabela Island (Galápagos)|Isabela Island]] || {{convert|4737.22|km2|disp=table}} || [[Ecuador]] || [[Galápagos Province]] || 
+|-
+|_row_count || {{nowrap|[[North Jutlandic Island]]<br/>(Vendsyssel-Thy)}} || {{convert|4665.45|km2|disp=table}} || [[Danish Realm]]<br/>(Kingdom of Denmark) || Denmark, [[North Jutland Region]] || Physically part of the [[Jutland]] peninsula until 1825
+|-
+|_row_count || [[Belitung]] || {{convert|4642.55|km2|disp=table}} || [[Indonesia]] || [[Bangka Belitung Islands]] || 
+|-
+|_row_count || [[St. Lawrence Island]] || {{convert|4593.62|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Lombok]] || {{convert|4569.53|km2|disp=table}} || [[Indonesia]] || [[West Nusa Tenggara]] || 
+|-
+|_row_count || [[Buton]] || {{convert|4534.76|km2|disp=table}} || [[Indonesia]] || [[Southeast Sulawesi]] || 
+|-
+|_row_count || [[Stefansson Island]] || {{convert|4490.11|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Madura|Madura Island]] || {{convert|4481.54|km2|disp=table}} || [[Indonesia]] || [[East Java]] || 
+|-
+|_row_count || [[West Falkland]] || {{convert|4450.32|km2|disp=table}} || [[Falkland Islands]] ||  || A [[British Overseas Territories|British Overseas Territory]] administered by the United Kingdom and [[Falkland Islands sovereignty dispute|disputed by Argentina]] who refer to them as ''Islas Malvinas''<ref name=falkdis/>
+|-
+|_row_count || [[Cebu]] || {{convert|4446.53|km2|disp=table}} || [[Philippines]] || [[Central Visayas]] || 
+|-
+|_row_count || [[Kangaroo Island]] || {{convert|4412.31|km2|disp=table}} || [[Australia]] || [[South Australia]] || 
+|-
+|_row_count || [[Admiralty Island]] || {{convert|4396.00|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Hoste Island]] || {{convert|4251.45|km2|disp=table}} || [[Chile]] || [[Magallanes Region]] || 
+|-
+|_row_count || [[Baranof Island]] || {{convert|4224.87|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Nunivak Island]] || {{convert|4176.77|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Nias]] || {{convert|4150.05|km2|disp=table}} || [[Indonesia]] || [[North Sumatra]] || 
+|-
+|_row_count || [[Unimak Island]] || {{convert|4047.19|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Espiritu Santo]] || {{convert|3959.58|km2|disp=table}} || [[Vanuatu]] || [[Sanma Province]] || 
+|-
+|_row_count || [[Adelaide Island]] || {{convert|3900.04|km2|disp=table}} ||  || [[Antarctica]] || [[Territorial claims in Antarctica|Antarctic territorial claims]] by Argentina Chile and United Kingdom
+|-
+|_row_count || [[Siberut]] || {{convert|3847.75|km2|disp=table}} || [[Indonesia]] || [[West Sumatra]] || 
+|-
+|_row_count || [[Santa Isabel (island)|Santa Isabel Island]] || {{convert|3812.17|km2|disp=table}} || [[Solomon Islands]] || [[Isabel Province]] || 
+|-
+|_row_count || [[Bohol]] || {{convert|3793.73|km2|disp=table}} || [[Philippines]] || [[Central Visayas]] || 
+|-
+|_row_count || [[Malaita]] || {{convert|3749.11|km2|disp=table}} || [[Solomon Islands]] || [[Malaita Province]] || 
+|-
+|_row_count || [[Milne Land]] || {{convert|3713.42|km2|disp=table}} || [[Danish Realm]]<br/>(Kingdom of Denmark) || [[Greenland]] || 
+|-
+|_row_count || <!--Do not link as it's not the same island; see talk page-->[[Korff Ice Rise]] || {{convert|3708.37|km2|disp=table}} ||  || [[Antarctica]] || Listed as Pourquoi Pas Island by the USGS and located at {{coord|78|48|55|S|68|38|40|W|type:isle_region:AQ|name=Pourquoi Pas Island}}
+|-
+|_row_count || [[Euboea]] || {{convert|3667.18|km2|disp=table}} || [[Greece]] || [[Central Greece (administrative region)|Central Greece]] || 
+|-
+|_row_count || [[Ilha Grande de Gurupá]] || {{convert|3644.20|km2|disp=table}} || [[Brazil]] || [[Pará]] || [[River island]]
+|-
+|_row_count || [[Stange Sound#Spaatz Island|Spaatz Island]] || {{convert|3634.66|km2|disp=table}} ||  || [[Antarctica]] || [[Territorial claims in Antarctica|Antarctic territorial claims]] by Chile and United Kingdom
+|-
+|_row_count || [[Mallorca]] || {{convert|3629.96|km2|disp=table}} || [[Spain]] || [[Balearic Islands]] || 
+|-
+|_row_count || [[Socotra]] || {{convert|3619.23|km2|disp=table}} || [[Yemen]] || [[Socotra Governorate]] || 
+|-
+|_row_count || [[Tupinambarana]]<br>(northern part)<ref name='gg-sa'/>{{efn-ua|name=fn2}} || {{convert|3600|km2|disp=table}} || [[Brazil]] || [[Amazonas (Brazilian state)|Amazonas]] || 
+|-
+|_row_count || [[South Georgia]] || {{convert|3561.44|km2|disp=table}} || [[South Georgia and the South Sandwich Islands]] ||  || Part of the [[British Overseas Territories]] under sovereignty of the United Kingdom
+|-
+|_row_count || [[Long Island]] || {{convert|3504.79|km2|disp=table}} || [[United States]] || [[New York (state)|New York]] || 
+|-
+|_row_count || Bear Island{{efn-ua|name=fn2}}<ref name="jc2"/> || {{convert|3500|km2|disp=table}} ||  || [[Antarctica]] || Unclaimed island
+|-
+|_row_count || [[Andros, The Bahamas|North Andros Island]] || {{convert|3427.04|km2|disp=table}} || [[The Bahamas]] || [[North Andros|North]] and [[Central Andros]] || 
+|-
+|_row_count || [[Traill Island]] || {{convert|3407.67|km2|disp=table}} || [[Danish Realm]]<br/>(Kingdom of Denmark) || [[Greenland]] || 
+|-
+|_row_count || [[Yamdena]] || {{convert|3282.79|km2|disp=table}} || [[Indonesia]] || [[Maluku (province)|Maluku]] || 
+|-
+|_row_count || [[Vaygach Island]] || {{convert|3213.05|km2|disp=table}} || [[Russia]] || [[Arkhangelsk Oblast]] || 
+|-
+|_row_count || [[Masbate Island]] || {{convert|3204.56|km2|disp=table}} || [[Philippines]] || [[Bicol Region]] || 
+|-
+|_row_count || [[Iturup]]<br/>(Etorofu, Ituruo) || {{convert|3163.42|km2|disp=table}} || [[Russia]] || [[Sakhalin Oblast]] || [[List of territorial disputes|Territorial dispute]] initially part of Japan's [[Hokkaido]] region and [[Prefectures of Japan|prefecture]] then claimed by Russia
+|-
+|_row_count || [[Mansel Island]] || {{convert|3162.26|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Choiseul Island]] || {{convert|3126.61|km2|disp=table}} || [[Solomon Islands]] || [[Choiseul Province]] || 
+|-
+|_row_count || [[Akimiski Island]] || {{convert|3112.89|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Makira]]<br/>(San Cristóbal) || {{convert|3084.69|km2|disp=table}} || [[Solomon Islands]] || [[Makira-Ulawa Province]] || 
+|-
+|_row_count || [[Dalton Iceberg Tongue]] || {{convert|3065.64|km2|disp=table}} ||  || [[Antarctica]] || Listed as Drygalski Island<!--Do not link as it's not the same island; see talk page--> by the USGS and located at {{coord|66|11|34|S|121|40|50|E|type:isle_region:AQ|name=Drygalski Island}}
+|-
+|_row_count || [[Waigeo]] || {{convert|3031.90|km2|disp=table}} || [[Indonesia]] || [[West Papua (province)|West Papua]] || 
+|-
+|_row_count || [[Gotland]] || {{convert|3022.01|km2|disp=table}} || [[Sweden]] || [[Gotland County]] || 
+|-
+|_row_count || [[Funen]]<br>(Fyn) || {{convert|2987.25|km2|disp=table}} || [[Danish Realm]]<br/>(Kingdom of Denmark) || Denmark, [[Region of Southern Denmark|Southern Denmark Region]] || 
+|-
+|_row_count || [[Muna Island]] || {{convert|2955.70|km2|disp=table}} || [[Indonesia]] || [[Southeast Sulawesi]] || 
+|-
+|_row_count || [[Taliabu Island Regency]] || {{convert|2944.65|km2|disp=table}} || [[Indonesia]] || [[North Maluku]] || 
+|-
+|_row_count || [[Peleng]] || {{convert|2944.65|km2|disp=table}} || [[Indonesia]] || [[Central Sulawesi]] || 
+|-
+|_row_count || [[Moresby Island]] || {{convert|2929.22|km2|disp=table}} || [[Canada]] || [[British Columbia]] || 
+|-
+|_row_count || [[Revillagigedo Island]] || {{convert|2928.88|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Kupreanof Island]] || {{convert|2852.29|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Borden Island]] || {{convert|2795.95|km2|disp=table}} || [[Canada]] || [[Northwest Territories]] and [[Nunavut]] || 
+|-
+|_row_count || [[Manitoulin Island]]{{efn-ua|name=fn2}}<ref name="jc3">{{cite web |url=http://www.worldislandinfo.com/LAKEV1.htm |title=Joshua Calder's World Island Info - Largest Lake Islands of the World |publisher=Worldislandinfo.com |access-date=2016-01-30 |archive-url=https://web.archive.org/web/20110928120332/http://www.worldislandinfo.com/LAKEV1.htm |archive-date=2011-09-28}}</ref> || {{convert|2766|km2|disp=table}} || [[Canada]] || [[Ontario]] || Largest [[lake island]] (including both freshwater and saltwater lakes)
+|-
+|_row_count || [[Santa Inés Island]]<br>(Santa Inez) || {{convert|2729.04|km2|disp=table}} || [[Chile]] || [[Magallanes Region]] || 
+|-
+|_row_count || [[Saaremaa]] || {{convert|2701.51|km2|disp=table}} || [[Estonia]] || [[Saare County]] (Saaremaa) || 
+|-
+|_row_count || [[Unalaska Island]] || {{convert|2698.41|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Wetar]] || {{convert|2633.17|km2|disp=table}} || [[Indonesia]] || [[Maluku (province)|Maluku]] || 
+|-
+|_row_count || [[Zemlya Georga]] || {{convert|2620.44|km2|disp=table}} || [[Russia]] || [[Arkhangelsk Oblast]] || 
+|-
+|_row_count || [[Biak]] || {{convert|2523.65|km2|disp=table}} || [[Indonesia]] || [[Papua (Indonesian province)|Papua]] || 
+|-
+|_row_count || [[Réunion]]<br/>(main island) || {{convert|2520.23|km2|disp=table}} || [[France]] || [[Réunion]] ||  [[Overseas departments and regions of France|Overseas department]]
+|-
+|_row_count || [[Navarino Island]] || {{convert|2513.86|km2|disp=table}} || [[Chile]] || [[Magallanes Region]] || 
+|-
+|_row_count || [[Obi (island)|Obi]]<br>(Obira) || {{convert|2480.01|km2|disp=table}} || [[Indonesia]] || [[North Maluku]] || 
+|-
+|_row_count || [[James Ross Island]] || {{convert|2460.23|km2|disp=table}} ||  || [[Antarctica]] || [[Territorial claims in Antarctica|Antarctic territorial claims]] by Argentina Chile and United Kingdom
+|-
+|_row_count || [[Ross Island]]<br>(Beaufort Island) || {{convert|2416.35|km2|disp=table}} ||  || [[Antarctica]] || [[Territorial claims in Antarctica|Antarctic territorial claim]] by New Zealand
+|-
+|_row_count || [[Trangan]] || {{convert|2413.07|km2|disp=table}} || [[Indonesia]] || [[Maluku (province)|Maluku]] || 
+|-
+|_row_count || [[Caviana|Outer Caviana]] || {{convert|2406.41|km2|disp=table}} || [[Brazil]] || [[Pará]] || || 
+|-
+|_row_count || [[Ymer Island]] || {{convert|2390.60|km2|disp=table}} || [[Danish Realm]]<br/>{{nowrap|(Kingdom of Denmark)}} || [[Greenland]] || 
+|-
+|_row_count || [[Princess Royal Island]] || {{convert|2294.15|km2|disp=table}} || [[Canada]] || [[British Columbia]] || 
+|-
+|_row_count || [[Morotai Island Regency|Morotai]] || {{convert|2290.52|km2|disp=table}} || [[Indonesia]] || [[North Maluku]] || 
+|-
+|_row_count || [[Groote Eylandt]] || {{convert|2289.96|km2|disp=table}} || [[Australia]] || [[Northern Territory]] || 
+|-
+|_row_count || [[Yapen]] || {{convert|2288.50|km2|disp=table}} || [[Indonesia]] || [[Papua (province)|Papua]] || 
+|-
+|_row_count || [[Nelson Island (Alaska)|Nelson Island]] || {{convert|2281.18|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Cornwall Island (Nunavut)|Cornwall Island]] || {{convert|2265.48|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Hinnøya]]<br>(Hinno) || {{convert|2239.07|km2|disp=table}} || [[Norway]] || [[Nordland]] and [[Troms]] || 
+|-
+|_row_count || [[Charcot Island]] || {{convert|2197.30|km2|disp=table}} ||  || [[Antarctica]] || [[Territorial claims in Antarctica|Antarctic territorial claims]] by Chile and United Kingdom
+|-
+|_row_count || [[Isla de la Juventud]] || {{convert|2196.86|km2|disp=table}} || [[Cuba]] || [[Isla de la Juventud]] || 
+|-
+|_row_count || [[Lewis and Harris]] || {{convert|2171.72|km2|disp=table}} || [[United Kingdom]] || [[Scotland]] || 
+|-
+|_row_count || [[Ayon Island]] || {{convert|2156.06|km2|disp=table}} || [[Russia]] || [[Chukotka Autonomous Okrug]] || 
+|-
+|_row_count || [[Alor Island]] || {{convert|2132.41|km2|disp=table}} || [[Indonesia]] || [[East Nusa Tenggara]] || 
+|-
+|_row_count || [[Laut Island]] || {{convert|2103.50|km2|disp=table}} || [[Indonesia]] || [[South Kalimantan]] || 
+|-
+|_row_count || [[Margarita Island (Colombia)|Margarita Island]]{{efn-ua|name=fn2}}<ref name='gg-sa'/> || {{convert|2100|km2|disp=table}} || [[Colombia]] || [[Bolívar Department]] || An inland [[river island]] in the [[Magdalena River]] not to be confused with the [[Margarita Island]] a Caribbean Venezuelan island
+|-
+|_row_count || [[Misool]] || {{convert|2097.39|km2|disp=table}} || [[Indonesia]] || [[West Papua (province)|West Papua]] || 
+|-
+|_row_count || [[Magdalena Island, Aysén Region|Magdalena Island]] || {{convert|2082.22|km2|disp=table}} || [[Chile]] || [[Aysén Region]] || 
+|-
+|_row_count || [[Anvers Island]] || {{convert|2066.83|km2|disp=table}} ||  || [[Antarctica]] || [[Territorial claims in Antarctica|Antarctic territorial claims]] by Argentina Chile and United Kingdom
+|-
+|_row_count || [[New Georgia]] || {{convert|2065.75|km2|disp=table}} || [[Solomon Islands]] || [[Western Province (Solomon Islands)|Western Province]] || 
+|-
+|_row_count || [[Malakula]] || {{convert|2058.20|km2|disp=table}} || [[Vanuatu]] || ([[Malampa Province]]) || 
+|-
+|_row_count || [[Tenerife]] || {{convert|2047.17|km2|disp=table}} || [[Spain]] || [[Canary Islands]] || 
+|-
+|_row_count || [[Paramushir]] || {{convert|2030.79|km2|disp=table}} || [[Russia]] || [[Sakhalin Oblast]] || 
+|-
+|_row_count || [[René-Levasseur Island]]{{efn-ua|name=fn2}}<ref name="jc3"/> || {{convert|2020|km2|disp=table}} || [[Canada]] || [[Quebec]]  || Largest [[artificial island]] and second largest lake island<ref>{{Cite news|url=http://www.geocurrents.info/geonotes/rene-levasseur-the-worlds-second-largest-island-in-a-lake|title=René-Levasseur: The World's Second Largest Island in a Lake?|work=GeoCurrents|access-date=21 July 2026}}</ref>
+|-
+|_row_count || [[Kuiu Island]] || {{convert|1991.52|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Wilczek Land]]<br>(Vil'cheka) || {{convert|1970.29|km2|disp=table}} || [[Russia]] || [[Arkhangelsk Oblast]] || 
+|-
+|_row_count || [[Bioko]] || {{convert|1949.50|km2|disp=table}} || [[Equatorial Guinea]] || [[Bioko Norte]] and [[Bioko Sur]] || 
+|-
+|_row_count || [[Karaginsky Island]] || {{convert|1926.06|km2|disp=table}} || [[Russia]] || [[Kamchatka Krai]] || 
+|-
+|_row_count || [[Žitný ostrov]]{{efn-ua|name=fn2}}<ref name=ryei>{{cite journal|title=Influence of surface water level fluctuation and riverbed sediment deposits on groundwater regime |first1=Márta Koczka |last1=Bara |first2=Yvetta |last2=Velísková |first3=Renáta |last3=Dulovičová |first4=Radoslav |last4=Schügerl |journal=Journal of Hydrology and Hydromechanics |date=15 August 2014 |volume=62 |issue=3 |pages=177–185 |doi=10.2478/johh-2014-0030 |doi-access=free }}</ref><br>Rye Island) || {{convert|1900|km2|disp=table}} || [[Slovakia]] || [[Bratislava Region|Bratislava]], [[Trnava Region|Trnava]], and [[Nitra Region|Nitra]] regions || [[River island]]
+|-
+|_row_count || [[Maui]] || {{convert|1893.19|km2|disp=table}} || [[United States]] || [[Hawaii]] || 
+|-
+|_row_count || [[Mauritius]]<br/>(main island) || {{convert|1872.95|km2|disp=table}} || [[Mauritius]] ||   || 
+|-
+|_row_count || [[Bolshoy Begichev Island]] || {{convert|1868.56|km2|disp=table}} || [[Russia]] || [[Sakha Republic]] || 
+|-
+|_row_count || [[Flaherty Island]] || {{convert|1861.56|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Manus Island]] || {{convert|1859.34|km2|disp=table}} || [[Papua New Guinea]] || [[Manus Province]] || 
+|-
+|_row_count || [[Jeju Island]] || {{convert|1845.43|km2|disp=table}} || [[South Korea]] || [[Jeju Province]] || 
+|-
+|_row_count || [[Afognak Island]] || {{convert|1833.70|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Bacan Islands|Bacan Island]] || {{convert|1823.46|km2|disp=table}} || [[Indonesia]] || [[North Maluku]] || 
+|-
+|_row_count || [[Bolshoy Shantar Island]] || {{convert|1821.99|km2|disp=table}} || [[Russia]] || [[Khabarovsk Krai]] || 
+|-
+|_row_count || [[Bely Island]] || {{convert|1799.92|km2|disp=table}} || [[Russia]] || [[Yamalo-Nenets Autonomous Okrug]] || 
+|-
+|_row_count || [[Nares Land]] || {{convert|1782.84|km2|disp=table}} || [[Danish Realm]]<br/>(Kingdom of Denmark) || [[Greenland]] || 
+|-
+|_row_count || [[Kobroor]] || {{convert|1762.50|km2|disp=table}} || [[Indonesia]] || [[Maluku (province)|Maluku]] || 
+|-
+|_row_count || [[Umnak]] || {{convert|1759.41|km2|disp=table}} || [[United States]] || [[Alaska]] || Unnamed on map
+|-
+|_row_count || [[Simeulue]] || {{convert|1750.02|km2|disp=table}} || [[Indonesia]] || [[Aceh]] || 
+|-
+|_row_count || [[Air Force Island]] || {{convert|1737.74|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Richards Island]] || {{convert|1728.47|km2|disp=table}} || [[Canada]] || [[Northwest Territories]] || 
+|-
+|_row_count || {{nowrap|[[Geographical Society Island]]}} || {{convert|1724.56|km2|disp=table}} || [[Danish Realm]]<br/>(Kingdom of Denmark) || [[Greenland]] || 
+|-
+|_row_count || [[Savaiʻi]] || {{convert|1714.47|km2|disp=table}} || [[Samoa]] || [[Faʻasaleleaga]], [[Gagaʻemauga]], [[Gagaʻifomauga]], [[Vaisigano]], [[Satupaʻitea]], and [[Palauli]] || 
+|-
+|_row_count || [[Stewart Island]]<br/>(Rakiura) || {{convert|1705.12|km2|disp=table}} || [[New Zealand]] || [[Southland Region]] || 
+|-
+|_row_count || [[Smyley Island]] || {{convert|1691.88|km2|disp=table}} ||  || [[Antarctica]] || [[Territorial claims in Antarctica|Antarctic territorial claims]] by Chile and United Kingdom
+|-
+|_row_count || [[K'gari]]<br>(Fraser Island) || {{convert|1672.18|km2|disp=table}} || [[Australia]] || [[Queensland]] ||  
+|-
+|_row_count || [[Fuerteventura]] || {{convert|1671.28|km2|disp=table}} || [[Spain]] || [[Canary Islands]] || 
+|-
+|_row_count || [[Salawati]] || {{convert|1670.31|km2|disp=table}} || [[Indonesia]] || [[West Papua (province)|West Papua]] || 
+|-
+|_row_count || [[Isle of Skye]] || {{convert|1655.88|km2|disp=table}} || [[United Kingdom]] || [[Scotland]] || 
+|-
+|_row_count || [[Graham Bell Island]] || {{convert|1650.79|km2|disp=table}} || [[Russia]] || [[Arkhangelsk Oblast]] || 
+|-
+|_row_count || [[Lesbos]]<br>(Lesvos) || {{convert|1637.99|km2|disp=table}} || [[Greece]] || [[North Aegean]] || 
+|-
+|_row_count || [[Pioneer Island (Russia)|Pioneer Island]] || {{convert|1635.44|km2|disp=table}} || [[Russia]] || [[Krasnoyarsk Krai]] || 
+|-
+|_row_count || [[Soisalo]]{{efn-ua|name=fn2}}<ref name="autogenerated3">{{cite web|url=http://personal.inet.fi/koti/kauko.huotari/saaret.htm |title=Suomen suurimmat saaret |publisher=Kauko Huotari |access-date=1 August 2010 |archive-url=https://web.archive.org/web/20100412133934/http://personal.inet.fi/koti/kauko.huotari/saaret.htm |archive-date=12 April 2010 }}</ref> || {{convert|1635|km2|disp=table}} || [[Finland]] || [[North Savo|North]] and [[South Savo]] || 
+|-
+|_row_count || [[Natuna Besar]] || {{convert|1633.38|km2|disp=table}} || [[Indonesia]] || [[Riau Islands]] || 
+|-
+|_row_count || [[Bathurst Island (Northern Territory)|Bathurst Island]] || {{convert|1624.61|km2|disp=table}} || [[Australia]] || [[Northern Territory]] || 
+|-
+|_row_count || [[Desolación Island]] || {{convert|1616.91|km2|disp=table}} || [[Chile]] || [[Magallanes Region]] || 
+|-
+|_row_count || [[Unguja]]<br/>(Zanzibar) || {{convert|1601.54|km2|disp=table}} || [[Tanzania]] || [[Unguja North Region|Unguja North]], [[Unguja South Region|Unguja South]], and [[Mjini Magharibi Region|Mjini Magharibi]] regions || 
+|-
+|_row_count || [[Tebing Tinggi Island]]<br/>(Rantau) || {{convert|1592.40|km2|disp=table}} || [[Indonesia]] || [[Riau]] || 
+|-
+|_row_count || [[Senja]] || {{convert|1579.54|km2|disp=table}} || [[Norway]] || [[Troms]] || 
+|-
+|_row_count || [[Gran Canaria]] || {{convert|1566.15|km2|disp=table}} || [[Spain]] || [[Canary Islands]] || 
+|-
+|_row_count || [[Oʻahu]] || {{convert|1559.82|km2|disp=table}} || [[United States]] || [[Hawaii]] || 
+|-
+|_row_count || [[Tanahbesar]]<br/>(Wokam, Aru) || {{convert|1548.66|km2|disp=table}} || [[Indonesia]] || [[Maluku (province)|Maluku]] || 
+|-
+|_row_count || [[Joinville Island]] || {{convert|1546.53|km2|disp=table}} ||  || [[Antarctica]] || [[Territorial claims in Antarctica|Antarctic territorial claims]] by Argentina Chile and United Kingdom
+|-
+|_row_count || [[Eglinton Island]] || {{convert|1538.91|km2|disp=table}} || [[Canada]] || [[Northwest Territories]] || 
+|-
+|_row_count || Great [[Inagua]] || {{convert|1536.17|km2|disp=table}} || [[The Bahamas]] || [[Inagua]] || 
+|-
+|_row_count || [[Dawson Island]] || {{convert|1519.94|km2|disp=table}} || [[Chile]] || [[Magallanes Region]] || 
+|-
+|_row_count || [[Middle Andaman Island]] || {{convert|1508.44|km2|disp=table}} || [[India]] || [[Andaman and Nicobar Islands]] || 
+|-
+|_row_count || [[Rupat]] || {{convert|1505.00|km2|disp=table}} || [[Indonesia]] || [[Riau]] || 
+|-
+|_row_count || [[Copper Island]]{{efn-ua|name=fn2}}<ref name=copper/> || {{convert|560|mi2|disp=table|order=flip}} || [[United States]] || [[Michigan]] || Inland island, separated from the rest of the [[Keweenaw Peninsula]] by Portage Lake and the [[Keweenaw Waterway]]<ref name=copper>{{cite web|url=https://www.visitkeweenaw.com/blog/post/is-michigans-largest-island-hiding-in-the-keweenaw-peninsula/ |title=Is Michigan's Largest Island Hiding in the Keweenaw Peninsula? |first1=Brad |last1=Barnett |date=28 July 2022 |access-date=8 August 2024}}</ref>
+|-
+|_row_count || [[Qeshm Island]] || {{convert|1495.86|km2|disp=table}} || [[Iran]] || [[Hormozgan province]] || 
+|-
+|_row_count || [[Kunashir]]<br/>(Kunashiri) || {{convert|1468.06|km2|disp=table}} || [[Russia]] || [[Sakhalin Oblast]] || [[List of territorial disputes|Territorial dispute]] initially part of Japan ([[Hokkaido|Hokkaidō]] [[List of regions of Japan|region]] and [[Prefectures of Japan|prefecture]] then claimed by Russia
+|-
+|_row_count || [[Clavering Island]] || {{convert|1457.09|km2|disp=table}} || [[Danish Realm]]<br/>(Kingdom of Denmark) || [[Greenland]] || 
+|-
+|_row_count || [[Catanduanes]] || {{convert|1451.16|km2|disp=table}} || [[Philippines]] || [[Bicol Region]] || 
+|-
+|_row_count || [[Chongming Island]] || {{convert|1448.43|km2|disp=table}} || [[China]] || [[Shanghai]] || 
+|-
+|_row_count || [[Kauaʻi]] || {{convert|1445.69|km2|disp=table}} || [[United States]] || [[Hawaii]] || 
+|-
+|_row_count || [[Latady Island]] || {{convert|1425.19|km2|disp=table}} ||  || [[Antarctica]] || [[Territorial claims in Antarctica|Antarctic territorial claims]] by Chile and United Kingdom
+|-
+|_row_count || [[Urup]] || {{convert|1422.34|km2|disp=table}} || [[Russia]] || [[Sakhalin Oblast]] || 
+|-
+|_row_count || [[Rhodes]]<br>(Rodhos) || {{convert|1405.94|km2|disp=table}} || [[Greece]] || [[South Aegean]] || 
+|-
+|_row_count || [[Ramree Island]] || {{convert|1405.69|km2|disp=table}} || [[Myanmar]] || [[Rakhine State]] || 
+|-
+|_row_count || [[Pitt Island (Canada)|Pitt Island]] || {{convert|1398.55|km2|disp=table}} || [[Canada]] || [[British Columbia]] || 
+|-
+|_row_count || [[Vicosa Island]] || {{convert|1389.62|km2|disp=table}} || [[Brazil]] || [[Pará]] || 
+|-
+|_row_count || [[Graham Island (Nunavut)|Graham Island]] || {{convert|1376.93|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Ostrov Khardang-Sise]] || {{convert|1376.93|km2|disp=table}} || [[Russia]] || [[Sakha Republic]] ||
+|-
+|_row_count || [[Flinders Island]]<br>(Flinders Land) || {{convert|1363.82|km2|disp=table}} || [[Australia]] || [[Tasmania]] || 
+|-
+|_row_count || [[Öland]] || {{convert|1359.28|km2|disp=table}} || [[Sweden]] || [[Kalmar County]] || 
+|-
+|_row_count || [[North Andaman Island]] || {{convert|1356.34|km2|disp=table}} || [[India]] || [[Andaman and Nicobar Islands]] || 
+|-
+|_row_count || [[Nottingham Island]] || {{convert|1349.62|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Fergusson Island]] || {{convert|1335.35|km2|disp=table}} || [[Papua New Guinea]] || [[Milne Bay Province]] || 
+|-
+|_row_count || [[Lougheed Island]] || {{convert|1331.12|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Bhola Island]] || {{convert|1294.54|km2|disp=table}} || [[Bangladesh]] || [[Barisal Division]] || 
+|-
+|_row_count || [[Aracena Island]] || {{convert|1289.04|km2|disp=table}} || [[Chile]] || [[Magallanes Region]] || 
+|-
+|_row_count || [[Lembata]]<br/>(Lomblen) || {{convert|1273.00|km2|disp=table}} || [[Indonesia]] || [[East Nusa Tenggara]] || 
+|-
+|_row_count || [[Barentsøya]]<br/>(Barents) || {{convert|1267.85|km2|disp=table}} || [[Norway]] || [[Svalbard]] || 
+|-
+|_row_count || [[Rote Island]] || {{convert|1254.09|km2|disp=table}} || [[Indonesia]] || [[East Nusa Tenggara]] || 
+|-
+|_row_count || [[South Andaman Island]] || {{convert|1253.41|km2|disp=table}} || [[India]] || [[Andaman and Nicobar Islands]] || 
+|-
+|_row_count || [[Morfil Island]]{{efn-ua|name=fn2}}<ref name='finstat-01'>{{cite web|url=http://www.stat.fi:80/tup/maanum/01_maantieteellisia_tietoja_aihepiireittain.xls|title=01. Maantieteellisiä tietoja aihepiireittäin (Geographical data by theme) |website=Statistics Finland|access-date=3 October 2025 |archive-url=https://web.archive.org/web/20090902052751if_/http://www.stat.fi:80/tup/maanum/01_maantieteellisia_tietoja_aihepiireittain.xls|archive-date=2 September 2009|date=28 August 2009}}</ref> || {{convert|1250|km2|disp=table}} || [[Senegal]] || [[Saint-Louis region]] || Inland island
+|-
+|_row_count || [[Lolland]] || {{convert|1246.48|km2|disp=table}} || [[Danish Realm]]<br/>(Kingdom of Denmark) || [[Denmark]], [[Region Zealand]] || 
+|-
+|_row_count || [[Shannon Island]] || {{convert|1245.12|km2|disp=table}} || [[Danish Realm]]<br/>(Kingdom of Denmark) || [[Greenland]] || 
+|-
+|_row_count || [[Basilan]] || {{convert|1244.38|km2|disp=table}} || [[Philippines]] || [[Autonomous Region in Muslim Mindanao]] and [[Zamboanga Peninsula]] || 
+|-
+|_row_count || [[New Hanover Island]]<br/>(Lavongai) || {{convert|1223.84|km2|disp=table}} || [[Papua New Guinea]] || [[New Ireland Province]] || 
+|-
+|_row_count || [[Mangole Island]] || {{convert|1219.54|km2|disp=table}} || [[Indonesia]] || [[North Maluku]] || 
+|-
+|_row_count || [[Campana Island]] || {{convert|1213.35|km2|disp=table}} || [[Chile]] || [[Aysén Region]] || 
+|-
+|_row_count || [[Okinawa Island]] || {{convert|1209.31|km2|disp=table}} || [[Japan]] || [[Ryukyu Islands]], [[Okinawa Prefecture]] and [[Kyushu]] || 
+|-
+|_row_count || [[Södertörn]]{{efn-ua|name=fn2}}<ref>{{cite web |url=http://www.scb.se/sv_/Hitta-statistik/Statistik-efter-amne/Miljo/Markanvandning/Kust-strander-och-oar/13042/13049/21205/ |title=De 50 största öarna|archive-url=https://web.archive.org/web/20141213010449/http://www.scb.se/sv_/Hitta-statistik/Statistik-efter-amne/Miljo/Markanvandning/Kust-strander-och-oar/13042/13049/21205/ |archive-date=13 December 2014}}</ref> || {{convert|120.96|km2|disp=table}} || [[Sweden]] || [[Stockholm County]] || A roughly triangular peninsula and artificial island
+|-
+|_row_count || [[Tiburón Island]] || {{convert|1201.84|km2|disp=table}} || [[Mexico]] || [[Sonora]] || 
+|-
+|_row_count || [[Wales Island (Nunavut)|Wales Island]] || {{convert|1176.81|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Bering Island]] || {{convert|1173.87|km2|disp=table}} || [[Russia]] || [[Kamchatka Krai]] || 
+|-
+|_row_count || [[Bintan Island]] || {{convert|1168.49|km2|disp=table}} || [[Indonesia]] || [[Riau Islands]] || 
+|-
+|_row_count || [[Byam Martin Island]] || {{convert|1164.26|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Clarence Island, Chile|Clarence Island]] || {{convert|1162.79|km2|disp=table}} || [[Chile]] || [[Magallanes Region]] || 
+|-
+|_row_count || [[Abbot Ice Shelf#Sherman Island|Sherman Island]]{{efn-ua|name=fn2}}<ref>{{cite web |url=https://yabaha.net/dahl/isldb/INY.htm#52 |title=Sherman |date=28 May 1989 |access-date=21 July 2026 |publisher=Dahl, Arthur Lyon. 1991. IUCN/UNEP Island Directory. UNEP Regional Seas Directories and Bibliographies, No. 35, Nairobi, Kenya. 573 p.}}</ref> || {{convert|1158.6|km2|disp=table}} ||  || [[Antarctica]] || 
+|-
+|_row_count || [[King George Island (South Shetland Islands)|King George Island]] || {{convert|1148.73|km2|disp=table}} ||  || [[Antarctica]] || [[Territorial claims in Antarctica|Antarctic territorial claims]] by Argentina Chile and United Kingdom
+|-
+|_row_count || [[Abaco Islands|Great Abaco]] || {{convert|1141.69|km2|disp=table}} || [[The Bahamas]] || [[North Abaco|North]] [[Central Abaco|Central]] and [[South Abaco]] || 
+|-
+|_row_count || [[Lifou Island]] || {{convert|1140.40|km2|disp=table}} || [[France]] || [[New Caledonia]] || [[Overseas France#Sui generis collectivity|Sui generis collectivity]]
+|-
+|_row_count || [[Madre de Dios Island]] || {{convert|1138.21|km2|disp=table}} || [[Chile]] || [[Magallanes Region]] || 
+|-
+|_row_count || [[Upolu]] || {{convert|1133.16|km2|disp=table}} || [[Samoa]] || [[Tuamasaga]], [[Aʻana]], [[Aiga-i-le-Tai]], [[Atua (district)|Atua]], [[Vaʻa-o-Fonoti]], and [[Gagaʻemauga]] || 
+|-
+|_row_count || [[Île Vanier]] || {{convert|1122.77|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Rowley Island]] || {{convert|1119.79|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Padang Island]]<br>(Pulau Pandang) || {{convert|1118.43|km2|disp=table}} || [[Indonesia]] || [[Riau]] || 
+|-
+|_row_count || [[Martinique]] || {{convert|1113.42|km2|disp=table}} || [[France]] || [[Martinique]]  || [[Overseas departments and regions of France|Overseas department]]
+|-
+|_row_count || [[Nunaktuk Island]] || {{convert|1107.59|km2|disp=table}} || [[United States]] || [[Yukon–Kuskokwim Delta]] || 
+|-
+|_row_count || [[King Island (Tasmania)|King Island]] || {{convert|1099.49|km2|disp=table}} || [[Australia]] || [[Tasmania]] || 
+|-
+|_row_count || [[Abbot_Ice_Shelf#Farwell_Island|Farwell Island]] || {{convert|1095.81|km2|disp=table}} ||  || [[Antarctica]] || Located at {{coord|72|48|46|S|91|07|08|W|type:isle_region:AQ|name=Unnamed island (1,095.81)}}, unnamed on map
+|-
+|_row_count || [[Oleny Island]]<br/>(Oleniy Island) || {{convert|1072.71|km2|disp=table}} || [[Russia]] || [[Yamalo-Nenets Autonomous Okrug]] || 
+|-
+|_row_count || [[Sääminginsalo]]{{efn-ua|name=fn2}}<ref name="autogenerated3" /> || {{convert|1069|km2|disp=table}} || Finland || [[South Savo]] || 
+|-
+|_row_count || [[Cameron Island]] || {{convert|1062.19|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Tahiti]] || {{convert|1051.29|km2|disp=table}} || [[France]] || [[French Polynesia]]  || [[Overseas collectivity]]
+|-
+|_row_count || [[Atka Island]] || {{convert|1049.05|km2|disp=table}} || [[United States]] || [[Alaska]] || 
+|-
+|_row_count || [[Cape Cod]] || {{convert|1047.33|km2|disp=table}} || [[United States]] || [[Massachusetts]] || Peninsula separated from continent by channel; [[United States Geological Survey|USGS]] counts it as island
+|-
+|_row_count || [[Hiiumaa]] || {{convert|1044.97|km2|disp=table}} || [[Estonia]] || [[Hiiu County]] (Hiiumaa) || 
+|-
+|_row_count || [[Serrano Island]] || {{convert|1034.93|km2|disp=table}} || [[Chile]] || [[Aysén Region]] || 
+|-
+|_row_count || [[Banks Island (British Columbia)|Banks Island]] || {{convert|1034.18|km2|disp=table}} || [[Canada]] || [[British Columbia]] || 
+|-
+|_row_count || [[Grande Comore]] || {{convert|1018.61|km2|disp=table}} || [[Comoros]] || [[Grande Comore]] || 
+|-
+|_row_count || [[Mornington Island]] || {{convert|1017.90|km2|disp=table}} || [[Australia]] || [[Queensland]] || 
+|-
+|_row_count || [[Resolution Island (Nunavut)|Resolution Island]] || {{convert|1011.63|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Nagjuttuuq]]<br>(Vansittart) || {{convert|1008.89|km2|disp=table}} || [[Canada]] || [[Nunavut]] || 
+|-
+|_row_count || [[Alexandra Land]]<br/>(Zemlya Aleksandry) || {{convert|1008.11|km2|disp=table}} || [[Russia]] || [[Arkhangelsk Oblast]] || 
+|}
+}}
+
+==Other areas of note==
+
+{{Unreferenced section|date=July 2026}}
+
+An island, with an area of {{cvt|8500|km2}}, is said to be formed by the [[Damietta]] and the [[Rosetta]], two [[Distributary|distributaries]] that flow into the [[Nile Delta]] in Egypt. At its given size it would be the 86th largest island.
+
+The [[Ez Zeraf Game Reserve]] consists mainly of Zeraf Island, {{cvt|8000|km2}}, in South Sudan. It is a river island formed by the [[White Nile]] (Bahr el Jebel River) and its [[anabranch]], the [[Bahr el Zeraf]]. At its given size it would be the 91st largest island.
+
+The [[Camargue]], {{cvt|1453|km2}}, in [[Provence-Alpes-Côte d'Azur]], France is sometimes listed as an island. The Camargue would be the 268th largest island.
+
+[[Zhongshan Island]], {{cvt|1055|km2}}, is a river island in [[Guangdong]], China. The status of the island is disputed by China. It would be 322nd largest.
+
+==See also==
+
+{{Portal|Islands}}
+{{div col}}
+* [[List of Antarctic and subantarctic islands]]
+* [[List of countries and dependencies by area]]
+* [[List of countries by largest island]]
+* [[List of divided islands]]
+* [[List of inhabited islands by area]]
+* [[List of islands by highest point]]
+* [[List of islands by name]]
+* [[List of islands by population]]
+* [[List of islands by population density]]
+* [[Lists of islands]]
+* [[Recursive islands and lakes]]
+{{div col end}}
+
+==Notes==
+
+===Continents===
+
+{{reflist|group=Note}}
+===Islands===
+
+{{notelist-ua}}
+==References==
+{{reflist|colwidth=30em}}
+
+==Sources==
+* {{cite web|last1=Haug |first1=Per Ivar |title=Islands of Greenland |url=http://www.ntnu.no/ub/formidl/utgivelser/til_opplysning/to_nr15.php#umeny7 |website=Gazetteer of Greenland |publisher=[[Norwegian University of Science and Technology]] |date=August 2005 |archive-url=https://web.archive.org/web/20110615162130/http://www.ntnu.no/ub/formidl/utgivelser/til_opplysning/to_nr15.php |archive-date=15 June 2011 }}
+* {{cite web|title=Islands by Land Area|url=http://islands.unep.ch/Tiarea.htm|website=Island Directory Tables|publisher=[[United Nations Environment Programme]]|date=18 February 1998}}
+* {{cite web|title=World Island Information|url=http://www.worldislandinfo.com/|website=Joshua Calder's World Island Info|date=2010|archive-url=https://web.archive.org/web/20251109080310/http://www.worldislandinfo.com/|archive-date=9 November 2025}}
+
+==External links==
+* [http://www.globalislands.net/links/islands/islands.php Global Island Network – Island Links Directory]
+
+{{DEFAULTSORT:Islands by area}}
+[[Category:Lists by area|Islands]]
+[[Category:Lists of islands by area|*]]
+[[Category:Lists of islands| ]]

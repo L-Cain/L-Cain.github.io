@@ -1,0 +1,22 @@
+import csv, math
+import matplotlib; matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+rows = list(csv.DictReader(open("dinosaur_inlinks_adjusted.csv")))
+v = np.array([int(r["adjusted_inlinks"]) for r in rows])
+vp = np.maximum(v, 1)
+bins = np.logspace(0, math.ceil(math.log10(vp.max()+1)), 25)
+fig, ax = plt.subplots(figsize=(9,5.2), dpi=200)
+ax.hist(vp, bins=bins, color="#2a6fb0", edgecolor="white", linewidth=1)
+ax.set_xscale("log")
+ax.set_xlabel("Wikipedia pages linking in (log scale; 0 shown at 1)")
+ax.set_ylabel("Number of dinosaur genera")
+ax.set_title(f"How obscure is each dinosaur? Inbound links excl. navbox transclusions, {len(v):,} genera", loc="left", fontsize=13)
+for s in ("top","right"): ax.spines[s].set_visible(False)
+ax.grid(axis="y", color="#e3e3e3", linewidth=.8); ax.set_axisbelow(True)
+ax.text(.98,.92,f"median {int(np.median(v))}\nmean {v.mean():.0f}\nmax {v.max():,}\nzero links: {(v==0).sum()}",transform=ax.transAxes,ha="right",va="top",fontsize=10,color="#333")
+fig.tight_layout(); fig.savefig("dinosaur_inlinks_adjusted_hist.png")
+top = sorted(rows, key=lambda r:-int(r["adjusted_inlinks"]))
+print("top", [(r["entry"], r["adjusted_inlinks"]) for r in top[:8]])
+print("bottom", [(r["entry"], r["adjusted_inlinks"]) for r in top[-5:]])
+print("percentiles", np.percentile(v,[10,25,50,75,90,99]))

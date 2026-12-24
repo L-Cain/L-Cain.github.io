@@ -1,0 +1,2176 @@
+{{Short description|None}}
+{{pp-vandalism|small=yes}}
+[[File:Field dinos 2.jpg|thumb|260px|Mounted skeletons of ''[[Tyrannosaurus]]'' (left) and ''[[Apatosaurus]]'' (right) at the [[AMNH]]]]
+
+<!-- See [[Wikipedia talk:Featured lists]] for an explanation of this and other inclusion tags below -->
+[[Dinosaur]]s are<!-- Please use "are", as the scientific consensus is that birds are modern dinosaurs. --> a diverse group of [[reptile]]s that first appeared during the [[Triassic]] period, between 243 and 233.23&nbsp;[[million years ago]]. They became the dominant terrestrial [[vertebrate]]s after the [[Triassic–Jurassic extinction event]] 201.3&nbsp;million years ago, and their dominance continued throughout the [[Jurassic]] and [[Cretaceous]] periods. The [[fossil]] record demonstrates that [[bird]]s are modern feathered dinosaurs, having [[Evolution of birds|evolved]] from earlier [[theropods]] during the [[Late Jurassic]]. Birds were therefore the only dinosaur lineage to survive the [[Cretaceous–Paleogene extinction event]] approximately 66&nbsp;million years ago, and constitute the only known living dinosaurs.
+
+This list of dinosaurs is a comprehensive listing of all [[genera]] that have ever been considered to be non-[[avialan]] dinosaurs, but also includes some dinosaurs of disputed status as non-avian, as well as purely vernacular terms.
+
+The list includes all commonly accepted genera, but also genera that are now considered invalid, doubtful (''[[nomen dubium]]''), or were not formally published (''[[nomen nudum]]''), as well as [[synonym (taxonomy)|junior synonyms]] and genera that are no longer considered dinosaurs. Many listed names have been reclassified as everything from true birds to [[crocodilia]]ns to [[petrified wood]]. The list contains 1,863 names, of which approximately 1,424 are considered either valid dinosaur genera or ''[[nomina dubia]]''.<!--"Valid dinosaur genera or nomina dubia" refers to entries on this list that link directly to a namesake page whose taxoboxes are set to within Dinosauria, but not Avialae-->
+
+== Scope and terminology ==
+There is no official, canonical list of all non-avian dinosaur genera. The closest is the ''Dinosaur Genera List'', compiled by [[biological nomenclature]] expert George Olshevsky, which was first published online in 1995 and was regularly updated until June 2021.<ref name="Olshevsky">Olshevsky, G. (1995–2021). [http://www.polychora.com/dinolist.html Dinosaur Genera List] {{Webarchive|url=https://web.archive.org/web/20110715102453/http://www.polychora.com/dinolist.html |date=2011-07-15 }}. Retrieved June 7, 2021.</ref><ref name="Montague2006">{{Cite journal |last=Montague |first=Jeremy R. |date=2006 |title=Estimates of Body Size and Geological Time of Origin for 612 Dinosaur Genera (Saurischia, Ornithischia) |url=https://www.researchgate.net/publication/259664943 |journal=Florida Scientist |volume=69 |pages=243–257}}</ref> The most authoritative general source in the field is the second (2004) edition of ''The Dinosauria''. The vast majority of names listed below are sourced to Olshevsky's list, and all subjective determinations (such as junior synonymy or non-dinosaurian status) are based on ''The Dinosauria'', except where they conflict with primary literature. These exceptions are noted.
+
+Naming conventions and terminology follow the [[International Code of Zoological Nomenclature]] (ICZN). Technical terms used include:<ref name="Olshevsky"/>
+* '''[[Synonym (taxonomy)|Junior synonym]]''': A name which describes the same taxon as a previously published name. If two or more genera are formally designated and the [[biological type|type specimens]] are later assigned to the same genus, the first to be published (in chronological order) is the senior synonym, and all other instances are junior synonyms. Senior synonyms are generally used, except by special decision of the ICZN (see ''[[Tyrannosaurus]]''), but junior synonyms cannot be used again for a different genus, even if deprecated. Junior synonymy is often subjective, unless the genera described were both based on the same type specimen.
+* '''''[[Nomen nudum]]''''' (Latin for "naked name"): A name that has appeared in print but has not yet been formally published by the standards of the ICZN. ''Nomina nuda'' (the plural form) are invalid, and are therefore not italicized as a proper generic name would be. If the name is later formally published, that name is no longer a ''nomen nudum'' and will be italicized on this list. Often, the formally published name will differ from any ''nomina nuda'' that describe the same specimen.
+* '''''[[Nomen oblitum]]''''' (Latin for "forgotten name"): A name that has not been used in the scientific community for more than fifty years after its original proposal.
+* '''''Nomen manuscriptum''''' (Latin for "manuscript name"): A name that appears in manuscript of a formal publication that has no scientific backing.
+* '''Preoccupied name''': A name that is formally published, but which has already been used for another taxon. This second use is invalid (as are all subsequent uses) and the name must be replaced. Preoccupied names are not valid generic names.
+* '''''[[Nomen dubium]]''''' (Latin for "dubious name"): A name describing a fossil with no unique diagnostic features. As this can be an extremely subjective and controversial designation (see ''[[Hadrosaurus]]''), no genera should be marked as such on this list.
+
+==A==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Aachenosaurus]]'' – subsequently found to be a piece of [[petrified wood]]
+* ''[[Aardonyx]]''
+* ''[[Abdarainurus]]''
+* ''[[Abditosaurus]]''<ref>{{Cite journal|last1=Vila|first1=Bernat|last2=Sellés|first2=Albert|last3=Moreno-Azanza|first3=Miguel|last4=Razzolini|first4=Novella L.|last5=Gil-Delgado|first5=Alejandro|last6=Canudo|first6=José Ignacio|last7=Galobart|first7=Àngel|date=2022-02-07|title=A titanosaurian sauropod with Gondwanan affinities in the latest Cretaceous of Europe|url=https://www.nature.com/articles/s41559-021-01651-5|journal=Nature Ecology & Evolution|volume=6 |issue=3 |language=en|pages=288–296|doi=10.1038/s41559-021-01651-5|pmid=35132183|bibcode=2022NatEE...6..288V |s2cid=246650381|issn=2397-334X}}</ref>
+* ''[[Abelisaurus]]''
+* ''[[Abrictosaurus]]''
+* ''[[Abrosaurus]]''
+* ''[[Abydosaurus]]''
+* ''[[Acantholipan]]''
+* ''[[Acanthopholis]]''
+* ''[[Achelousaurus]]''
+* ''[[Acheroraptor]]''
+* ''[[Achillesaurus]]'' 
+* ''[[Achillobator]]''
+* ''[[Acristavus]]''
+* ''[[Acrocanthosaurus]]''
+[[File:Allosaurus SDNHM.jpg|thumb|Replica of an ''[[Allosaurus]]'' skeleton]]
+* ''[[Acrotholus]]''
+* ''[[Actiosaurus]]'' – subsequently found to be a [[choristoderan]]
+* ''[[Adamantisaurus]]''
+* ''[[Adasaurus]]''
+* ''[[Adelolophus]]''
+* ''[[Adeopapposaurus]]''
+* ''[[Adratiklit]]''
+* ''[[Adynomosaurus]]''
+* ''[[Aegyptosaurus]]''
+* ''[[Aeolosaurus]]''
+* ''[[Aepisaurus]]''
+* ''[[Aepyornithomimus]]''
+* ''[[Aerosteon]]''
+* ''[[Aetonyx]]'' – possible junior synonym of ''[[Massospondylus]]''
+* ''[[Afromimus]]''
+* ''[[Afrovenator]]''
+* ''[[Agathaumas]]'' – possible synonym of ''[[Triceratops]]''
+* ''[[Aggiosaurus]]'' – subsequently found to be a [[metriorhynchid]] [[crocodilia]]n
+* ''[[Agilisaurus]]''
+* ''[[Agnosphitys]]'' – possibly non-dinosaurian
+* ''[[Agrosaurus]]'' – probably a junior synonym of ''[[Thecodontosaurus]]''
+* ''[[Agujaceratops]]''
+* ''[[Agustinia]]''
+* ''[[Ahshislepelta]]''
+* ''[[Ahshislesaurus]]''<ref name="Dalman2025">{{Cite journal |last1=Dalman |first1=Sebastian G. |last2=Jasinski |first2=Steven E. |last3=Malinzak |first3=D. Edward |last4=Lucas |first4=Spencer G. |author4-link=Spencer G. Lucas |last5=Kundrát |first5=Martin |last6=Fiorillo |first6=Anthony R. |date=September 2025 |title=A new saurolophine hadrosaurid (Ornithischia: Hadrosauridae) from the Upper Cretaceous (Campanian) Hunter Wash Member, Kirtland Formation, San Juan Basin, New Mexico |url=https://www.researchgate.net/publication/396005330 |journal=New Mexico Museum of Natural History and Science Bulletin |volume=Fossil Record 11 |pages=73–114}}</ref>
+* ''[[Ahvaytum]]''<ref name="Ahvaytum">{{Cite journal |last1=Lovelace |first1=David M |last2=Kufner |first2=Aaron M |last3=Fitch |first3=Adam J |last4=Curry Rogers |first4=Kristina |author-link4=Kristina Curry Rogers |last5=Schmitz |first5=Mark |last6=Schwartz |first6=Darin M |last7=LeClair-Diaz |first7=Amanda |last8=St. Clair |first8=Lynette |last9=Mann |first9=Joshua |last10=Teran |first10=Reba |date=2025-01-01 |title=Rethinking dinosaur origins: oldest known equatorial dinosaur-bearing assemblage (mid-late Carnian Popo Agie FM, Wyoming, USA) |journal=Zoological Journal of the Linnean Society |volume=203 |issue=1 |doi=10.1093/zoolinnean/zlae153 |issn=0024-4082 |article-number=zlae153}}</ref>
+* "[[Airakoraptor]]" – ''nomen nudum''; ''[[Kuru kulla|Kuru]]''
+* ''[[Ajancingenia]]'' – [[synonym (taxonomy)|synonym]] of ''[[Heyuannia]]''
+* ''[[Ajkaceratops]]''
+* ''[[Ajnabia]]''
+* ''[[Akainacephalus]]''
+* ''[[Alamosaurus]]''
+* "[[Alamotyrannus]]" – ''nomen nudum''
+* "[[Alashansaurus]]" – ''nomen nudum''; ''[[Shaochilong]]''
+* ''[[Alaskacephale]]''
+* ''[[Albalophosaurus]]''
+* ''[[Albertaceratops]]''
+* ''[[Albertadromeus]]''
+* ''[[Albertavenator]]''
+* ''[[Albertonykus]]''
+* ''[[Albertosaurus]]''
+* ''[[Albinykus]]''
+* ''[[Albisaurus]]'' – subsequently found to be a non-dinosaurian [[reptile]]
+* ''[[Alcovasaurus]]'' – possible junior synonym of ''[[Miragaia longicollum|Miragaia]]''
+* ''[[Alectrosaurus]]''
+* ''[[Aletopelta]]''
+[[File:Amargasaurus Reconstruction Fred Wierum.png|thumb|[[Life reconstruction]] of ''[[Amargasaurus]]''.|alt=]]
+* ''[[Algoasaurus]]''
+* ''[[Alioramus]]''
+* ''[[Aliwalia]]'' – junior synonym of ''[[Eucnemesaurus]]''
+* ''[[Allosaurus]]''
+* ''[[Almas ukhaa|Almas]]''
+* ''[[Alnashetri]]''
+* ''[[Alocodon]]''
+* ''[[Alpkarakush]]''<ref name="Alpkarakush">{{Cite journal |last1=Rauhut |first1=Oliver W M |author-link=Oliver Walter Mischa Rauhut |last2=Bakirov |first2=Aizek A |last3=Wings |first3=Oliver |last4=Fernandes |first4=Alexandra E |last5=Hübner |first5=Tom R |date=2024-08-01 |title=A new theropod dinosaur from the Callovian Balabansai Formation of Kyrgyzstan |journal=[[Zoological Journal of the Linnean Society]] |language=en |volume=201 |issue=4 |article-number=zlae090 |doi=10.1093/zoolinnean/zlae090 |issn=0024-4082 |doi-access=free}}</ref>
+* ''[[Altirhinus]]''
+* ''[[Altispinax]]''
+* ''[[Alvarezsaurus]]''
+* ''[[Alwalkeria]]'' – possibly non-dinosaurian
+* ''[[Alxasaurus]]''
+* ''[[Amanasaurus]]''<ref>{{Cite journal|last1=Müller |first1=R. T. |last2=Garcia |first2=M. S. |year=2023 |title=A new silesaurid from Carnian beds of Brazil fills a gap in the radiation of avian line archosaurs |journal=Scientific Reports |volume=13 |issue=1 |at=4981 |doi=10.1038/s41598-023-32057-x |pmid=37041170 |pmc=10090097 |bibcode=2023NatSR..13.4981M |doi-access=free }}</ref> – possibly non-dinosaurian
+* ''[[Amanzia]]''
+* ''[[Amargasaurus]]''
+* "[[Amargastegos]]" – ''nomen nudum''
+* ''[[Amargatitanis]]''
+* ''[[Amazonsaurus]]''
+* ''[[Ambopteryx]]'' 
+* ''[[Ammosaurus]]'' – junior synonym of ''[[Anchisaurus]]''
+* ''[[Ampelognathus]]''<ref>{{Cite journal |last1=Tykoski |first1=Ronald S. |last2=Contreras |first2=Dori L. |last3=Noto |first3=Christopher |date=2023-10-13 |title=The first small-bodied ornithopod dinosaur from the Lewisville Formation (middle Cenomanian) of Texas|journal=Journal of Vertebrate Paleontology |volume=43 |issue=2 |article-number=e2257238 |language=en |doi=10.1080/02724634.2023.2257238 |issn=0272-4634|doi-access=free |bibcode=2023JVPal..43E7238T }}</ref>
+* ''[[Ampelosaurus]]''
+* ''[[Amphicoelias]]''
+* "[[Amphicoelicaudia]]" – ''nomen nudum''; synonym of ''[[Huabeisaurus]]''
+* "''[[Amphisaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Anchisaurus]]''
+* ''[[Amtocephale]]''
+* ''[[Amtosaurus]]'' – possible junior synonym of ''[[Talarurus]]''
+* ''[[Amurosaurus]]''
+* ''[[Amygdalodon]]''
+* ''[[Anabisetia]]''
+* ''[[Analong]]''
+* ''[[Anasazisaurus]]''
+* ''[[Anatosaurus]]'' – junior synonym of ''[[Edmontosaurus]]''
+* ''[[Anatotitan]]'' – junior synonym of ''[[Edmontosaurus]]''
+* ''[[Anchiceratops]]''
+* ''[[Anchiornis]]''
+* ''[[Anchisaurus]]''
+* ''[[Andesaurus]]''
+[[File:Anzu wyliei.jpg|thumb|Life reconstruction of ''[[Anzu wyliei|Anzu]]'']]
+* "[[Andhrasaurus]]" – ''nomen nudum''
+* ''[[Angaturama]]'' – possible junior synonym of ''[[Irritator]]''
+* "[[Angloposeidon]]" – ''nomen nudum''
+* ''[[Angolatitan]]''
+* ''[[Angulomastacator]]''
+* "[[Angustungui]]" – ''nomen nudum''
+* ''[[Anhuilong]]''
+* ''[[Aniksosaurus]]''
+* ''[[Animantarx]]''
+* ''[[Ankistrodon]]'' – subsequently found to be a [[proterosuchid]] [[archosauriform]]
+* ''[[Ankylosaurus]]''
+* ''[[Anodontosaurus]]''
+* ''[[Anomalipes]]''
+* ''[[Anoplosaurus]]''
+* ''[[Anserimimus]]''
+* ''[[Antarctopelta]]''
+* ''[[Antarctosaurus]]''
+* ''[[Anteavis]]''<ref>{{Cite journal |last1=Martínez |first1=R. N. |last2=Colombi |first2=C. E. |last3=Ezcurra |first3=M. D. |author-link3=Martín Ezcurra |last4=Abelín |first4=D. O. |last5=Cerda |first5=I. |last6=Alcober |first6=O. A. |year=2025 |title=A Carnian theropod with unexpectedly derived features during the first dinosaur radiation |journal=Nature Ecology & Evolution |volume=9 |issue=12 |pages=2238–2247 |doi=10.1038/s41559-025-02868-4 |pmid=41087647 |bibcode=2025NatEE...9.2238M |hdl=11336/291750 }}</ref>
+* ''[[Antetonitrus]]''
+* ''[[Anthodon (reptile)|Anthodon]]'' – subsequently found to be a [[pareiasaur]]
+* ''[[Antrodemus]]'' – possible synonym of ''[[Allosaurus]]''
+* ''[[Anzu wyliei|Anzu]]''
+* ''[[Aoniraptor]]''
+* ''[[Aorun]]''
+* ''[[Apatodon]]'' – possible junior synonym of ''[[Allosaurus]]''
+* ''[[Apatoraptor]]''
+* ''[[Apatosaurus]]''
+* ''[[Appalachiosaurus]]''
+* ''[[Aquilarhinus]]''
+* ''[[Aquilops]]''
+* ''[[Arackar]]''
+* ''[[Aragosaurus]]''
+* ''[[Aralosaurus]]''
+* ''[[Aratasaurus]]''
+* "[[Araucanoraptor]]" – ''nomen nudum''; ''[[Neuquenraptor]]''
+* ''[[Archaeoceratops]]''
+* ''[[Archaeocursor]]''<ref name="Archaeocursor">{{Cite journal |last1=Xi |first1=Yao |last2=Zhao |first2=Qi |last3=Ren |first3=Tingcong |last4=Wei |first4=Guangbiao |last5=Xu |first5=Xing |date=2024-12-19 |title=New evidence for the earliest ornithischian dinosaurs from Asia |journal=iScience |volume=28 |issue=1 |article-number=111641 |doi=10.1016/j.isci.2024.111641 |issn=2589-0042|doi-access=free |pmid=39868031 |pmc=11761276 }}</ref>
+* ''[[Archaeodontosaurus]]''
+[[File:Archaeoceratops BW.jpg|thumb|Life restoration of ''[[Archaeoceratops]]'']]
+* ''[[Archaeopteryx]]'' – possibly a [[bird]]
+* ''[[Archaeoraptor]]'' – a chimaera of the [[bird]] ''[[Yanornis]]'' and the [[dromaeosaur]] ''[[Microraptor]]''
+* ''[[Archaeornis]]'' – junior synonym of ''[[Archaeopteryx]]''
+* ''[[Archaeornithoides]]''
+* ''[[Archaeornithomimus]]''
+* ''[[Arcovenator]]''
+* ''[[Arctosaurus]]'' – subsequently found to be a non-dinosaurian [[reptile]]
+* ''[[Arcusaurus]]''
+* ''[[Ardetosaurus]]''<ref name="Ardetosaurus">{{Cite journal |last1=van der Linden |first1=Tom |last2=Tschopp |first2=Emanuel |last3=Sookias |first3=Roland |last4=Wallaard |first4=Jonathan |last5=Holwerda |first5=Femke |last6=Schulp |first6=Anne |date=October 2024 |title=A new diplodocine sauropod from the Morrison Formation, Wyoming, USA |journal=[[Palaeontologia Electronica]] |volume=27 |issue=3 |doi=10.26879/1380 |doi-access=free }}</ref>
+* ''[[Arenysaurus]]''
+* ''[[Argentinosaurus]]''
+* ''[[Argyrosaurus]]''
+* ''[[Aristosaurus]]'' – possible junior synonym of ''[[Massospondylus]]''
+* ''[[Aristosuchus]]''
+* ''[[Arizonasaurus]]'' – subsequently found to be a [[rauisuchian]]
+* ''[[Arkansaurus]]'' 
+* ''[[Arkharavia]]''
+* ''[[Arrhinoceratops]]''
+* ''[[Arrudatitan]]''
+* ''[[Arstanosaurus]]''
+* ''[[Asfaltovenator]]''
+* ''[[Asiaceratops]]''
+* ''[[Asiamericana]]'' – a [[fish]]
+* ''[[Asiatosaurus]]''
+* ''[[Asiatyrannus]]''<ref name="Asiatyrannus">{{Cite journal |last1=Zheng |first1=Wenjie |last2=Jin |first2=Xingsheng |last3=Xie |first3=Junfang |last4=Du |first4=Tianming |date=2024-07-25 |title=The first deep-snouted tyrannosaur from Upper Cretaceous Ganzhou City of southeastern China |journal=[[Scientific Reports]] |language=en |volume=14 |issue=1 |page=16276 |doi=10.1038/s41598-024-66278-5 |issn=2045-2322|doi-access=free |pmid=39054316 |pmc=11272791 |bibcode=2024NatSR..1416276Z }}</ref>
+* ''[[Asilisaurus]]'' – possibly non-dinosaurian
+* ''[[Astigmasaura]]''<ref name="Astigmasaura">{{Cite journal |last1=Bellardini |first1=Flavio |last2=Filippi |first2=Leonardo S. |last3=Carballido |first3= Jose L. |last4=Garrido |first4= Alberto C. |last5=Baiano |first5=Mattia A. |date=2025-06-13 |title=Side by side with titans: a new rebbachisaurid dinosaur from the Huincul Formation (upper Cenomanian) of Patagonia, Argentina |journal=Cretaceous Research |volume=176 |at=106188 |article-number=106188 |issue=in press |doi=10.1016/j.cretres.2025.106188 |bibcode=2025CrRes.17606188B |hdl=11336/277518 }}</ref>
+* ''[[Astrodon]]''
+* ''[[Astrodonius]]'' – junior synonym of ''[[Astrodon]]''
+* ''[[Astrodontaurus]]'' – junior synonym of ''[[Astrodon]]''
+* ''[[Astrophocaudia]]''
+* ''[[Asylosaurus]]''
+* ''[[Atacamatitan]]''
+* ''[[Athenar]]''<ref>{{Cite journal |last1=Whitlock |first1=John A. |last2=Garderes |first2=Juan Pablo |last3=Gallina |first3=Pablo |last4=Lamanna |first4=Matthew C. |date=2025-10-27 |title=Athenar bermani, a new species of dicraeosaurid sauropod from Dinosaur National Monument, Utah, U.S.A. |url=https://palaeo-electronica.org/content/2025/5682-athenar-bermani-new-dicraeosaurid-sauropod |journal=Palaeontologia Electronica |language=English |volume=28 |issue=3 |pages=1–13 |doi=10.26879/1550 |issn=1094-8074}}</ref>
+* ''[[Atlantosaurus]]''
+* ''[[Atlasaurus]]''
+* ''[[Atlascopcosaurus]]''
+* ''[[Atrociraptor]]''
+* ''[[Atsinganosaurus]]''
+[[File:Austroraptor Restoration.png|thumb|Life restoration of ''[[Austroraptor]]'']]
+* ''[[Aublysodon]]''
+* ''[[Aucasaurus]]''
+* "''[[Augustia]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Agustinia]]''
+* ''[[Augustynolophus]]''
+* ''[[Auroraceratops]]''
+* ''[[Aurornis]]'' 
+* ''[[Australodocus]]''
+* ''[[Australotitan]]''
+* ''[[Australovenator]]''
+* ''[[Austrocheirus]]''
+* ''[[Austroposeidon]]''
+* ''[[Austroraptor]]''
+* ''[[Austrosaurus]]''
+* ''[[Avaceratops]]''
+* "''[[Avalonia (dinosaur)|Avalonia]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Avalonianus]]''
+* ''[[Avalonianus]]'' – subsequently found to be a non-dinosaurian [[archosaur]]
+* ''[[Aviatyrannis]]''
+* ''[[Avimimus]]''
+* ''[[Avipes]]'' – probably a non-dinosaurian [[dinosauromorph]]
+* ''[[Avisaurus]]'' – subsequently found to be an [[enantiornithine]] [[bird]]
+* ''[[Azendohsaurus]]'' – subsequently found to be a non-dinosaurian [[archosauromorph]]
+
+==B==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Baalsaurus]]''
+* ''[[Bactrosaurus]]''
+* ''[[Bagaceratops]]''
+* ''[[Bagaraatan]]''
+* ''[[Bagualia]]''
+* ''[[Bagualosaurus]]''
+* ''[[Bahariasaurus]]''
+* ''[[Bainoceratops]]''
+* ''[[Baiyinosaurus]]''<ref name="Baiyinosaurus">{{Cite journal |last1=Ning |first1=Li |last2=Maidment |first2=Susannah C. R. |author-link2=Susannah Maidment |last3=Daqing |first3=Li |last4=Hailu |first4=You |last5=Guangzhao |first5=Peng |date=2024-07-02 |title=A new stegosaur (Dinosauria: Ornithischia) from the Middle Jurassic of Gansu Province, China |journal=[[Scientific Reports]] |language=en |volume=14 |issue=1 |page=15241 |doi=10.1038/s41598-024-66280-x  |doi-access=free|pmid=38956140 |issn=2045-2322|pmc=11219857 |bibcode=2024NatSR..1415241N }}</ref>
+* ''[[Bajadasaurus]]''
+* "[[Bakesaurus]]" – ''nomen nudum''; ''[[Bactrosaurus]]''
+* ''[[Balaur bondoc|Balaur]]'' – possibly a [[bird]]; possible junior synonym of ''[[Elopteryx]]''
+* "[[Balochisaurus]]" – ''nomen nudum''
+* ''[[Bambiraptor]]''
+* ''[[Banji]]''
+* ''[[Bannykus]]''
+[[File:Baryonyx walkeri mount NMNS.jpg|thumb|Reconstructed skeletal mount of ''[[Baryonyx]]'' at the [[National Museum of Nature and Science]], Tokyo]]
+* ''[[Baotianmansaurus]]''
+* ''[[Barapasaurus]]''
+* ''[[Barilium]]''
+* ''[[Barosaurus]]''
+* ''[[Barrosasaurus]]''
+* ''[[Barsboldia]]''
+* ''[[Baryonyx]]''
+* ''[[Bashanosaurus]]''<ref>{{Cite journal |last1=Dai |first1=H. |last2=Li |first2=N. |last3=Maidment |first3=S. C. R. |author-link3=Susannah Maidment |last4=Wei |first4=G. |last5=Zhou |first5=Y. X. |last6=Hu |first6=X. F. |last7=Ma |first7=Q. Y. |last8=Wang |first8=X. Q. |last9=Hu |first9=H. Q. |last10=Peng |first10=G. Z. |year=2022 |title=New Stegosaurs from the Middle Jurassic Lower Member of the Shaximiao Formation of Chongqing, China |journal=Journal of Vertebrate Paleontology |volume=41 |issue=5 |doi=10.1080/02724634.2021.1995737 |s2cid=247267743 |doi-access=free |article-number=e1995737}}</ref>
+* ''[[Bashunosaurus]]''
+* ''[[Basutodon]]'' – subsequently found to be a non-dinosaurian [[archosaur]]
+* ''[[Bathygnathus]]'' – a [[pelycosaur]], ''[[Dimetrodon]]''
+* ''[[Batyrosaurus]]''
+* ''[[Baurutitan]]''
+* ''[[Bayannurosaurus]]''
+* "[[Bayosaurus]]" – ''nomen nudum''
+* ''[[Becklespinax]]'' – junior synonym of ''[[Altispinax]]''
+* "[[Beelemodon]]" – ''nomen nudum''
+* ''[[Beg tse|Beg]]''
+* ''[[Beibeilong]]'' 
+* ''[[Beipiaognathus]]'' – [[Chimera (paleontology)|chimera]] of several unnamed dinosaurs
+* ''[[Beipiaosaurus]]''
+* ''[[Beishanlong]]''
+* ''[[Bellusaurus]]''
+* ''[[Belodon]]'' – subsequently found to be a [[phytosaur]]
+* ''[[Berberosaurus]]''
+* ''[[Berthasaura]]''<ref>{{cite journal | vauthors = de Souza GA, Soares MB, Weinschütz LC, Wilner E, Lopes RT, de Araújo OM, Kellner AW | title = The first edentulous ceratosaur from South America | journal = Scientific Reports | volume = 11 | issue = 1 | article-number = 22281 | year = 2021 | doi = 10.1038/s41598-021-01312-4 | pmid = 34795306 | pmc = 8602317 | bibcode = 2021NatSR..1122281D | doi-access = free }}</ref>
+* ''[[Betasuchus]]''
+* ''[[Bicentenaria]]''
+* ''[[Bicharracosaurus]]''<ref>{{Cite journal|last1=Reutter |first1=A. |last2=Carballido |first2=J. L. |last3=Windholz |first3=G. J. |last4=Pol |first4=D. |last5=Rauhut |first5=O. W. M. |year=2026 |title=''Bicharracosaurus dionidei'', gen. et sp. nov., a new macronarian (Dinosauria, Sauropoda) from the Late Jurassic Cañadón Calcáreo Formation of Argentina and the problematic early evolution of macronarians |journal=PeerJ |volume=14 |article-number=e20945  |doi=10.7717/peerj.20945 |doi-access=free |pmid=42011359 |pmc=13092234 |bibcode=2026PeerJ..1420945R }}</ref>
+* ''[[Bienosaurus]]''
+* "[[Bihariosaurus]]" – ''nomen nudum''
+* "[[Bilbeyhallorum]]" – ''nomen nudum''; ''[[Cedarpelta]]''
+* "[[Biscoveosaurus]]" – ''nomen nudum''
+* ''[[Bissektipelta]]''
+* ''[[Bistahieversor]]''
+* ''[[Bisticeratops]]''<ref>{{cite journal|vauthors=Dalman SG, Jasinski SE, Lucas SG|title=A new chasmosaurine ceratopsid from the Upper Cretaceous (Campanian) Farmington Member of the Kirtland Formation, New Mexico|year=2022|journal=New Mexico Museum of Natural History and Science Bulletin|volume=90|pages=127–153|url=https://www.researchgate.net/publication/362680358}}</ref>
+* ''[[Blasisaurus]]''
+* ''[[Blikanasaurus]]''
+* ''[[Bolong]]''
+* ''[[Bonapartenykus]]''
+* ''[[Bonapartesaurus]]''
+* ''[[Bonatitan]]''
+* ''[[Bonitasaura]]''
+* ''[[Borealopelta]]''
+* ''[[Borealosaurus]]''
+* ''[[Boreonykus]]''
+* ''[[Borogovia]]''
+* ''[[Bothriospondylus]]''
+* ''[[Brachiosaurus]]''
+* ''[[Brachyceratops]]''
+* ''[[Brachylophosaurus]]''
+* ''[[Brachypodosaurus]]''
+* ''[[Brachyrophus]]'' – junior synonym of ''[[Camptosaurus]]''
+[[File:Borealopelta NT.jpg|thumb|Life restoration of ''[[Borealopelta]]'']]
+* ''[[Brachytaenius]]'' – subsequently found to be a [[metriorhynchid]]; junior objective synonym of ''[[Dakosaurus]]'' or ''[[Geosaurus]]''
+* ''[[Brachytrachelopan]]''
+* ''[[Bradycneme]]''
+* ''[[Brasileosaurus]]'' – subsequently found to be a non-dinosaurian [[archosaur]]
+* ''[[Brasilotitan]]''
+* ''[[Bravasaurus]]''
+* ''[[Bravoceratops]]''
+* ''[[Breviceratops]]''
+* ''[[Brighstoneus]]''<ref>{{Cite journal |last1=Lockwood |first1=Jeremy A. F. |last2=Martill |first2=David M. |last3=Maidment |first3=Susannah C. R. |author-link3=Susannah Maidment |date=2021-11-10 |title=A new hadrosauriform dinosaur from the Wessex Formation, Wealden Group (Early Cretaceous), of the Isle of Wight, southern England |journal=Journal of Systematic Palaeontology |volume=19 |issue=12 |pages=847–888 |bibcode=2021JSPal..19..847L |doi=10.1080/14772019.2021.1978005 |issn=1477-2019 |s2cid=244067410 |doi-access=free}}</ref>
+* ''[[Brohisaurus]]''
+* ''[[Brontomerus]]''
+* "[[Brontoraptor]]" – ''nomen nudum''; synonym of ''[[Torvosaurus]]''
+* ''[[Brontosaurus]]''
+* ''[[Brontotholus]]''<ref name="Brontotholus">{{Cite journal |last1=Woodruff |first1=D Cary |last2=Horner |first2=John R |author-link2=Jack Horner (paleontologist) |last3=Goodwin |first3=Mark B |last4=Evans |first4=David C |date=October 1, 2025 |title=The first pachycephalosaurid from the Late Cretaceous Two Medicine Formation: effects of the Western Interior Seaway on North American pachycephalosaurid evolution |journal=[[Zoological Journal of the Linnean Society]] |language=en |volume=205 |issue=2 |doi=10.1093/zoolinnean/zlaf087 |issn=0024-4082 |article-number=zlaf087}}</ref>
+* ''[[Bruhathkayosaurus]]''
+* ''[[Bugenasaura]]'' – junior synonym of ''[[Thescelosaurus]]''
+* ''[[Buitreraptor]]''
+* ''[[Burianosaurus]]''
+* ''[[Buriolestes]]''
+* ''[[Bustingorrytitan]]''<ref>{{Cite journal |last1=Simón |first1=M. E. |last2=Salgado |first2=L. |year=2023 |title=A new gigantic titanosaurian sauropod from the early Late Cretaceous of Patagonia (Neuquén Province, Argentina) |journal=Acta Palaeontologica Polonica |doi=10.4202/app.01086.2023 |doi-access=free }}</ref>
+* "[[Byranjaffia]]" – ''nomen nudum''; ''[[Byronosaurus]]''
+* ''[[Byronosaurus]]''
+
+==C==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Caenagnathasia]]''
+* ''[[Caenagnathus]]''
+* ''[[Caieiria]]''<ref>{{cite journal |last1=Silva |first1=JC Junior |last2=Martinelli |first2=AG |last3=Marinho |first3=TS |last4=da Silva |first4=JI |last5=Langer |first5=MC |year=2022 |title=New specimens of ''Baurutitan britoi'' and a taxonomic reassessment of the titanosaur dinosaur fauna (Sauropoda) from the Serra da Galga Formation (Late Cretaceous) of Brazil |journal=PeerJ |volume=10 |at=e14333 |doi=10.7717/peerj.14333 |pmc=9673870 |pmid=36405026 |doi-access=free |article-number=e14333 |bibcode=2022PeerJ..1014333S }}</ref>
+* ''[[Caihong]]'' 
+* ''[[Calamosaurus]]''
+* "''[[Calamosaurus|Calamospondylus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Calamosaurus]]''
+* ''[[Calamospondylus]]''
+* ''[[Caletodraco]]''<ref name="Caletodraco">{{Cite journal |last1=Buffetaut| first1=E. |last2=Tong |first2=H. |last3=Girard |first3=J. |last4=Hoyez |first4=B. |last5=Párraga |first5=J. |date=2024 |title=''Caletodraco cottardi'': A New Furileusaurian Abelisaurid (Dinosauria: Theropoda) from the Cenomanian Chalk of Normandy (North-Western France). |journal=Fossil Studies | volume=2 | issue=3 |language=en |pages=177–195 |doi=10.3390/fossils2030009| doi-access=free }}</ref>
+* ''[[Callovosaurus]]''
+* ''[[Calvarius]]''<ref>{{Cite journal |last1=Prieto-Márquez |first1=A. |last2=Sellés |first2=A. |year=2023 |title=Evolutionary convergence in a small cursorial styracosternan ornithopod dinosaur from western Europe |journal=Journal of Vertebrate Paleontology |volume=42 |issue=5 |at=e2210632 |doi=10.1080/02724634.2023.2210632 |s2cid=259335419 |doi-access=free }}</ref>
+* ''[[Camarasaurus]]''
+* ''[[Camarillasaurus]]''
+* ''[[Camelotia]]''
+* ''[[Campananeyen]]''<ref name="Campananeyen">{{Cite journal |last1=Lerzo |first1=Lucas N. |last2=Fernández-Baldor |first2=Fidel Torcida |last3=Canale |first3=Juan I. |last4=Whitlock |first4=John A. |last5=Otero |first5=Alejandro |last6=Gallina |first6=Pablo A. |date=2024-08-13 |title=They all floated in the Cretaceous: new rebbachisaurid (Sauropoda, Diplodocoidea) with a highly pneumatized skeleton from the Upper Cretaceous (lower Cenomanian) of Patagonia, Argentina |journal=[[Historical Biology]] |volume=37 |issue=8 |language=en |pages=1795–1808 |doi=10.1080/08912963.2024.2383708 |issn=0891-2963}}</ref>
+* ''[[Camposaurus]]''
+* "''[[Camptonotus (dinosaur)|Camptonotus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Camptosaurus]]''
+* ''[[Camptosaurus]]''
+* "''[[Campylodon]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Campylodoniscus]]''
+* ''[[Campylodoniscus]]''
+* ''[[Canardia]]''
+* "[[Capitalsaurus]]" – ''nomen nudum''
+* ''[[Carcharodontosaurus]]''
+* ''[[Cardiodon]]''
+* ''[[Cariocecus bocagei|Cariocecus]]''<ref name="Cariocecus">{{Cite journal |last1=Bertozzo |first1=Filippo |last2=Camilo |first2=Bruno |last3=Araújo |first3=Ricardo |last4=Manucci |first4=Fabio |last5=Kullberg |first5=José Carlos |last6=Cerio |first6=Donald G. |last7=Carvalho |first7=Victor Feijó de |last8=Marrecas |first8=Pedro |last9=Figueiredo |first9=Silvério D. |last10=Godefroit |first10=Pascal |date=2025-09-15 |title=''Cariocecus bocagei'', a new basal hadrosauroid from the Lower Cretaceous of Portugal |journal=Journal of Systematic Palaeontology |volume=23 |issue=1 |article-number=2536347 |doi=10.1080/14772019.2025.2536347 |bibcode=2025JSPal..2336347B |issn=1477-2019}}</ref>
+* ''[[Carnotaurus]]''
+* ''[[Caseosaurus]]'' 
+* ''[[Cathartesaura]]''
+* ''[[Cathetosaurus]]'' — possibly a species of ''[[Camarasaurus]]''
+[[File:Centrosaurus.JPG|thumb|''[[Centrosaurus]]'' skull]]
+* ''[[Caudipteryx]]''
+* ''[[Caudocoelus]]'' – junior synonym of ''[[Teinurosaurus]]''
+* ''[[Caulodon]]'' – junior synonym of ''[[Camarasaurus]]''
+* ''[[Cedarosaurus]]''
+* ''[[Cedarpelta]]''
+* ''[[Cedrorestes]]''
+* ''[[Centemodon]]'' – subsequently found to be a [[phytosaur]]
+* ''[[Centrosaurus]]''
+* ''[[Cerasinops]]''
+* ''[[Ceratocaudia]]''<ref>{{Cite journal |last1=Natarajan |first1=A. |last2=Bhosale |first2=S. |last3=Rakshit |first3=N. |last4=Dasgupta |first4=S. |year=2026 |title=A new diminutive Jurassic neosauropod from the Kaladongar Formation (Khadir Uplift) of the Kachchh Basin, western India |journal=Journal of Vertebrate Paleontology |article-number=e2677749 |doi=10.1080/02724634.2026.2677749 }}</ref>
+* ''[[Ceratonykus]]''
+* ''[[Ceratops]]''
+* ''[[Ceratosaurus]]''
+* ''[[Ceratosuchops]]''<ref name="Ceratosuchops">{{cite journal |last1=Barker |first1=C.T. |last2=Hone |first2=D. |last3=Naish |first3=D. |author-link3=Darren Naish |last4=Cau |first4=A. |last5=Lockwood |first5=J. |last6=Foster |first6=B. |last7=Clarkin |first7=C. |last8=Schneider |first8=P. |last9=Gostling |first9=N. |year=2021 |title=New spinosaurids from the Wessex Formation (Early Cretaceous, UK) and the European origins of Spinosauridae |journal=Scientific Reports |volume=11 |issue=1 |page=19340 |bibcode=2021NatSR..1119340B |doi=10.1038/s41598-021-97870-8  |doi-access=free|pmc=8481559 |pmid=34588472}}</ref>
+* ''[[Cetiosauriscus]]''
+* ''[[Cetiosaurus]]''
+* ''[[Chadititan]]''<ref name="Chadititan">{{cite journal |last1=Agnolín |first1=Federico L. |last2=Motta |first2=Matías J. |last3=Garcia Marsà |first3=Jordi |last4=Aranciaga-Rolando |first4=Mauro A. |last5=Álvarez-Herrera |first5=Gerardo |last6=Chimento |first6=Nicolás R. |last7=Rozadilla |first7=Sebastian |last8=Brissón-Egli |first8=Federico |last9=Cerroni |first9=Mauricio A. |last10=Panzeri |first10=Karen M. |last11=Bogan |first11=Sergio |last12=Casadio |first12=Silvio |last13=Sterli |first13=Juliana |last14=Miquel |first14=Sergio E. |last15=Martínez |first15=Sergio |last16=Pérez |first16=Leandro M. |last17=Pol |first17=Diego |last18=Novas |first18=Fernando E. |year=2025 |title=New fossiliferous locality from the Anacleto Formation (Late Cretaceous, Campanian) from northern Patagonia, with the description of a new titanosaur |journal=[[Revista del Museo Argentino de Ciencias Naturales]] |volume=26 |issue=2 |pages=217–259 |url=http://revista.macn.gob.ar/ojs/index.php/RevMus/article/view/885/715 |doi=10.22179/REVMACN.26.885 |issn=1853-0400|doi-access=free }}</ref>
+* ''[[Chakisaurus]]''<ref name="Chakisaurus">{{Cite journal |last1=Nogueira |first1=Rodrigo Alvarez |last2=Rozadilla |first2=Sebastián |last3=Agnolín |first3=Federico L. |last4=Garcia Marsà |first4=Jordi A. |last5=Motta |first5=Matias J. |last6=Novas |first6=Fernando E. |date=2024-03-11 |title=A new ornithopod from the Upper Cretaceous (Huincul Formation) of Northwestern Patagonia, Argentina. Implications on elasmarian postcranial anatomy |journal=[[Cretaceous Research]] |volume=159 |issue=In press |article-number=105874 |doi=10.1016/j.cretres.2024.105874|bibcode=2024CrRes.15905874N }}</ref>
+* ''[[Changchunsaurus]]''
+* "[[Changdusaurus]]" – ''nomen nudum''
+* ''[[Changmiania]]''
+* ''[[Changyuraptor]]''
+* ''[[Changzhousaurus]]''<ref name="Changzhousaurus">{{Cite journal |last1=Xu |first1=Xing |author1-link=Xu Xing (paleontologist) |date=2026-06-16 |title=A new feathered dinosaur from Early Cretaceous of northern China highlighting the complexity of early pennaraptoran evolution and comments on several relevant conceptual and methodological issues |journal=Vertebrata PalAsiatica |pages=1–37 |doi=10.19615/j.cnki.2096-9899.260616 |doi-access=free }}</ref>
+* ''[[Chaoyangsaurus]]''
+* ''[[Charonosaurus]]''
+* ''[[Chasmosaurus]]''
+* ''[[Chassternbergia]]'' – junior synonym of ''[[Edmontonia]]''
+* ''[[Chebsaurus]]''
+* ''[[Chenanisaurus]]''
+* ''[[Cheneosaurus]]'' – junior synonym of ''[[Hypacrosaurus]]''
+* ''[[Chialingosaurus]]''
+* ''[[Chiayusaurus]]''
+* ''[[Chienkosaurus]]'' – possible junior synonym of ''[[Szechuanosaurus]]''
+* "[[Chihuahuasaurus]]" – ''nomen nudum''; ''[[Sonorasaurus]]''
+* ''[[Chilantaisaurus]]''
+* ''[[Chilesaurus]]''
+* ''[[Chindesaurus]]'' 
+* ''[[Chingkankousaurus]]''
+* ''[[Chinshakiangosaurus]]''
+* ''[[Chirostenotes]]''
+* ''[[Choconsaurus]]''
+* ''[[Chondrosteosaurus]]''
+[[File:Ceratosaurus nasicornis DB.jpg|thumb|Life restoration of ''[[Ceratosaurus]]'']]
+* ''[[Choyrodon]]''
+* ''[[Chromogisaurus]]''
+* ''[[Chuandongocoelurus]]''
+* ''[[Chuanjiesaurus]]''
+* ''[[Chuanqilong]]''
+* ''[[Chubutisaurus]]''
+* ''[[Chucarosaurus]]''<ref name=Chucarosaurus>{{Cite journal |last1=Agnolin |first1=Federico L. |last2=Gonzalez Riga |first2=Bernardo J. |last3=Aranciaga Rolando |first3=Alexis M. |last4=Rozadilla |first4=Sebastián |last5=Motta |first5=Matías J. |last6=Chimento |first6=Nicolás R. |last7=Novas |first7=Fernando E. |date=2023-02-02 |title=A new giant titanosaur (Dinosauria, Sauropoda) from the Upper Cretaceous of Northwestern Patagonia, Argentina |url=https://www.sciencedirect.com/science/article/pii/S0195667123000150 |journal=Cretaceous Research |volume=146 |language=en |article-number=105487 |doi=10.1016/j.cretres.2023.105487 |bibcode=2023CrRes.14605487A |s2cid=256559829 |issn=0195-6671|url-access=subscription }}</ref>
+* ''[[Chungkingosaurus]]''
+* ''[[Chuxiongosaurus]]''
+* ''[[Cienciargentina]]''<ref>{{Cite journal |last1=Simón |first1=M. E. |last2=Salgado |first2=L. |year=2025 |title=New rebbachisaurid (Dinosauria, Sauropoda) from the Huincul Formation (upper Cenomanian-Turonian) of Villa El Chocón (Neuquén Province, Argentina) |journal=Cretaceous Research |volume=173 |at=106137 |article-number=106137 |doi=10.1016/j.cretres.2025.106137 |bibcode=2025CrRes.17306137S |hdl=11336/280685 }}</ref>
+* "[[Cinizasaurus]]" – ''nomen nudum''
+* ''[[Cionodon]]''
+* ''[[Citipati]]''
+* ''[[Citipes]]''
+* ''[[Cladeiodon]]'' – subsequently found to be a non-dinosaurian [[rauisuchia]]n; synonym of ''[[Teratosaurus]]''
+* ''[[Claorhynchus]]'' – possibly ''[[Triceratops]]''
+* ''[[Claosaurus]]''
+* ''[[Clarencea]]'' – subsequently found to be a [[sphenosuchia]]n; synonym of ''[[Sphenosuchus]]''
+* ''[[Clasmodosaurus]]''
+* ''[[Clepsysaurus]]'' – subsequently found to be a [[phytosaur]], possibly ''[[Palaeosaurus]]''
+* ''[[Coahuilaceratops]]''
+* ''[[Coahuilasaurus]]''<ref>{{cite journal|last1=Longrich|first1=N.R.|last2=Ramirez Velasco|first2=A.A.|last3=Kirkland|first3=J.|last4=Bermúdez Torres|first4=A.E.|last5=Serrano-Brañas|first5=C.I.|title=''Coahuilasaurus lipani'', a New Kritosaurin Hadrosaurid from the Upper Campanian Cerro Del Pueblo Formation, Northern Mexico.|journal=Diversity|year=2024|volume=16|issue=9 |page=531|doi=10.3390/d16090531|doi-access=free |bibcode=2024Diver..16..531L }}</ref>
+* ''[[Coelophysis]]''
+* "''[[Coelosaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] genus name, species [["Coelosaurus" antiquus|"''Coelosaurus''" ''antiquus'']]
+* ''[[Coeluroides]]''
+* ''[[Coelurosauravus]]'' – subsequently found to be a primitive [[diapsid]]
+* ''[[Coelurus]]''
+* ''[[Colepiocephale]]''
+* "''[[Coloradia (dinosaur)|Coloradia]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Coloradisaurus]]''
+* ''[[Coloradisaurus]]''
+* "[[Colossosaurus]]" – ''nomen nudum''; ''[[Pelorosaurus]]''
+* ''[[Comahuesaurus]]''
+* "[[Comanchesaurus]]" – ''nomen nudum''
+* ''[[Compsognathus]]''
+[[File:Coelophysis bauri mount.jpg|thumb|''[[Coelophysis]]'' mounted skeleton at the [[Cleveland Museum of Natural History]]]]
+* ''[[Compsosuchus]]''
+* ''[[Comptonatus]]''<ref>{{Cite journal |last1=Lockwood |first1=Jeremy A. F. |last2=Martill |first2=David M. |last3=Maidment |first3=Susannah C. R. |author-link3=Susannah Maidment |date=2024-12-31 |title=Comptonatus chasei, a new iguanodontian dinosaur from the Lower Cretaceous Wessex Formation of the Isle of Wight, southern England |journal=Journal of Systematic Palaeontology |language=en |volume=22 |issue=1 |article-number=2346573 |bibcode=2024JSPal..2246573L |doi=10.1080/14772019.2024.2346573 |issn=1477-2019 |doi-access=free}}</ref>
+* ''[[Concavenator]]''
+* ''[[Conchoraptor]]''
+* ''[[Condorraptor]]''
+* ''[[Convolosaurus]]''
+* ''[[Coronosaurus]]''
+* ''[[Corythoraptor]]''
+* ''[[Corythosaurus]]''
+* ''[[Craspedodon]]''
+* ''[[Crataeomus]]'' – junior synonym of ''[[Struthiosaurus]]''
+* ''[[Craterosaurus]]''
+* ''[[Creosaurus]]'' – junior synonym of ''[[Allosaurus]]''
+* ''[[Crichtonpelta]]''
+* ''[[Crichtonsaurus]]''
+* ''[[Cristatusaurus]]''
+* ''[[Crittendenceratops]]''
+* ''[[Crosbysaurus]]'' – subsequently found to be a non-dinosaurian [[archosauriform]]
+* ''[[Cruxicheiros]]''
+* ''[[Cryolophosaurus]]''
+* ''[[Cryptarcus]]''<ref>{{Cite journal|last1=Holmes |first1=R. B. |last2=Mallon |first2=J. C. |last3=Ryan |first3=M. J. |last4=Evans |first4=D. C. |year=2026 |title=New information on the holotype of ''"Chasmosaurus" russelli'' (Ornithischia: Ceratopsidae) necessitates the establishment of a new genus to receive the species |journal=Canadian Journal of Earth Sciences |volume=63 |page=0031 |doi=10.1139/cjes-2025-0031 |bibcode=2026CaJES..63.0031H }}</ref>
+* ''[[Cryptodraco]]'' – junior synonym (unneeded replacement name) of ''[[Cryptosaurus]]''
+* "[[Cryptoraptor]]" – ''nomen nudum''
+* ''[[Cryptosaurus]]''
+* ''[[Cryptovolans]]'' – junior synonym of ''[[Microraptor]]''
+* ''[[Cumnoria]]''
+
+==D==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Daanosaurus]]''
+* ''[[Dacentrurus]]''
+* "[[Dachongosaurus]]" – ''nomen nudum''
+* ''[[Daemonosaurus]]'' 
+* ''[[Dahalokely]]''
+* ''[[Dakosaurus]]'' – subsequently found to be a [[metriorhynchid]] [[crocodilia]]n
+* ''[[Dakotadon]]''
+* ''[[Dakotaraptor]]''
+* ''[[Daliansaurus]]''
+* "[[Damalasaurus]]" – ''nomen nudum''
+* ''[[Dandakosaurus]]''
+* ''[[Danubiosaurus]]'' – junior synonym of ''[[Struthiosaurus]]''
+* "[[Daptosaurus]]" – ''nomen nudum''; early manuscript name for ''[[Deinonychus]]''
+* ''[[Darwinsaurus]]'' – junior synonym of ''[[Hypselospinus]]'' or ''[[Mantellisaurus]]''
+* ''[[Dashanpusaurus]]''
+* ''[[Dasosaurus]]''<ref>{{Cite journal|last1=Mayer |first1=E. L. |last2=Silva Junior |first2=J. C. G. |last3=Kerber |first3=L. |last4=Navarro |first4=B. A. |last5=Bandeira |first5=K. L. N. |last6=Cisneros |first6=J. C. |last7=Sousa |first7=E. P. |last8=Pereira |first8=A. A. |last9=Medeiros |first9=M. A. |last10=Lindoso |first10=R. M. |last11=Cavalcanti Neto |first11=F. P. |last12=Ghilardi |first12=A. M. |last13=Aureliano |first13=T. |last14=Godoy |first14=P. L. |last15=Ferreira |first15=G. S. |last16=Langer |first16=M. C. |year=2026 |title=A new titanosauriform with European affinities in the Early Cretaceous of Brazil: insights on Somphospondyli phylogeny, histology and biogeography |journal=Journal of Systematic Palaeontology |volume=24 |issue=1 |article-number=2601579 |doi=10.1080/14772019.2025.2601579|bibcode=2026JSPal..2401579M |url=https://www.tandfonline.com/doi/full/10.1080/14772019.2025.2601579 }}</ref>
+* ''[[Daspletosaurus]]''
+* ''[[Dasygnathoides]]'' – subsequently found to be a non-dinosaurian [[archosaur]]; possible junior synonym of ''[[Ornithosuchus]]''
+* "''[[Dasygnathoides|Dasygnathus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Ornithosuchus|Dasygnathoides]]''
+* ''[[Datai]]''<ref name="Datai">{{Cite journal |last1=Xing |first1=Lida |last2=Niu |first2=Kecheng |last3=Mallon |first3=Jordan |last4=Miyashita |first4=Tetsuto |date=2023 |title=A new armored dinosaur with double cheek horns from the early Late Cretaceous of southeastern China |url=https://journals.library.ualberta.ca/vamp/index.php/VAMP/article/view/29396 |journal=Vertebrate Anatomy Morphology Palaeontology |language=en |volume=11 |doi=10.18435/vamp29396 |issn=2292-1389|doi-access=free }}</ref>
+* ''[[Datanglong]]''
+[[File:Hypothetical Deinocheirus.jpg|thumb|Life restoration of ''[[Deinocheirus]]'']]
+* ''[[Datonglong]]''
+* ''[[Datousaurus]]''
+* ''[[Daurlong]]''<ref name="Daurlong">{{Cite journal |last1=Wang |first1=Xuri |last2=Cau |first2=Andrea |last3=Guo |first3=Bin |last4=Ma |first4=Feimin |last5=Qing |first5=Gele |last6=Liu |first6=Yichuan |date=2022-11-19 |title=Intestinal preservation in a birdlike dinosaur supports conservatism in digestive canal evolution among theropods |journal=Scientific Reports |language=en |volume=12 |issue=1 |page=19965 |doi=10.1038/s41598-022-24602-x  |doi-access=free|pmid=36402874 |pmc=9675785 |bibcode=2022NatSR..1219965W |s2cid=253672525 |issn=2045-2322}}</ref>
+* ''[[Daurosaurus]]'' – synonym of ''[[Kulindadromeus]]''
+* ''[[Daxiatitan]]''
+* ''[[Deinocheirus]]''
+* ''[[Deinodon]]'' – possibly ''[[Gorgosaurus]]''
+* ''[[Deinonychus]]''
+* ''[[Delapparentia]]'' – junior synonym of ''[[Iguanodon]]''
+* ''[[Deltadromeus]]''
+* ''[[Demandasaurus]]''
+* ''[[Denversaurus]]''
+* ''[[Deuterosaurus]]'' – subsequently found to be a [[therapsid]]
+* ''[[Diabloceratops]]''
+*''[[Diamantinasaurus]]''
+* ''[[Dianchungosaurus]]'' – subsequently found to be a [[crocodilia]]n
+* "''[[Nedoceratops|Diceratops]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Nedoceratops]]''
+* ''[[Nedoceratops|Diceratus]]'' – junior synonym of ''[[Nedoceratops]]''
+* ''[[Diclonius]]''
+* ''[[Dicraeosaurus]]''
+* ''[[Didanodon]]'' – possible synonym of ''[[Lambeosaurus]]''; possibly a ''nomen nudum''
+* ''[[Dilong paradoxus|Dilong]]''
+* ''[[Dilophosaurus]]''
+* ''[[Diluvicursor]]''
+* ''[[Dimodosaurus]]'' – junior synonym of ''[[Plateosaurus]]''
+* ''[[Dineobellator]]''
+* ''[[Dinevenator]]''<ref name="Dinevenator">{{Cite journal |last1=Jasinski |first1=Steven E. |last2=Sullivan |first2=Robert M. |date=2026-08-03 |title=''Dinevenator'', a new genus of troodontid dinosaur from the Late Cretaceous of New Mexico |journal=Fossil Studies |language=en |volume=4 |issue=3 |article-number=21 |doi=10.3390/fossils4030021 |issn=2813-6284 |doi-access=free}}</ref>
+* ''[[Dinheirosaurus]]'' – possible junior synonym of ''[[Supersaurus]]''
+* ''[[Dinodocus]]''
+* "''[[Plateosaurus|Dinosaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name for a junior synonym of ''[[Brithopus]]''; now a junior synonym of ''[[Plateosaurus]]''
+[[File:Diamantinasaurus.png|thumb|Life restoration of ''[[Diamantinasaurus]]'']]
+* ''[[Dinotyrannus]]'' – junior synonym ''[[Tyrannosaurus]]'' or some other tyrannosaurid
+* ''[[Diodorus scytobrachion|Diodorus]]'' – possibly non-dinosaurian
+* ''[[Diplodocus]]''
+* ''[[Diplotomodon]]''
+* ''[[Diracodon]]'' – junior synonym of ''[[Stegosaurus]]''
+* ''[[Diuqin]]''<ref name=Diuqin>{{Cite journal |last1=Porfiri |first1=Juan D. |last2=Baiano |first2=Mattia A. |last3=dos Santos |first3=Domenica D. |last4=Gianechini |first4=Federico A. |last5=Pittman |first5=Michael |last6=Lamanna |first6=Matthew C. |date=2024-06-14 |title=''Diuqin lechiguanae'' gen. et sp. nov., a new unenlagiine (Theropoda: Paraves) from the Bajo de la Carpa Formation (Neuquén Group, Upper Cretaceous) of Neuquén Province, Patagonia, Argentina |journal=BMC Ecology and Evolution |language=en |volume=24 |issue=1 |page=77 |doi=10.1186/s12862-024-02247-w |doi-access=free |pmid=38872101 |issn=2730-7182|pmc=11177497 |bibcode=2024BMCEE..24...77P }}</ref>
+* ''[[Dolichosuchus]]''
+* ''[[Dollodon]]'' – junior synonym of ''[[Mantellisaurus]]''
+* "[[Domeykosaurus]]" – ''nomen nudum''; synonym of ''[[Arackar]]''
+* ''[[Dongbeititan]]''
+* ''[[Dongyangopelta]]''
+* ''[[Dongyangosaurus]]''
+* ''[[Doolysaurus]]''<ref name="Doolysaurus">{{Cite journal |last1=Jung |first1=Jongyun |last2=Kim |first2=Minguk |last3=Jo |first3=Hyemin |last4=Clarke |first4=Julia A. |date=2026-03-19 |title=A new dinosaur species from Korea and its implications for early-diverging neornithischian diversity |url=https://fr.pensoft.net/article/178152/ |journal=Fossil Record |language=en |volume=29 |issue=1 |pages=87–113 |doi=10.3897/fr.29.178152 |issn=2193-0074 |doi-access=free |bibcode=2026FossR..29...87J }}</ref>
+* ''[[Doratodon]]'' – subsequently found to be a [[crocodilia]]n
+* ''[[Dornraptor]]''<ref name="Dornraptor">{{Cite journal |last=Baron |first=Matthew G. |date=2024-04-29 |title=A new name for old bones: A reassessment of Early Jurassic theropod remains from Dorset, England |url=https://palaeo-electronica.org/content/2024/5067-on-an-early-jurassic-theropod |journal=[[Palaeontologia Electronica]] |language=en |volume=27 |issue=1 |pages=1–12 |doi=10.26879/1346 |issn=1094-8074|doi-access=free }}</ref>
+* ''[[Doryphorosaurus]]'' – junior synonym (unneeded replacement name) of ''[[Kentrosaurus]]''
+* ''[[Draconyx]]''
+* ''[[Dracopelta]]''
+* ''[[Dracoraptor]]''
+* ''[[Dracorex]]'' – possible junior synonym of ''[[Pachycephalosaurus]]''
+* ''[[Dracovenator]]''
+* ''[[Dravidosaurus]]'' – possibly non-dinosaurian
+* ''[[Dreadnoughtus]]''
+* ''[[Drinker (dinosaur)|Drinker]]'' – possible junior synonym of ''[[Nanosaurus]]''
+* ''[[Dromaeosauroides]]''
+* ''[[Dromaeosaurus]]''
+* ''[[Dromiceiomimus]]'' 
+* ''[[Dromicosaurus]]'' – possible junior synonym of ''[[Massospondylus]]''
+* ''[[Drusilasaura]]''
+* ''[[Dryosaurus]]''
+[[File:Dryosaurus lettowvorbecki skeleton.jpg|thumb|A ''[[Dysalotosaurus]]'' skeleton]]
+* ''[[Dryptosauroides]]''
+* ''[[Dryptosaurus]]''
+* ''[[Dubreuillosaurus]]''
+* ''[[Duonychus]]''<ref name="Duonychus">{{Cite journal |last1=Kobayashi |first1=Yoshitsugu |last2=Zelenitsky |first2=Darla K. |last3=Fiorillo |first3=Anthony R. |last4=Chinzorig |first4=Tsogtbaatar |date=2025-03-25 |title=Didactyl therizinosaur with a preserved keratinous claw from the Late Cretaceous of Mongolia |journal=[[iScience]] |language=English |volume=28 |issue=4 |article-number=112141 |doi=10.1016/j.isci.2025.112141 |issn=2589-0042|doi-access=free |pmid=40463959 |pmc=12131255 |bibcode=2025iSci...28k2141K }}</ref>
+* "[[List of informally named dinosaurs#Duranteceratops|Duranteceratops]]" – ''nomen nudum''
+* ''[[Duriatitan]]''
+* ''[[Duriavenator]]''
+* ''[[Dynamosaurus]]'' – junior synonym of ''[[Tyrannosaurus]]''
+* ''[[Dynamoterror]]''
+* ''[[Dyoplosaurus]]''
+* ''[[Dysalotosaurus]]''
+* ''[[Dysganus]]''
+* ''[[Dyslocosaurus]]''
+* ''[[Dystrophaeus]]''
+* ''[[Dystylosaurus]]'' – junior synonym of ''[[Supersaurus]]''
+* ''[[Dzharacursor]]''<ref>{{Cite journal |last1=Averianov |first1=A. O. |last2=Sues |first2=H.-D. |author-link2=Hans-Dieter Sues |year=2025 |title=A new ornithomimid theropod from the Upper Cretaceous Bissekty Formation of Uzbekistan |journal=Journal of Vertebrate Paleontology |volume=44 |issue=3 |at=e2433759 |doi=10.1080/02724634.2024.2433759}}</ref>
+*''[[Dzharaonyx]]''<ref>{{Cite journal |last1=Averianov |first1=AO |last2=Sues |first2=HD |author-link2=Hans-Dieter Sues |year=2022 |title=New material and diagnosis of a new taxon of alvarezsaurid (Dinosauria, Theropoda) from the Upper Cretaceous Bissekty Formation of Uzbekistan |journal=Journal of Vertebrate Paleontology |volume=41 |issue=5 |doi=10.1080/02724634.2021.2036174 |s2cid=247391327 |article-number=e2036174}}</ref>
+*''[[Dzharatitanis]]''
+
+==E==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Echinodon]]''
+* "[[List of informally named dinosaurs|Echizensaurus]]" – ''nomen nudum''
+* ''[[Edmarka]]'' – junior synonym of ''[[Torvosaurus]]''
+* ''[[Edmontonia]]''
+* ''[[Edmontosaurus]]''
+* ''[[Efraasia]]''
+[[File:Eoraptor Japan.jpg|thumb|Replica of an ''[[Eoraptor]]'' skeleton]]
+* ''[[Einiosaurus]]''
+* ''[[Ekrixinatosaurus]]''
+* ''[[Elachistosuchus]]'' – subsequently found to be a [[sphenodontia|rhynchocephalian]]
+* ''[[Elaltitan]]''
+* ''[[Elaphrosaurus]]''
+* ''[[Elemgasem]]''<ref>{{Cite journal|vauthors=Baiano MA, Pol D, Bellardini F, Windholz GJ, Cerda IA, Garrido AC, Coria RA |year=2022 |title=''Elemgasem nubilus'': a new brachyrostran abelisaurid (Theropoda, Ceratosauria) from the Portezuelo Formation (Upper Cretaceous) of Patagonia, Argentina |journal=Papers in Palaeontology |volume=8 |issue=5 |article-number=e1462 |doi=10.1002/spp2.1462 |bibcode=2022PPal....8E1462B |s2cid=252097368 }}</ref>
+* ''[[Elmisaurus]]''
+* ''[[Elopteryx]]'' – possibly a [[bird]]
+* ''[[Elosaurus]]'' – junior synonym of ''[[Brontosaurus]]''
+* ''[[Elrhazosaurus]]''
+* "[[Elvisaurus]]" – ''nomen nudum''; ''[[Cryolophosaurus]]''
+* ''[[Emausaurus]]''
+* ''[[Embasaurus]]''
+* ''[[Emiliasaura]]''<ref>{{Cite journal |last1=Coria |first1=R. A. |last2=Cerda |first2=A. A. |last3=Escaso |first3=F. |last4=Baiano |first4=M. A. |last5=Bellardini |first5=F. |last6=Braun |first6=A. |last7=Coria |first7=L. M. |last8=Gutierrez |first8=J. M. |last9=Pino |first9=D. |last10=Windholz |first10=G. J. |last11=Currie |first11=P. J. |author-link11=Philip J. Currie |last12=Ortega |first12=F. |year=2024 |title=First Valanginian (Early Cretaceous) ornithopod (Dinosauria, Ornithischia) from Patagonia |journal=Cretaceous Research |volume=166 |at=106027 |doi=10.1016/j.cretres.2024.106027 |article-number=106027}}</ref>
+* ''[[Enigmacursor]]''<ref>{{Cite journal |last1=Maidment |first1=S. C. R. |author-link=Susannah Maidment |last2=Barrett |first2=P. M. |author-link2=Paul Barrett (palaeobiologist) |year=2025 |title=''Enigmacursor mollyborthwickae'', a neornithischian dinosaur from the Upper Jurassic Morrison Formation of the western USA |journal=Royal Society Open Science |volume=12 |issue=6 |at=242195 |doi=10.1098/rsos.242195 |doi-access=free |pmid=40568542 |pmc=12188093 |bibcode=2025RSOS...1242195M }}</ref>
+* ''[[Enigmosaurus]]''
+* ''[[Eoabelisaurus]]''
+* ''[[Eobrontosaurus]]'' – junior synonym of ''[[Brontosaurus]]''
+* ''[[Eocarcharia]]''
+* ''[[Eoceratops]]'' – junior synonym of ''[[Chasmosaurus]]''
+* ''[[Eocursor]]''
+* ''[[Eodromaeus]]''
+* "[[Eohadrosaurus]]" – ''nomen nudum''; ''[[Eolambia]]''
+* ''[[Eolambia]]''
+* ''[[Eomamenchisaurus]]''
+* ''[[Eoneophron]]''<ref name="Eoneophron">{{Cite journal|last1=Atkins-Weltman |first1=K. L. |last2=Simon |first2=D. J. |last3=Woodward |first3=H. N. |last4=Funston |first4=G. F. |last5=Snively |first5=E. |title=A new oviraptorosaur (Dinosauria: Theropoda) from the end-Maastrichtian Hell Creek Formation of North America |year=2024 |journal=PLOS ONE |volume=19 |issue=1 |at=e0294901 |doi=10.1371/journal.pone.0294901 |doi-access=free |pmid=38266012 |pmc=10807829 |bibcode=2024PLoSO..1994901A }}</ref>
+*''[[Eopinacosaurus]]''<ref name="Penakalski2026">{{Cite journal |last1=Penkalski |first1=Paul |date=2026-05-12 |title=The morphology and systematics of ''Pinacosaurus'' |journal=[[Historical Biology]] |volume=38 |issue=10 |language=en |pages=4141–4182 |doi=10.1080/08912963.2026.2633178 |bibcode=2026HBio...38.4141P |issn=0891-2963}}</ref>
+* "[[Eoplophysis]]" – ''nomen nudum''
+* ''[[Eoraptor]]''
+* ''[[Eosinopteryx]]'' 
+* ''[[Eotrachodon]]''
+* ''[[Eotriceratops]]''
+* ''[[Eotyrannus]]''
+* ''[[Eousdryosaurus]]''
+* ''[[Epachthosaurus]]''
+* ''[[Epanterias]]'' – possible synonym of ''[[Allosaurus]]''
+* "[[Ephoenosaurus]]" – ''nomen nudum''; ''[[Machimosaurus]]'' (a [[crocodilia]]n)
+* ''[[Ankistrodon|Epicampodon]]'' – subsequently found to be a [[proterosuchid]] [[archosauriform]], ''[[Ankistrodon]]''
+* ''[[Epichirostenotes]]''
+* ''[[Epidendrosaurus]]'' – synonym of ''[[Scansoriopteryx]]''
+* ''[[Epidexipteryx]]'' 
+* ''[[Equijubus]]''
+* ''[[Erectopus]]''
+* ''[[Erketu]]''
+[[File:Euoplocephalus BW.jpg|thumb|Life restoration of ''[[Euoplocephalus]]'']]
+* ''[[Erliansaurus]]''
+* ''[[Erlikosaurus]]''
+* ''[[Erythrovenator]]''
+* ''[[Eshanosaurus]]''
+* "[[Euacanthus]]" – ''nomen nudum''; junior synonym of ''[[Polacanthus]]''
+* ''[[Eucamerotus]]''
+* ''[[Eucentrosaurus]]'' – junior synonym (unneeded replacement name) of ''[[Centrosaurus]]''
+* ''[[Eucercosaurus]]''
+* ''[[Eucnemesaurus]]''
+* ''[[Eucoelophysis]]'' – possibly non-dinosaurian
+* "[[Eugongbusaurus]]" – ''nomen nudum''
+* ''[[Euhelopus]]''
+* ''[[Euoplocephalus]]''
+* ''[[Eupodosaurus]]'' – subsequently found to be a [[nothosaur]] synonymous with ''[[Lariosaurus]]''
+* "[[Eureodon]]" – ''nomen nudum''; ''[[Tenontosaurus]]''
+* ''[[Eurolimnornis]]'' – subsequently found to be a [[pterosaur]]
+* ''[[Euronychodon]]''
+* ''[[Europasaurus]]''
+* ''[[Europatitan]]''
+* ''[[Europelta]]''
+* ''[[Euskelosaurus]]''
+* ''[[Eustreptospondylus]]''
+
+==F==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Fabrosaurus]]'' – possibly ''[[Lesothosaurus]]''
+* ''[[Falcarius]]''
+* "[[Fendusaurus]]" – ''nomen nudum''
+* "[[Fenestrosaurus]]" – ''nomen nudum''; ''[[Oviraptor]]''
+* ''[[Ferenceratops]]''<ref name="Maidment2026">{{Cite journal |last1=Maidment |first1=Susannah C. R. |author1-link=Susannah Maidment |last2=Butler |first2=Richard J. |author2-link=Richard J. Butler |last3=Brusatte |first3=Stephen L. |author3-link=Stephen L. Brusatte |last4=Meade |first4=Luke E. |last5=Augustin |first5=Felix J. |last6=Csiki-Sava |first6=Zoltán |last7=Ősi |first7=Attila |author7-link=Attila Ősi |date=2026-10-07 |title=A hidden diversity of ceratopsian dinosaurs in Late Cretaceous Europe |journal=[[Nature (journal)|Nature]] |volume=651 |issue=8105 |language=en |pages=397–403 |doi=10.1038/s41586-025-09897-w |pmid=41501448 |bibcode=2026Natur.651..397M |issn=1476-4687}}</ref>
+* ''[[Ferganasaurus]]''
+* "[[Ferganastegos]]" – ''nomen nudum''
+* ''[[Ferganocephale]]''
+* ''[[Ferrisaurus]]''
+* "[[Ferropectis]]" – ''nomen nudum''
+* ''[[Fona]]''<ref name="Fona">{{Cite journal |last1=Avrahami |first1=Haviv M. |last2=Makovicky |first2=Peter J. |last3=Tucker |first3=Ryan T. |last4=Zanno |first4=Lindsay E. |author-link4=Lindsay Zanno |date=2024-07-09 |title=A new semi-fossorial thescelosaurine dinosaur from the Cenomanian-age Mussentuchit Member of the Cedar Mountain Formation, Utah |journal=[[The Anatomical Record]] |language=en |volume=307 |issue=12 |pages=3717–3781 |doi=10.1002/ar.25505 |issn=1932-8486 |pmid=38979930 |doi-access=free}}</ref>
+* ''[[Foraminacephale]]''
+* ''[[Foskeia]]''<ref name="Foskeia">{{Cite journal |last1=Dieudonné |first1=Paul-Emile |last2=Becerra |first2=Marcos Gabriel |last3=Zanesco |first3=Tábata |last4=Tortosa |first4=Thierry |last5=Cruzado-Caballero |first5=Penélope |last6=Stein |first6=Koen |last7=Torcida Fernández-Baldor |first7=Fidel |date=2026-02-01 |title=''Foskeia pelendonum'', a new rhabdodontomorph from the Lower Cretaceous of Salas de los Infantes (Burgos Province, Spain), and a new phylogeny of ornithischian dinosaurs |journal=[[Papers in Palaeontology]] |language=en |volume=12 |issue=1 |article-number=e70057 |doi=10.1002/spp2.70057 |bibcode=2026PPal...1270057D |issn=2056-2799}}</ref>
+* ''[[Fosterovenator]]''
+* ''[[Fostoria dhimbangunmal|Fostoria]]''
+* "[[List of informally named dinosaurs#Francoposeidon|Francoposeidon]]" – ''nomen nudum''
+* ''[[Frenguellisaurus]]'' – junior synonym of ''[[Herrerasaurus]]''
+[[File:Fruitadens NT.jpg|thumb|Life restoration of ''[[Fruitadens]]'']]
+* ''[[Fruitadens]]''
+* ''[[Fujianvenator]]''<ref>{{Cite journal |last1=Xu |first1=Liming |last2=Wang |first2=Min |last3=Chen |first3=Runsheng |last4=Dong |first4=Liping |last5=Lin |first5=Min |last6=Xu |first6=Xing |last7=Tang |first7=Jianrong |last8=You |first8=Hailu |last9=Zhou |first9=Guowu |last10=Wang |first10=Linchang |last11=He |first11=Wenxing |last12=Li |first12=Yujuan |last13=Zhang |first13=Chi |last14=Zhou |first14=Zhonghe |date=2023-09-06 |title=A new avialan theropod from an emerging Jurassic terrestrial fauna |url=https://www.nature.com/articles/s41586-023-06513-7 |journal=Nature |volume=621 |issue=7978 |language=en |pages=336–343 |doi=10.1038/s41586-023-06513-7 |pmid=37674081 |bibcode=2023Natur.621..336X |issn=1476-4687|url-access=subscription }}</ref>
+* ''[[Fukuiraptor]]''
+* ''[[Fukuisaurus]]''
+* ''[[Fukuititan]]''
+* ''[[Fukuivenator]]''
+* ''[[Fulengia]]''
+* ''[[Fulgurotherium]]''
+* ''[[Furcatoceratops]]''<ref>{{Cite journal |last1=Ishikawa |first1=H. |last2=Tsuihiji |first2=T. |last3=Manabe |first3=M. |year=2023 |title=''Furcatoceratops elucidans'', a new centrosaurine (Ornithischia: Ceratopsidae) from the upper Campanian Judith River Formation, Montana, USA |journal=Cretaceous Research |volume=151 |at=105660 |article-number=105660 |doi=10.1016/j.cretres.2023.105660 |bibcode=2023CrRes.15105660I |s2cid=260046917 }}</ref>
+* ''[[Fushanosaurus]]''
+* "[[Fusinasus]]" – ''nomen nudum''; ''[[Eotyrannus]]''
+* ''[[Fusuisaurus]]''
+* "[[Futabasaurus (dinosaur)|Futabasaurus]]" – ''nomen nudum''; not to be confused with the formally named [[plesiosaur]] ''[[Futabasaurus]]''
+* ''[[Futalognkosaurus]]''
+*''[[Fylax]]''<ref>{{Cite journal|last1=Prieto-Marquez|first1=Albert|last2=Carrera Farias|first2=Miguel|date=2021|title=A new late-surviving early diverging Ibero-Armorican duck-billed dinosaur and the role of the Late Cretaceous European Archipelago in hadrosauroid biogeography|journal=Acta Palaeontologica Polonica|language=en|volume=66|doi=10.4202/app.00821.2020|issn=0567-7920|doi-access=free}}</ref>
+
+==G==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* "[[Gadolosaurus]]" – ''nomen nudum''
+* ''[[Galeamopus]]''
+* ''[[Galesaurus]]'' – subsequently found to be a [[therapsida|therapsid]]
+* ''[[Galleonosaurus]]''
+* ''[[Gallimimus]]''
+* ''[[Galtonia gibbidens|Galtonia]]'' – subsequently found to be a [[pseudosuchia]]n; possible junior synonym of ''[[Revueltosaurus]]''
+* ''[[Galveosaurus]]'' – synonym of ''[[Galvesaurus]]''
+* ''[[Galvesaurus]]''
+* ''[[Gamatavus]]''<ref>{{Cite journal |last1=Pretto |first1=Flávio Augusto |last2=Müller |first2=Rodrigo Temp |last3=Moro |first3=Debora |last4=Garcia |first4=Maurício Silva |last5=Paes Neto |first5=Voltaire Dutra |last6=da Rosa |first6=Átila Augusto Stock |date=2022-09-28 |title=The oldest South American silesaurid: New remains from the Middle Triassic (Pinheiros-Chiniquá Sequence, Dinodontosaurus Assemblage Zone) increase the time range of silesaurid fossil record in southern Brazil |url=https://www.sciencedirect.com/science/article/pii/S089598112200325X |journal=Journal of South American Earth Sciences |volume=120 |language=en |article-number=104039 |doi=10.1016/j.jsames.2022.104039 |bibcode=2022JSAES.12004039P |s2cid=252609210 |issn=0895-9811|url-access=subscription }}</ref> — possibly non-dinosaurian
+* ''[[Gandititan]]''<ref name="Gandititan">{{Cite journal|last1=Han |first1=F. |last2=Yang |first2=L. |last3=Lou |first3=F. |last4=Sullivan |first4=C. |last5=Xu |first5=X. |last6=Qiu |first6=W. |last7=Liu |first7=H. |last8=Yu |first8=J. |last9=Wu |first9=R. |last10=Ke |first10=Y. |last11=Xu |first11=M. |last12=Hu |first12=J. |last13=Lu |first13=P. |year=2024 |title=A new titanosaurian sauropod, ''Gandititan cavocaudatus'' gen. et sp. nov., from the Late Cretaceous of southern China |journal=Journal of Systematic Palaeontology |volume=22 |issue=1 |at=2293038 |doi=10.1080/14772019.2023.2293038 |bibcode=2024JSPal..2293038H |url=https://www.tandfonline.com/doi/full/10.1080/14772019.2023.2293038 |url-access=subscription }}</ref>
+* ''[[Gannansaurus]]''
+* "[[Gansutitan]]" – ''nomen nudum''; ''[[Daxiatitan]]''
+* ''[[Ganzhousaurus]]''
+* ''[[Gargoyleosaurus]]''
+* ''[[Garrigatitan]]''
+* ''[[Garudimimus]]''
+* ''[[Garumbatitan]]''<ref name="Garumbatitan">{{Cite journal |last1=Mocho |first1=Pedro |last2=Escaso |first2=Fernando |last3=Gasulla |first3=José M |last4=Galobart |first4=Àngel |last5=Poza |first5=Begoña |last6=Santos-Cubedo |first6=Andrés |last7=Sanz |first7=José L |last8=Ortega |first8=Francisco |date=2023-09-28 |title=New sauropod dinosaur from the Lower Cretaceous of Morella (Spain) provides new insights on the evolutionary history of Iberian somphospondylan titanosauriforms |journal=Zoological Journal of the Linnean Society |volume=201 |pages=214–268 |language=en |doi=10.1093/zoolinnean/zlad124 |issn=0024-4082}}</ref>
+* ''[[Gasosaurus]]''
+[[File:Giganotos Db.jpg|thumb|Life restoration of ''[[Giganotosaurus]]'']]
+* ''[[Gasparinisaura]]''
+* ''[[Gastonia (dinosaur)|Gastonia]]''
+* "[[Gavinosaurus]]" – ''nomen nudum''; ''[[Eotyrannus]]''
+* ''[[Geminiraptor]]'' – possible junior synonym of ''[[Falcarius]]''
+* ''[[Genusaurus]]''
+* ''[[Genyodectes]]''
+* ''[[Geranosaurus]]''
+* ''[[Gideonmantellia]]''
+* ''[[Giganotosaurus]]''
+* ''[[Gigantoraptor]]''
+* "''[[Tornieria|Gigantosaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Tornieria]]''
+* ''[[Gigantosaurus]]''
+* ''[[Gigantoscelus]]'' – Probable junior synonym of ''[[Euskelosaurus]]''
+* ''[[Gigantspinosaurus]]''
+* ''[[Gilmoreosaurus]]''
+* ''[[Gilmoretyrannus]]''<ref name="Gilmoretyrannus">{{Cite journal |last1=Sancarlo |first1=Franco |last2=Paul |first2=Gregory S. |title=The taxonomics of the lithe basal eutyrannosaur genera and species of late Maastrichtian western North America |journal=ZooNova |date=2026 |volume=54 |pages=1–65 |via=[[Zenodo]] |issn=1759-0116 |lang=en |doi=10.5281/zenodo.22944014 |doi-access=free}}</ref>
+* "[[Ginnareemimus]]" – ''nomen nudum''; ''[[Kinnareemimus]]''
+* ''[[Giraffatitan]]''
+* ''[[Glacialisaurus]]''
+* ''[[Glishades]]''
+* ''[[Glyptodontopelta]]''
+* ''[[Gnathovorax]]'' 
+* ''[[Gobiceratops]]'' – possible junior synonym of ''[[Bagaceratops]]''
+* ''[[Gobihadros]]''
+* ''[[Gobiraptor]]''
+* ''[[Gobisaurus]]''
+* ''[[Gobititan]]''
+* ''[[Gobivenator]]''
+* "[[Godzillasaurus (dinosaur)|Godzillasaurus]]" – ''nomen nudum''; ''[[Gojirasaurus]]''
+* ''[[Gojirasaurus]]''
+* ''[[Gondwanatitan]]''
+* ''[[Gondwanax]]''<ref name="Gondwanax">{{Cite journal |last1=Müller |first1=Rodrigo Temp |date=2024 |title=A new "silesaurid" from the oldest dinosauromorph-bearing beds of South America provides insights into the early evolution of bird-line archosaurs |url=https://linkinghub.elsevier.com/retrieve/pii/S1342937X24002764 |journal=[[Gondwana Research]] |language=en |volume=137 |issue=in press |pages=13–28 |doi=10.1016/j.gr.2024.09.007 |url-access=subscription}}</ref> — possibly non-dinosaurian
+* ''[[Gongbusaurus]]''
+* ''[[Gongpoquansaurus]]''
+* ''[[Gongshuilong]]''<ref>{{Cite journal |last1=Yao |first1=H. |last2=Qiu |first2=W. |last3=Yu |first3=J. |last4=Yang |first4=L. |last5=Wang |first5=H. |last6=Cao |first6=S. |last7=Zhao |first7=K. |last8=Xu |first8=M. |last9=Shi |first9=G. |last10=Lou |first10=F. |last11=Zeng |first11=C. |last12=Lu |first12=P. |last13=Wu |first13=R. |last14=Xu |first14=X. |last15=Han |first15=F. |year=2026 |title=A new saurolophine hadrosaurid (Dinosauria: Ornithopoda) from the Upper Cretaceous of South China, providing further support for the possible Asian origin of Brachylophosaurini |journal=Journal of Systematic Palaeontology |volume=24 |article-number=2635569 |doi=10.1080/14772019.2026.2635569 |last16=Xing |first16=H. |issue=1 |bibcode=2026JSPal..2435569Y }}</ref>
+* ''[[Gongxianosaurus]]''
+* ''[[Gonkoken]]''<ref name=Gonkoken>{{Cite journal |last1=Alarcón-Muñoz |first1=Jhonatan |last2=Vargas |first2=Alexander O. |last3=Püschel |first3=Hans P. |last4=Soto-Acuña |first4=Sergio |last5=Manríquez |first5=Leslie |last6=Leppe |first6=Marcelo |last7=Kaluza |first7=Jonatan |last8=Milla |first8=Verónica |last9=Gutstein |first9=Carolina S. |last10=Palma-Liberona |first10=José |last11=Stinnesbeck |first11=Wolfgang |last12=Frey |first12=Eberhard |last13=Pino |first13=Juan Pablo |last14=Bajor |first14=Dániel |last15=Núñez |first15=Elaine |first16=Héctor |last16=Ortiz |first17=David |last17=Rubilar-Rogers |first18=Penélope |last18=Cruzado-Caballero |date=2023-06-16 |title=Relict duck-billed dinosaurs survived into the last age of the dinosaurs in subantarctic Chile |journal=Science Advances |language=en |volume=9 |issue=24 |article-number=eadg2456 |doi=10.1126/sciadv.adg2456  |doi-access=free|pmid=37327335 |pmc=10275600 |bibcode=2023SciA....9G2456A |issn=2375-2548 }}</ref>
+* ''[[Gorgosaurus]]''
+* ''[[Goyocephale]]''
+[[File:Giraffatitan DB.jpg|thumb|Life reconstruction of ''[[Giraffatitan]]'']]
+* ''[[Graciliceratops]]''
+* ''[[Graciliraptor]]''
+* ''[[Gracilisuchus]]'' – subsequently found to be a non-dinosaurian [[archosaur]]
+* ''[[Gravitholus]]'' – possible junior synonym of ''[[Stegoceras]]''
+* ''[[Gremlin slobodorum|Gremlin]]''<ref name="ryan2023">{{cite book |last1=Ryan |first1=M.J. |last2=Micucci |first2=L. |last3=Rizo |first3=H. |last4=Sullivan |first4=C. |last5=Lee |first5=Y.-N. |last6=Evans |first6=D.C. |year=2023 |chapter=New Late Cretaceous leptoceratopsid (Dinosauria: Ceratopsia) from the Oldman Formation (Campanian) of Alberta, Canada |editor-last1=Lee |editor-first1=Y.-N. |title=Windows into Sauropsid and Synapsid Evolution: Essays in Honor of Prof. Louis L. Jacobs |publisher=Dinosaur Science Center Press |location=Seoul |isbn=978-89-5708-358-1 |pages=151–165}}</ref>
+* ''[[Gresslyosaurus]]'' – possible junior synonym of ''[[Plateosaurus]]''
+* ''[[Griphornis]]'' – junior synonym of ''[[Archaeopteryx]]''
+* ''[[Griphosaurus]]'' – junior synonym of ''[[Archaeopteryx]]''
+* ''[[Gryphoceratops]]''
+* ''[[Gryponyx]]''
+* ''[[Gryposaurus]]''
+* "[[Gspsaurus]]" – ''nomen nudum''
+* ''[[Guaibasaurus]]''
+* ''[[Gualicho]]''
+* ''[[Guanganosaurus]]''<ref name="Guanganosaurus">{{Cite journal |last1=Yao |first1=Xi |last2=Xu |first2=Xing |author2-link=Xu Xing (paleontologist) |last3=Wang |first3=Xiaobing |date=2026-12-17 |title=A new transitional stegosaur from the Upper Jurassic of the Sichuan Basin, south-western China |journal=[[Journal of Systematic Palaeontology]] |language=en |volume=24 |issue=2 |doi=10.1080/14772019.2026.2767674 |issn=1477-2019}}</ref>
+* ''[[Guanlong]]''
+* ''[[Guemesia]]''<ref>{{Cite journal|vauthors=Agnolín FL, Cerroni MA, Scanferla A, Goswami A, Paulina-Carabajal A, Halliday T, Cuff AR, Reuil S |year=2022 |title=First definitive abelisaurid theropod from the Late Cretaceous of Northwestern Argentina |journal=Journal of Vertebrate Paleontology |volume=41 |issue=4 |article-number=e2002348 |doi=10.1080/02724634.2021.2002348 |s2cid=246766133 }}</ref>
+* ''[[Gwyneddosaurus]]'' – subsequently found to be a [[Tanystropheus|tanystrophid]]
+* ''[[Gyposaurus]]'' – possible junior synonym of ''[[Massospondylus]]''
+
+==H==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* "[[Hadrosauravus]]" – ''nomen nudum''; junior synonym of ''[[Gryposaurus]]''
+* ''[[Hadrosaurus]]''
+* ''[[Haestasaurus]]''
+* ''[[Hagryphus]]''
+* ''[[Hallopus]]'' – subsequently found to be a [[crocodylomorph]]
+* ''[[Halszkaraptor]]''
+* ''[[Halticosaurus]]''
+* ''[[Hamititan]]''<ref name=Hamititan>{{cite journal | vauthors = Wang X, Bandeira KL, Qiu R, Jiang S, Cheng X, Ma Y, Kellner AW | title = The first dinosaurs from the Early Cretaceous Hami Pterosaur Fauna, China | journal = Scientific Reports | volume = 11 | issue = 1 | article-number = 14962 | year = 2021 | doi = 10.1038/s41598-021-94273-7 | pmid = 34385481 | pmc = 8361124 | bibcode = 2021NatSR..1114962W | doi-access = free }}</ref>
+* ''[[Hanssuesia]]'' – possible junior synonym of ''[[Stegoceras]]''
+* "[[Hanwulosaurus]]" – ''nomen nudum''
+* ''[[Haolong]]''<ref>{{Cite journal|last1=Huang |first1=J. |last2=Wu |first2=W. |last3=Mao |first3=L. |last4=Bertozzo |first4=F. |last5=Dhouailly |first5=D. |last6=Robin |first6=N. |last7=Pittman |first7=M. |last8=Kaye |first8=T. G. |last9=Manucci |first9=F. |last10=He |first10=X. |last11=Wang |first11=X. |last12=Godefroit |first12=P. |year=2026 |title=Cellular-level preservation of cutaneous spikes in an Early Cretaceous iguanodontian dinosaur |journal=Nature Ecology & Evolution |volume=10 |issue=2 |pages=203–210  |doi=10.1038/s41559-025-02960-9 |pmid=41652002 |bibcode=2026NatEE..10..203H |url=https://hal.science/hal-05512229 }}</ref>
+* ''[[Haplocanthosaurus]]''
+* "''[[Haplocanthus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Haplocanthosaurus]]''
+* ''[[Haplocheirus]]''
+* ''[[Harenadraco]]''<ref>{{Cite journal|last1=Lee |first1=S. |last2=Lee |first2=Y.-N. |last3=Park |first3=J.-Y. |last4=Kim |first4=S.-H. |last5=Badamkhatan |first5=Z. |last6=Idersaikhan |first6=D. |last7=Tsogtbaatar |first7=K. |title=The first troodontid (Dinosauria: Theropoda) from the Upper Cretaceous Baruungoyot Formation of Mongolia |year=2024 |journal=Journal of Vertebrate Paleontology |volume=43 |issue=6 |at=e2364746 |doi=10.1080/02724634.2024.2364746 |doi-access=free }}</ref>
+* ''[[Harpymimus]]''
+* ''[[Haya griva|Haya]]''
+* ''[[Hecatasaurus]]'' – junior synonym of ''[[Telmatosaurus]]''
+* "[[Heilongjiangosaurus]]" – ''nomen nudum''
+* ''[[Heishansaurus]]''
+* ''[[Helioceratops]]''
+[[File:Huaxiagnathus orientalis.JPG|thumb|''[[Huaxiagnathus]]'' fossil displayed in Hong Kong Science Museum]]
+* "''[[Euhelopus|Helopus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Euhelopus]]''
+* ''[[Heptasteornis]]''
+* ''[[Herbstosaurus]]'' – subsequently found to be a [[pterosaur]]
+* ''[[Herrerasaurus]]'' 
+* ''[[Hesperonychus]]''
+* ''[[Hesperonyx]]''<ref>{{Cite journal|last1=Rotatori |first1=F. M. |last2=Ferrari |first2=L. |last3=Sequero |first3=C. |last4=Camilo |first4=B. |last5=Mateus |first5=O. |last6=Moreno-Azanza |first6=M. |title=An unexpected early-diverging iguanodontian dinosaur (Ornithischia, Ornithopoda) from the Upper Jurassic of Portugal |year=2024 |journal=Journal of Vertebrate Paleontology |volume=43 |issue=4 |at=e2310066 |doi=10.1080/02724634.2024.2310066 }}</ref>
+* ''[[Hesperornithoides]]''
+* ''[[Hesperosaurus]]''
+* ''[[Heterodontosaurus]]''
+* ''[[Heterosaurus]]'' – possible synonym of ''[[Mantellisaurus]]''
+* ''[[Hexing]]''
+* ''[[Hexinlusaurus]]''
+* ''[[Heyuannia]]''
+* ''[[Hierosaurus]]''
+* ''[[Hikanodon]]'' – junior synonym of ''[[Iguanodon]]''
+* ''[[Hippodraco]]''
+* "[[Hironosaurus]]" – ''nomen nudum''
+* "[[Hisanohamasaurus]]" – ''nomen nudum''
+* ''[[Histriasaurus]]''
+* ''[[Homalocephale]]''
+* "[[Yandusaurus|Honghesaurus]]" – ''nomen nudum'' later described as ''[[Yandusaurus]]''; name later used for [[Honghesaurus|a genus of marine reptile]]
+* ''[[Hongshanosaurus]]'' – junior synonym of ''[[Psittacosaurus]]''
+* ''[[Hoplitosaurus]]''
+* ''[[Hoplosaurus]]'' – junior synonym of ''[[Struthiosaurus]]''
+* ''[[Horshamosaurus]]''
+* ''[[Hortalotarsus]]'' – possible junior synonym of ''[[Massospondylus]]''
+* ''[[Huabeisaurus]]''
+* ''[[Huadanosaurus]]''<ref name="Huadanosaurus">{{Cite journal |last1=Qiu |first1=Rui |last2=Wang |first2=Xiaolin |last3=Jiang |first3=Shunxing |last4=Meng |first4=Jin |last5=Zhou |first5=Zhonghe |date=2025-02-22 |title=Two new compsognathid-like theropods show diversified predation strategies in theropod dinosaurs |journal=National Science Review |volume=12 |issue=5 |article-number=nwaf068 |language=en |doi=10.1093/nsr/nwaf068 |issn=2095-5138|doi-access=free |pmid=40191255 |pmc=11970238 }}</ref>
+* ''[[Hualianceratops]]''
+* ''[[Huallasaurus]]''<ref name=Huallasaurus>{{cite journal | url=https://www.tandfonline.com/doi/full/10.1080/14772019.2021.2020917 | title=A new hadrosaurid (Dinosauria: Ornithischia) from the Late Cretaceous of northern Patagonia and the radiation of South American hadrosaurids | last1=Rozadilla | first1=Sebastián | last2=Brissón-Egli | first2=Federico | last3=Lisandro Agnolín | first3=Federico | last4=Aranciaga-Rolando | first4=Alexis Mauro | last5=Novas | first5=Fernando Emilio | journal=Journal of Systematic Palaeontology | year=2022 | volume=19 | issue=17 | pages=1207–1235 | doi=10.1080/14772019.2021.2020917| s2cid=247122005 | url-access=subscription }}</ref>
+* ''[[Huanansaurus]]''
+* ''[[Huanghetitan]]''
+* ''[[Huangshanlong]]''
+* ''[[Huashanosaurus]]''<ref name="Huashanosaurus">{{Cite journal |last1=Mo |first1=Jinyou |last2=Zhou |first2=Xiuzhen |last3=Fu |first3=Qiongyao |last4=Xiong |first4=Duo |last5=Hu |first5=Minhang |last6=Xu |first6=Xing |date=2025-08-19 |title=A new eusauropod dinosaur from the Lower and Middle Jurassic Wangmen Formation of Ningming County, Guangxi, South China |url=https://www.geojournals.cn/dzxbcn/dzxbcn/article/abstract/2025endzxb04001 |journal=Acta Geologica Sinica (English Edition) |volume=99 |issue=4 |pages=909–924 |language=en |doi=10.1111/1755-6724.15331 |doi-access=free |bibcode=2025AcGlS..99..909M }}</ref>
+* ''[[Huaxiagnathus]]''
+* ''[[Huaxiaosaurus]]'' – junior synonym of ''[[Shantungosaurus]]''
+* "[[Huaxiasaurus]]" – ''nomen nudum''; ''[[Huaxiagnathus]]''
+* ''[[Huaxiazhoulong]]''<ref name="Huaxiazhoulong">{{Cite journal |last1=Zhu |first1=Ziheng |last2=Wu |first2=Jie |last3=You |first3=Yue |last4=Jia |first4=Yingli |last5=Chen |first5=Chujiao |last6=Yao |first6=Xi |last7=Zheng |first7=Wenjie |last8=Xu |first8=Xing |date=2024-11-08 |title=A new ankylosaurid dinosaur from the Upper Cretaceous of Jiangxi Province, southern China |journal=[[Historical Biology]] |volume=37 |issue=12 |language=en |pages=2783–2799 |doi=10.1080/08912963.2024.2417208 |issn=0891-2963}}</ref>
+* ''[[Huayangosaurus]]''
+* ''[[Huayracursor]]''<ref>{{Cite journal |last1=Hechenleitner |first1=E. Martín |last2=Martinelli |first2=Agustín G. |last3=Rocher |first3=Sebastián |last4=Fiorelli |first4=Lucas E. |last5=Juarez |first5=Malena |last6=Taborda |first6=Jeremías R. A. |last7=Desojo |first7=Julia B. |date=2025-10-15 |title=A long-necked early dinosaur from a newly discovered Upper Triassic basin in the Andes |url=https://www.nature.com/articles/s41586-025-09634-3 |journal=Nature |volume=648 |issue=8094 |language=en |pages=634–639 |doi=10.1038/s41586-025-09634-3 |pmid=41094144 |bibcode=2025Natur.648..634H |issn=1476-4687}}</ref>
+* ''[[Hudiesaurus]]''
+* ''[[Huehuecanauhtlus]]''
+[[File:Hypsilophodon foxii 1.jpg|thumb|Skeleton of ''[[Hypsilophodon]]'']]
+* ''[[Huinculsaurus]]''
+* ''[[Hulsanpes]]'' 
+* ''[[Hungarosaurus]]''
+* ''[[Huxleysaurus]]'' – junior synonym of ''[[Hypselospinus]]''
+* ''[[Hylaeosaurus]]''
+* ''[[Hylosaurus]]'' – junior synonym of ''[[Hylaeosaurus]]''
+* ''[[Hypacrosaurus]]''
+* ''[[Hypnovenator]]''<ref>{{Cite journal|last1=Kubota |first1=K. |last2=Kobayashi |first2=Y. |last3=Ikeda |first3=T. |title=Early Cretaceous troodontine troodontid (Dinosauria: Theropoda) from the Ohyamashimo Formation of Japan reveals the early evolution of Troodontinae |year=2024 |journal=Scientific Reports |volume=14 |issue=1 |at=16392 |doi=10.1038/s41598-024-66815-2 |doi-access=free |pmid=39054320 |pmc=11272788 |bibcode=2024NatSR..1416392K }}</ref>
+* ''[[Hypselorhachis]]'' – subsequently found to be a [[ctenosauriscid]]
+* ''[[Hypselosaurus]]''
+* ''[[Hypselospinus]]''
+* ''[[Hypsibema]]''
+* ''[[Hypsilophodon]]''
+* ''[[Hypsirhophus]]'' – alternate spelling of ''[[Hypsirophus]]''
+* ''[[Hypsirophus]]''
+
+==I==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Iani]]''<ref name="Iani">{{Cite journal |last1=Zanno |first1=Lindsay E. |author-link=Lindsay Zanno |last2=Gates |first2=Terry A. |last3=Ayrahami |first3=Haviv M. |last4=Tucker |first4=Ryan T. |last5=Makovicky |first5=Peter J. |year=2023 |title=An early-diverging iguanodontian (Dinosauria: Rhabdodontomorpha) from the Late Cretaceous of North America |journal=PLOS ONE |volume=18 |issue=6 |at=e0286042 |bibcode=2023PLoSO..1886042Z |doi=10.1371/journal.pone.0286042 |pmc=10246810 |pmid=37285376 |doi-access=free}}</ref>
+* ''[[Iberospinus]]''<ref>{{Cite journal|last1=Mateus|first1=Octávio|last2=Estraviz-López|first2=Darío|date=2022-02-16|title=A new theropod dinosaur from the early cretaceous (Barremian) of Cabo Espichel, Portugal: Implications for spinosaurid evolution|journal=PLOS ONE|language=en|volume=17|issue=2|article-number=e0262614|doi=10.1371/journal.pone.0262614|pmid=35171930|pmc=8849621 |bibcode=2022PLoSO..1762614M |issn=1932-6203|doi-access=free}}</ref>
+* ''[[Ibirania]]''<ref>{{Cite journal |last1=Navarro |first1=Bruno A. |last2=Ghilardi |first2=Aline M. |last3=Aureliano |first3=Tito |last4=Díaz |first4=Verónica Díez |last5=Bandeira |first5=Kamila L. N. |last6=Cattaruzzi |first6=André G. S. |last7=Iori |first7=Fabiano V. |last8=Martine |first8=Ariel M. |last9=Carvalho |first9=Alberto B. |last10=Anelli |first10=Luiz E. |last11=Fernandes |first11=Marcelo A. |last12=Zaher |first12=Hussam |title=A New Nanoid Titanosaur (Dinosauria: Sauropoda) from the Upper Cretaceous of Brazil |journal=Ameghiniana |date=2022-09-15 |url=https://www.ameghiniana.org.ar/index.php/ameghiniana/article/view/3477 |language=en |volume=59 |issue=5 |pages=317–354 |doi=10.5710/AMGH.25.08.2022.3477 |bibcode=2022Amegh..59..477N |s2cid=251875979 |issn=1851-8044|url-access=subscription }}</ref>
+* "[[Ichabodcraniosaurus]]" – ''nomen nudum''; ''[[Shri (genus)|Shri]]''
+* ''[[Ichthyovenator]]''
+* ''[[Igai]]''<ref>{{Cite journal |last1=Gorscak |first1=E. |last2=Lamanna |first2=M. C. |last3=Schwarz |first3=D. |last4=Díez Díaz |first4=V. |last5=Salem |first5=B. S. |last6=Sallam |first6=H. M. |last7=Wiechmann |first7=M. F. |year=2023 |title=A new titanosaurian (Dinosauria: Sauropoda) from the Upper Cretaceous (Campanian) Quseir Formation of the Kharga Oasis, Egypt |journal=Journal of Vertebrate Paleontology |volume=42 |issue=6 |at=e2199810 |doi=10.1080/02724634.2023.2199810 |s2cid=260046761 |doi-access=free }}</ref>
+* ''[[Ignavusaurus]]''
+* ''[[Ignotosaurus]]'' – possibly non-dinosaurian
+* ''[[Iguanacolossus]]''
+* ''[[Iguanodon]]''
+* "[[Iguanoides]]" – ''nomen nudum''; ''[[Iguanodon]]''
+* "[[Iguanosaurus]]" – ''nomen nudum''; ''[[Iguanodon]]''
+* "[[Ikqaumishan]]" – ''nomen nudum''
+* ''[[Iliosuchus]]''
+* ''[[Ilokelesia]]''
+* ''[[Imperobator]]''
+* "[[Imrankhanhero]]" – ''nomen nudum''
+* "[[Imrankhanshaheen]]" – ''nomen nudum''
+* ''[[Inawentu]]''<ref name="Inawentu">{{Cite journal |last1=Filippi |first1=Leonardo S. |last2=Juárez Valieri |first2=Rubén D. |last3=Gallina |first3=Pablo A. |last4=Méndez |first4=Ariel H. |last5=Gianechini |first5=Federico A. |last6=Garrido |first6=Alberto C. |date=2023 |title=A rebbachisaurid-mimicking titanosaur and evidence of a Late Cretaceous faunal disturbance event in South-West Gondwana |journal=Cretaceous Research |volume=154 |article-number=105754 |language=en |doi=10.1016/j.cretres.2023.105754 |issn=0195-6671}}</ref>
+* ''[[Incisivosaurus]]''
+* ''[[Indosaurus]]''
+* ''[[Indosuchus]]''
+* ''[[Infernogallus]]''<ref name="Infernogallus">{{Cite journal |last1=Funston |first1=Gregory F. |last2=Dudgeon |first2=Thomas W. |last3=Simon |first3=D. Jade |author3-link=D. Jade Simon |last4=Dufault |first4=Danielle M. |author4-link=Danielle Dufault |last5=Boyd |first5=Clint |last6=Fowler |first6=Denver |last7=Currie |first7=Philip J. |author7-link=Philip J. Currie |last8=Evans |first8=David C. |author6-link=David C. Evans (paleontologist) |date=2026-10-10 |title=Fruit-eating adaptations in a Late Cretaceous oviraptorosaur (Theropoda) |journal=[[Nature Communications]] |language=en |doi=10.1038/s41467-026-78343-w |issn=2041-1723 |doi-access=free}}</ref>
+* "''[[Heyuannia|Ingenia]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Heyuannia|Heyuannia yanshini]]''
+* ''[[Ingentia]]''
+* ''[[Inosaurus]]'' 
+* ''[[Invictarx]]''
+* ''[[Invictibellatrix]]''<ref name="Invictibellatrix">{{Cite journal |last1=Morrison |first1=Cassius |last2=Scherer |first2=Charlie Roger R. |last3=Mannion |first3=Philip |last4=Porro |first4=Laura B. |last5=Clark |first5=Brett |last6=Folkes |first6=Daniel D. |last7=Barrett |first7=Paul M. |author7-link=Paul Barrett (palaeobiologist) |date=2026-09-16 |title=A new megaraptoran dinosaur from the Lower Cretaceous Wessex Formation, UK, and its implications for theropod evolution and biogeography |journal=[[Royal Society Open Science]] |doi=10.1098/rsos.260937 |doi-access=free |volume=13 |issue=10 |article-number=260937}}</ref>
+* ''[[Irisosaurus]]''
+[[File:Iguanodon NT.jpg|thumb|Life reconstruction of ''[[Iguanodon]]'']]
+* ''[[Irritator]]''
+* ''[[Isaberrysaura]]''
+* ''[[Isanosaurus]]''
+* ''[[Isasicursor]]''
+* ''[[Ischioceratops]]''
+* ''[[Ischisaurus]]'' – junior synonym of ''[[Herrerasaurus]]''
+* "''[[Ischyrosaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] genus name, species ''[[Ischyrosaurus manseli]]''
+* ''[[Isisaurus]]''
+* ''[[Issi]]''<ref>{{cite journal |last1=Beccari |first1=V. |last2=Mateus |first2=O. |last3=Wings |first3=O. |last4=Milàn |first4=J. |last5=Clemmensen |first5=L. B. |title=''Issi saaneq'' gen. et sp. nov.—A New Sauropodomorph Dinosaur from the Late Triassic (Norian) of Jameson Land, Central East Greenland |journal=Diversity |date=2021 |volume=13 |issue=11 |page=561 |doi=10.3390/d13110561 |language=en|doi-access=free |bibcode=2021Diver..13..561B |hdl=10362/128951 |hdl-access=free }}</ref>
+* ''[[Istiorachis]]''<ref>{{Cite journal |last1=Lockwood |first1=Jeremy A. F. |last2=Martill |first2=David M. |last3=Maidment |first3=Susannah C. R. |author-link3=Susannah Maidment |date=2025 |title=The origins of neural spine elongation in iguanodontian dinosaurs and the osteology of a new sail-back styracosternan (Dinosauria, Ornithischia) from the Lower Cretaceous Wealden Group of England |url=https://onlinelibrary.wiley.com/doi/abs/10.1002/spp2.70034 |journal=Papers in Palaeontology |language=en |volume=11 |issue=4 |doi=10.1002/spp2.70034 |issn=2056-2802 |article-number=e70034 |bibcode=2025PPal...1170034L }}</ref>
+* ''[[Itaguyra]]''<ref>{{Cite journal|last1=Paes Neto |first1=V. D. |last2=Pretto |first2=F. A. |last3=Martinelli |first3=A. G. |last4=Battista |first4=F. |last5=Garcia |first5=M. |last6=Müller |first6=R. T. |last7=Schmitt |first7=M. R. |last8=Melo |first8=T. P. |last9=Francischini |first9=H. |last10=Schultz |first10=C. L. |last11=Pinheiro |first11=F. |last12=Soares |first12=M. B. |last13=Kellner |first13=A. W. |year=2025 |title=Continuous presence of dinosauromorphs in South America throughout the Middle to the Late Triassic |journal=Scientific Reports |volume=15 |issue=1 |at=18498 |article-number=18498 |doi=10.1038/s41598-025-99362-5 |doi-access=free |pmid=40447694 |pmc=12125330 |bibcode=2025NatSR..1518498P }}</ref> – possibly non-dinosaurian
+* ''[[Itapeuasaurus]]''
+* ''[[Itemirus]]''
+* ''[[Iuticosaurus]]''
+* ''[[Iyuku]]''<ref>{{Cite journal|vauthors=Forster CA, de Klerk WJ, Poole KE, Chinsamy-Turan A, Roberts EM, Ross CF |year=2022 |title=''Iyuku raathi'', a new iguanodontian dinosaur from the Early Cretaceous Kirkwood Formation, South Africa |journal=The Anatomical Record |volume=306 |issue=7 |pages=1762–1803 |doi=10.1002/ar.25038 |pmid=35860957 |s2cid=250730794 }}</ref>
+
+==J==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Jaculinykus]]''<ref name=Jaculinykus>{{Cite journal |last1=Kubo |first1=Kohta |last2=Kobayashi |first2=Yoshitsugu |last3=Chinzorig |first3=Tsogtbaatar |last4=Tsogtbaatar |first4=Khishigjav |date=2023-11-15 |title=A new alvarezsaurid dinosaur (Theropoda, Alvarezsauria) from the Upper Cretaceous Baruungoyot Formation of Mongolia provides insights for bird-like sleeping behavior in non-avian dinosaurs |journal=PLOS ONE |language=en |volume=18 |issue=11 |article-number=e0293801 |doi=10.1371/journal.pone.0293801 |issn=1932-6203 |doi-access=free |pmid=37967055 |pmc=10651048 |bibcode=2023PLoSO..1893801K }}</ref>
+* ''[[Jainosaurus]]''
+* ''[[Jakapil]]''<ref>{{cite journal| vauthors = Riguetti FJ, Apesteguía S, Pereda-Suberbiola X |title=A new Cretaceous thyreophoran from Patagonia supports a South American lineage of armoured dinosaurs |year=2022 |journal=Scientific Reports |volume=12 |issue=1 |article-number=11621 |doi=10.1038/s41598-022-15535-6 |pmid=35953515 |pmc=9372066 |bibcode=2022NatSR..1211621R | doi-access = free }}</ref>
+* ''[[Jaklapallisaurus]]''
+* ''[[Janenschia]]''
+* ''[[Jaxartosaurus]]''
+* ''[[Jeholosaurus]]''
+* "[[Jeholraptor]]" – ''nomen nudum''
+* ''[[Jenghizkhan]]'' – junior synonym of ''[[Tarbosaurus]]''
+* "[[Jensenosaurus]]" – ''nomen nudum''; ''[[Supersaurus]]''
+* ''[[Jeyawati]]''
+* ''[[Jian changmaensis|Jian]]''<ref name="Jian26">{{Cite journal |last1=Zhou |first1=Ling-Qi |last2=Lamanna |first2=Matthew C. |last3=Poust |first3=Ashley W. |last4=Li |first4=Da-Qing |last5=You |first5=Hai-Lu |last6=O'Connor |first6=Jingmai K. |date=2026-06-04 |title=First non-avian theropod (Dromaeosauridae, Microraptorinae) from the bird-bearing Lower Cretaceous Xiagou Formation of the Changma Basin, Gansu Province, northwestern China |url=https://carnegiemnh.org/wp-content/uploads/2026/06/Jian-changmaensis-Annals-of-Carnegie-Museum.pdf |journal=[[Annals of Carnegie Museum]] |volume=92 |issue=2 |pages=89–110 |doi=10.2992/007.092.0201 |bibcode=2026AnCM...92.0201Z }}</ref>
+* ''[[Jianchangosaurus]]''
+* "[[Jiangjunmiaosaurus]]" – ''nomen nudum''; ''[[Monolophosaurus]]''
+* ''[[Jiangjunosaurus]]''
+* ''[[Jiangshanosaurus]]''
+[[File:Jinfengopteryx wiki.jpg|thumb|Life restoration of ''[[Jinfengopteryx]]'']]
+* ''[[Jiangxisaurus]]''
+* ''[[Jiangxititan]]''<ref name="Jiangxititan">{{Cite journal |last1=Mo |first1=Jin-You |last2=Fu |first2=Qiong-Yao |last3=Yu |first3=Yi-Lun |last4=Xu |first4=Xing |date=2023-09-21 |title=A New Titanosaurian Sauropod from the Upper Cretaceous of Jiangxi Province, Southern China |journal=Historical Biology |volume=36 |issue=11 |language=en |pages=2443–2457 |doi=10.1080/08912963.2023.2259413 |issn=0891-2963|doi-access=free }}</ref>
+* ''[[Jiangzhousaurus]]''<ref>{{Cite journal|last1=Dai |first1=H. |last2=Pei |first2=R. |last3=Ma |first3=Q. |last4=Tan |first4=C. |last5=Xiao |first5=M. |last6=Li |first6=N. |last7=Zhao |first7=Q. |last8=Xiong |first8=C. |last9=Yu |first9=H. |last10=Li |first10=D. |last11=Wei |first11=G. |last12=Xu |first12=X. |year=2026 |title=New metriacanthosaurid theropod from the Middle Jurassic dinosaur graveyard of Yunyang, Chongqing, China |journal=Communications Biology |doi=10.1038/s42003-026-11373-8 |doi-access=free }}</ref>
+* ''[[Jianianhualong]]'' 
+* ''[[Jinbeisaurus]]''
+* ''[[Jinchuanloong]]''<ref name="Jinchuanloong">{{Cite journal |last1=Li |first1=Ning |last2=Zhang |first2=Xiaoqin |last3=Ren |first3=Xinxin |last4=Li |first4=Daqing |last5=You |first5=Hailu |date=2025-05-23 |title=A new eusauropod (Dinosauria, Sauropodomorpha) from the Middle Jurassic of Gansu, China |journal=[[Scientific Reports]] |language=en |volume=15 |issue=1 |article-number=17936 |doi=10.1038/s41598-025-03210-5 |issn=2045-2322 |doi-access=free |pmid=40410409 |pmc=12102329 |bibcode=2025NatSR..1517936L }}</ref>
+* "[[Jindipelta]]" – ''nomen nudum''
+* ''[[Jinfengopteryx]]''
+* "''[[Jingiella|Jingia]]''"<ref name=Jingiella>{{Cite journal|last1=Ren |first1=X.-X. |last2=Wang |first2=X.-R. |last3=Ji |first3=Y.-N. |last4=Guo |first4=Z. |last5=Ji |first5=Q. |year=2024 |title=The first mamenchisaurid from the Upper Jurassic Dongxing Formation of Guangxi, southernmost China |journal=Historical Biology: An International Journal of Paleobiology |volume=37 |issue=3 |pages=465–478 |doi=10.1080/08912963.2024.2309287 }}</ref> – preoccupied name, now known as ''[[Jingiella]]''
+* ''[[Jingiella]]''<ref name="Addendum">{{Cite journal |date=2024-04-15 |title=Addendum |url=https://www.tandfonline.com/doi/full/10.1080/08912963.2024.2325806 |journal=Historical Biology |volume=37 |page=153 |language=en |doi=10.1080/08912963.2024.2325806 |issn=0891-2963|url-access=subscription }}</ref>
+* ''[[Jingshanosaurus]]''
+* ''[[Jintasaurus]]''
+* ''[[Jinyunpelta]]''
+* ''[[Jinzhousaurus]]''
+* ''[[Jiutaisaurus]]''
+* ''[[Joaquinraptor]]''<ref name="Joaquinraptor ">{{Cite journal |last1=Ibiricu |first1=Lucio M. |last2=Lamanna |first2=Matthew C. |last3=Alvarez |first3=Bruno N. |last4=Cerda |first4=Ignacio A. |last5=Caglianone |first5=Julieta L. |last6=Cardozo |first6=Noelia V. |last7=Luna |first7=Marcelo |last8=Martínez |first8=Rubén D. |year=2025 |title=Latest Cretaceous megaraptorid theropod dinosaur sheds light on megaraptoran evolution and palaeobiology |journal=[[Nature Communications]] |volume=16 |issue=1 |article-number=8298 |doi=10.1038/s41467-025-63793-5 |doi-access=free |pmid=40987777 |pmc=12457595 |bibcode=2025NatCo..16.8298I }}</ref>
+* ''[[Jobaria]]''
+* ''[[Jubbulpuria]]'' – possible junior synonym of ''[[Laevisuchus]]''
+* ''[[Judiceratops]]''
+* "[[Julieraptor]]" – ''nomen nudum''
+* ''[[Jurapteryx]]'' – junior synonym of ''[[Archaeopteryx]]''
+* "[[Jurassosaurus]]" – ''nomen nudum''; ''[[Tianchisaurus]]''
+* ''[[Juratyrant]]''
+* ''[[Juravenator]]''
+
+==K==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Kaatedocus]]''
+* "[[Kagasaurus]]" – ''nomen nudum''
+* ''[[Kaijiangosaurus]]''
+* ''[[Kaijutitan]]''
+* ''[[Kakuru]]''
+* ''[[Kamuysaurus]]''
+* ''[[Kangnasaurus]]''
+* ''[[Kank]]''<ref name="Kank">{{Cite journal |last1=Motta |first1=Matías J. |last2=Aranciaga Rolando |first2=Alexis M. |last3=Rozadilla |first3=Sebastián |last4=Agnolín |first4=Federico L. |last5=Brissón Egli |first5=Federico |last6=Álvarez Herrera |first6=Gerardo P. |last7=Chimento |first7=Nicolás R. |last8=Lo Coco |first8=Gastón |last9=Tsuihiji |first9=Takanobu |last10=Manabe |first10=Makoto |last11=Pol |first11=Diego |last12=Novas |first12=Fernando E. |date=2026-05-28 |title=New unenlagiid from the Chorrillo Formation (Late Cretaceous, Maastrichtian), SW Patagonia, Argentina |journal=Journal of Vertebrate Paleontology |volume=46 |issue=2 |article-number=e2656456 |doi=10.1080/02724634.2026.2656456 |bibcode=2026JVPal..4656456M }}</ref>
+* ''[[Kansaignathus]]''<ref>{{Cite journal|last1=Averianov|first1=A. O.|last2=Lopatin|first2=A. V.|date=2021|title=A New Theropod Dinosaur (Theropoda, Dromaeosauridae) from the Late Cretaceous of Tajikistan|journal=Doklady Earth Sciences|volume=499|number=1|pages=570–574|doi=10.1134/S1028334X21070047|bibcode=2021DokES.499..570A|s2cid=239088573|url=https://link.springer.com/article/10.1134%2FS1028334X21070047|url-access=subscription}}</ref>
+* ''[[Karongasaurus]]''
+* ''[[Katepensaurus]]''
+* "[[Katsuyamasaurus]]" – ''nomen nudum''
+* ''[[Kayentavenator]]''
+* ''[[Kayrasaurus]]''<ref>{{Cite journal|last1=Liao |first1=C.-C. |last2=Freimuth |first2=W. J. |last3=Zanno |first3=L. E. |last4=Xu |first4=X. |year=2026 |title=A new therizinosaur from the Early Cretaceous Jehol Biota and ecomorphological patterns among early therizinosaurians |journal=Journal of Systematic Palaeontology |volume=24 |issue=2 |article-number=2710287 |doi=10.1080/14772019.2026.2710287 |bibcode=2026JSPal..2410287L }}</ref>
+* ''[[Kazaklambia]]''
+* ''[[Kelmayisaurus]]''
+* ''[[Kelumapusaura]]''<ref name=Huallasaurus/>
+* ''[[Kemkemia]]'' – subsequently found to be a [[crocodyliform]]
+* ''[[Kentrosaurus]]''
+* ''[[Kentrurosaurus]]'' – junior synonym (unneeded replacement name) of ''[[Kentrosaurus]]''
+* ''[[Kerberosaurus]]''
+[[File:Berlin Naturkundemuseum Dino Eingangshalle.jpg|thumb|''[[Kentrosaurus]]'' skeleton]]
+* ''[[Khaan]]''
+* ''[[Khankhuuluu]]''<ref name="Khankhuuluu">{{Cite journal |last1=Voris |first1=Jared T. |last2=Zelenitsky |first2=Darla K. |author2-link=Darla Zelenitsky |last3=Kobayashi |first3=Yoshitsugu |author3-link=Yoshitsugu Kobayashi |last4=Modesto |first4=Sean P. |last5=Therrien |first5=François |last6=Tsutsumi |first6=Hiroki |last7=Chinzorig |first7=Tsogtbaatar |last8=Tsogtbaatar |first8=Khishigjav |date=2025-06-11 |title=A new Mongolian tyrannosauroid and the evolution of Eutyrannosauria |journal=[[Nature (journal)|Nature]] |volume=642 |issue=8069 |pages=973–979 |doi=10.1038/s41586-025-08964-6 |pmid=40500434 |bibcode=2025Natur.642..973V |language=en |issn=0028-0836}}</ref>
+* "[[Khetranisaurus]]" – ''nomen nudum''
+* ''[[Kholumolumo]]''
+* ''[[Khulsanurus]]''<ref>{{cite journal| vauthors = Averianov AO, Lopatin AV |title=The second taxon of alvarezsaurid theropod dinosaurs from the Late Cretaceous Khulsan locality in Gobi Desert, Mongolia |journal=Historical Biology: An International Journal of Paleobiology |year=2022 |volume=34 |issue=11 |doi=10.1080/08912963.2021.2000976| pages=2125–2136 |bibcode=2022HBio...34.2125A |s2cid=244421277 }}</ref>
+* ''[[Kileskus]]''
+* ''[[Kinnareemimus]]''
+* "[[Kitadanisaurus]]" – ''nomen nudum''; ''[[Fukuiraptor]]''
+* "[[Kittysaurus]]" – ''nomen nudum''; ''[[Eotyrannus]]''
+* ''[[Kiyacursor]]''<ref>{{cite journal |last1=Averianov |first1=A. O. |last2=Skutschas |first2=P. P. |last3=Atuchin |first3=A. A. |last4=Slobodin |first4=D. A. |last5=Feofanova |first5=O. A. |last6=Vladimirova |first6=O. N. |year=2024 |title=The last ceratosaur of Asia: a new noasaurid from the Early Cretaceous Great Siberian Refugium |journal=Proceedings of the Royal Society B: Biological Sciences |volume=291 |issue=2023 |at=20240537 |doi=10.1098/rspb.2024.0537 |pmid=38747705 |pmc=11285863 }}</ref>
+* ''[[Klamelisaurus]]'' 
+* ''[[Kol ghuva|Kol]]''
+* ''[[Koleken]]''<ref>{{Cite journal |last1=Pol |first1=Diego |last2=Baiano |first2=Mattia Antonio |last3=Černý |first3=David |last4=Novas |first4=Fernando E. |last5=Cerda |first5=Ignacio A. |last6=Pittman |first6=Michael |date=2024-05-21 |title=A new abelisaurid dinosaur from the end Cretaceous of Patagonia and evolutionary rates among the Ceratosauria |journal=Cladistics |volume=40 |issue=3 |pages=307–356 |language=en |doi=10.1111/cla.12583 |issn=0748-3007|doi-access=free |pmid=38771085 }}</ref>
+* ''[[Koparion]]''
+* ''[[Koreaceratops]]''
+* ''[[Koreanosaurus]]''
+* "[[Koreanosaurus (theropod)|Koreanosaurus]]" – ''nomen nudum''; name later used formally for a [[Koreanosaurus|genus of ornithopod]]
+* ''[[Koshisaurus]]''
+* ''[[Kosmoceratops]]''
+* ''[[Kotasaurus]]''
+* ''[[Koutalisaurus]]'' – possible junior synonym of ''[[Pararhabdodon]]''
+* ''[[Kritosaurus]]''
+* ''[[Kryptohadros]]''<ref>{{Cite journal|last1=Magyar |first1=J. |last2=Ősi |first2=A. |last3=Csiki-Sava |first3=Z. |last4=Budai |first4=S. |last5=Botfalvai |first5=G. |year=2026 |title=New early Maastrichtian 'duck-billed' dinosaur from Hațeg Basin (Densuș-Ciula Formation, Romania) documents an endemic clade of non-hadrosaurid hadrosauroids in the south-eastern Late Cretaceous European Archipelago |journal=Journal of Systematic Palaeontology |volume=24 |issue=1 |article-number=2607800 |doi=10.1080/14772019.2025.2607800 |bibcode=2026JSPal..2407800M }}</ref>
+* ''[[Kryptops]]''
+* ''[[Krzyzanowskisaurus]]'' – probably a [[pseudosuchia]]n (''[[Revueltosaurus]]''?)
+* ''[[Kukufeldia]]'' – junior synonym of ''[[Barilium]]''
+* ''[[Kulceratops]]''
+* ''[[Kulindadromeus]]''
+* ''[[Kulindapteryx]]'' – synonym of ''[[Kulindadromeus]]''
+* ''[[Kunbarrasaurus]]''
+* ''[[Kundurosaurus]]''
+* "[[Kunmingosaurus]]" – ''nomen nudum''
+* ''[[Kuru kulla|Kuru]]''<ref>{{cite journal|last1=Napoli|first1=J. G.|last2=Ruebenstahl|first2=A. A.|last3=Bhullar|first3=B.-A. S.|last4=Turner|first4=A. H.|last5=Norell|first5=M. A.|date=2021|title=A New Dromaeosaurid (Dinosauria: Coelurosauria) from Khulsan, Central Mongolia|url=https://digitallibrary.amnh.org/bitstream/handle/2246/7286/3982.pdf?sequence=1&isAllowed=y|journal=American Museum Novitates|issue=3982|pages=1–47|doi=10.1206/3982.1|issn=0003-0082|hdl=2246/7286|s2cid=243849373}}</ref>
+* ''[[Kurupi itaata|Kurupi]]''<ref>{{Cite journal |last1=Iori |first1=F.V. |last2=de Araújo-Júnior |first2=H.I. |first3=S.A. |last3=Simionato Tavares |first4=T. |last4=da Silva Marinho |first5=A.G. |last5=Martinelli |year=2021 |title=New theropod dinosaur from the late Cretaceous of Brazil improves abelisaurid diversity |journal=Journal of South American Earth Sciences |volume=112 |article-number=103551 |doi=10.1016/j.jsames.2021.103551 |bibcode=2021JSAES.11203551I |s2cid=239682640 |issn=0895-9811}}</ref>
+* ''[[Kuszholia]]'' – subsequently found to be a [[bird]]
+* ''[[Kwanasaurus]]'' – possibly non-dinosaurian
+* "[[Kyacursor]]" – variant spelling of "[[Kiyacursor]]"
+
+==L==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Labocania]]''
+* ''[[Labrosaurus]]'' – junior synonym of ''[[Allosaurus]]''
+[[File:Lambeosaurus magnicristatus DB.jpg|thumb|Life restoration of ''[[Lambeosaurus]]'']]
+* "''[[Laelaps (dinosaur)|Laelaps]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Dryptosaurus]]''
+* ''[[Laevisuchus]]''
+* ''[[Lagerpeton]]'' – subsequently found to be a non-dinosaurian [[pterosauromorph]]
+* ''[[Lagosuchus]]'' – subsequently found to be a non-dinosaurian [[dinosauromorph]]
+* ''[[Laiyangosaurus]]''
+* ''[[Lajasvenator]]''
+* ''[[Lamaceratops]]'' – possible junior synonym of ''[[Bagaceratops]]''
+* ''[[Lambeosaurus]]''
+* ''[[Lametasaurus]]'' 
+* ''[[Lamplughsaura]]''
+* ''[[Lanasaurus]]'' – junior synonym of ''[[Lycorhinus]]''
+* "[[Lancangosaurus]]" – variant spelling of "[[Lancanjiangosaurus]]"
+* "[[Lancanjiangosaurus]]" – ''nomen nudum''
+* ''[[Lanzhousaurus]]''
+* ''[[Laosaurus]]''
+* ''[[Lapampasaurus]]''
+* ''[[Laplatasaurus]]''
+* ''[[Lapparentosaurus]]''
+* ''[[Laquintasaura]]''
+* ''[[Larsonvenator]]''<ref name=Gilmoretyrannus />
+* ''[[Latenivenatrix]]'' – possible junior synonym of ''[[Stenonychosaurus]]''
+* ''[[Latirhinus]]''
+* ''[[Lavocatisaurus]]''
+* ''[[Leaellynasaura]]''
+* ''[[Ledumahadi]]''
+* ''[[Leinkupal]]''
+* ''[[Leipsanosaurus]]'' – junior synonym of ''[[Struthiosaurus]]''
+* "[[Lengosaurus]]" – ''nomen nudum''; ''[[Eotyrannus]]''
+* ''[[Leonerasaurus]]''
+* ''[[Lepidocheirosaurus]]'' — junior synonym of ''[[Kulindadromeus]]''
+* ''[[Lepidus praecisio|Lepidus]]''
+[[File:Limusaurus runner.jpg|thumb|Life restoration of ''[[Limusaurus]]'']]
+* ''[[Leptoceratops]]''
+* ''[[Leptorhynchos gaddisi|Leptorhynchos]]''
+* ''[[Leptospondylus]]'' – junior synonym of ''[[Massospondylus]]''
+* ''[[Leshansaurus]]''
+* ''[[Lesothosaurus]]''
+* ''[[Lessemsaurus]]''
+* ''[[Levnesovia]]''
+* ''[[Lewisuchus]]'' – possibly non-dinosaurian
+* ''[[Lexovisaurus]]''
+* ''[[Leyesaurus]]''
+* ''[[Liaoceratops]]''
+* ''[[Liaoningosaurus]]''
+* ''[[Liaoningotitan]]'' 
+* ''[[Liaoningvenator]]'' 
+* "[[Liassaurus]]" – ''nomen nudum''; possible synonym of ''[[Sarcosaurus]]''
+* ''[[Libycosaurus]]'' – subsequently found to be an [[anthracothere]] [[mammal]]
+* ''[[Ligabueino]]''
+* ''[[Ligabuesaurus]]''
+* "[[Likhoelesaurus]]" – ''nomen nudum''; possibly non-dinosaurian
+* ''[[Liliensternus]]''
+* ''[[Limaysaurus]]''
+* "''[[Palaeocursornis|Limnornis]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Palaeocursornis]]'' (a [[pterosaur]])
+* "''[[Telmatosaurus|Limnosaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Telmatosaurus]]''
+* ''[[Limusaurus]]''
+* ''[[Lingwulong]]''
+* ''[[Lingyuanosaurus]]''
+* ''[[Linhenykus]]''
+* ''[[Linheraptor]]''
+* ''[[Linhevenator]]''
+[[File:Linhenykus monodactylus.jpg|upright|thumb|Life reconstruction of two individuals of ''[[Linhenykus]]'' in their arid [[Campanian]]-aged living environment]]
+* ''[[Lirainosaurus]]''
+* ''[[Lisboasaurus]]'' – subsequently found to be a [[crocodilia]]n
+* ''[[Lishulong]]''<ref>{{Cite journal|last1=Zhang |first1=Q. |last2=Jia |first2=L. |last3=Wang |first3=T. |last4=Zhang |first4=Y. |last5=You |first5=H. |title=The largest sauropodomorph skull from the Lower Jurassic Lufeng Formation of China |year=2024 |journal=PeerJ |volume=12 |at=e18629 |article-number=e18629 |doi=10.7717/peerj.18629 |doi-access=free |pmid=39677945 |pmc=11646418 |bibcode=2024PeerJ..1218629Z }}</ref>
+* ''[[Liubangosaurus]]''
+* ''[[Llukalkan]]''<ref>{{cite journal| vauthors = Gianechini FA, Méndez AH, Filippi LS, Paulina-Carabajal A, Juárez-Valieri RD, Garrido AC |title=A New Furileusaurian Abelisaurid from La Invernada (Upper Cretaceous, Santonian, Bajo De La Carpa Formation), Northern Patagonia, Argentina.|journal= Journal of Vertebrate Paleontology|year= 2021|volume=40|issue=6|article-number= e1877151|doi= 10.1080/02724634.2020.1877151|doi-access= free}}</ref>
+* ''[[Lohuecotitan]]''
+* ''[[Lokiceratops]]''<ref name="Lokiceratops">{{Cite journal |last1=Loewen |first1=Mark A. |last2=Sertich |first2=Joseph J. W. |last3=Sampson |first3=Scott |author-link3=Scott D. Sampson |last4=O'Connor |first4=Jingmai K. |author-link4=Jingmai O'Connor |last5=Carpenter |first5=Savhannah |last6=Sisson |first6=Brock |last7=Øhlenschlæger |first7=Anna |last8=Farke |first8=Andrew A. |last9=Makovicky |first9=Peter J. |last10=Longrich |first10=Nick |last11=Evans |first11=David C. |author-link11=David C. Evans (paleontologist) |date=2024-06-20 |title=''Lokiceratops rangiformis'' gen. et sp. nov. (Ceratopsidae: Centrosaurinae) from the Campanian Judith River Formation of Montana reveals rapid regional radiations and extreme endemism within centrosaurine dinosaurs |journal=[[PeerJ]] |language=en |volume=12 |article-number=e17224 |doi=10.7717/peerj.17224 |doi-access=free |pmid=38912046 |issn=2167-8359 |pmc=11193970 |bibcode=2024PeerJ..1217224L }}</ref>
+* ''[[Loncosaurus]]''
+* ''[[Longisquama]]'' – subsequently found to be a non-dinosaurian [[reptile]]
+* ''[[Longosaurus]]'' – junior synonym of ''[[Coelophysis]]''
+* "[[Lopasaurus]]" – ''nomen nudum''
+* ''[[Lophorhothon]]''
+* ''[[Lophostropheus]]''
+* ''[[Loricatosaurus]]''
+* ''[[Loricosaurus]]''
+* ''[[Losillasaurus]]''
+* ''[[Lourinhanosaurus]]''
+* ''[[Lourinhasaurus]]''
+* ''[[Luanchuanraptor]]''
+* "[[Luanpingosaurus]]" – ''nomen nudum''; ''[[Psittacosaurus]]''
+* ''[[Lucianosaurus]]'' – subsequently found to be a non-dinosaurian [[archosauriform]]
+* ''[[Lucianovenator]]'' 
+* ''[[Lufengosaurus]]''
+* ''[[Lukousaurus]]'' – possibly a [[crurotarsi|crurotarsan]]
+* ''[[Luoyanggia]]''
+* ''[[Lurdusaurus]]''
+* ''[[Lusitanosaurus]]'' – possibly non-dinosaurian
+* ''[[Lusotitan]]''
+* ''[[Lusovenator]]''
+* ''[[Lutungutali]]'' – possibly non-dinosaurian
+* ''[[Lycorhinus]]''
+* ''[[Lythronax]]''
+
+==M==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Macelognathus]]'' – subsequently found to be a sphenosuchian [[crocodilia]]n
+* ''[[Machairasaurus]]''
+* ''[[Machairoceratops]]''
+* ''[[Macrocollum]]''
+* ''[[Macrodontophion]]'' – subsequently found to be a member of [[Lophotrochozoa]]
+* ''[[Macrogryphosaurus]]''
+* ''[[Macrophalangia]]'' – junior synonym of ''[[Chirostenotes]]''
+[[File:Massospondylus reconstruction.png|thumb|Life reconstruction of ''[[Massospondylus]]'']]
+* "[[Macroscelosaurus]]" – ''nomen nudum''; junior synonym of ''[[Tanystropheus]]''
+* ''[[Macrurosaurus]]''
+* "[[Madsenius]]" – ''nomen nudum''; ''[[Allosaurus]]''
+* ''[[Magnamanus]]''
+* ''[[Magnapaulia]]''
+* ''[[Magnirostris]]'' – possible junior synonym of ''[[Bagaceratops]]''
+* ''[[Magnosaurus]]''
+* "[[Magulodon]]" – ''nomen nudum''
+* ''[[Magyarosaurus]]''
+* ''[[Mahakala omnogovae|Mahakala]]''
+* ''[[Mahuidacursor]]''
+* ''[[Maiasaura]]''
+* ''[[Maip]]''<ref>{{Cite journal |last1=Rolando |first1=Alexis M. A. |last2=Motta |first2=Matias J. |last3=Agnolín |first3=Federico L. |last4=Manabe |first4=Makoto |last5=Tsuihiji |first5=Takanobu |last6=Novas |first6=Fernando E. |date=2021-12-22 |title=A large Megaraptoridae (Theropoda: Coelurosauria) from Upper Cretaceous (Maastrichtian) of Patagonia, Argentina |url=https://assets.researchsquare.com/files/rs-1152394/v1/f6a237e3-38e4-42ed-aaed-27335b4a881e.pdf?c=1640187847 |journal=Scientific Reports |volume=12 |issue=1 |article-number=6318 |doi=10.1038/s41598-022-09272-z |pmid=35474310 |pmc=9042913 |doi-access=free}}</ref>
+* ''[[Majungasaurus]]''
+* ''[[Majungatholus]]'' – junior synonym of ''[[Majungasaurus]]''
+* ''[[Malarguesaurus]]''
+* ''[[Malawisaurus]]''
+* ''[[Maleevosaurus]]'' – junior synonym of ''[[Tarbosaurus]]''
+* ''[[Maleevus]]''
+* ''[[Malefica]]''<ref>{{Cite journal|vauthors=Prieto-Márquez A, Wagner JR |year=2022 |title=A new 'duck-billed' dinosaur (Ornithischia: Hadrosauridae) from the upper Campanian of Texas points to a greater diversity of early hadrosaurid offshoots |journal=Cretaceous Research |volume=143 |at=105416 |article-number=105416 |doi=10.1016/j.cretres.2022.105416 |s2cid=253470207 }}</ref>
+* ''[[Maleriraptor]]''<ref name="Maleriraptor">{{Cite journal |last1=Ezcurra |first1=Martín D. |author-link=Martín Ezcurra |last2=Garcia |first2=Maurício Silva |last3=Novas |first3=Fernando E. |last4=Müller |first4=Rodrigo Temp |last5=Agnolín |first5=Federico L. |last6=Chatterjee |first6=Sankar |date=2025-05-07 |title=A new herrerasaurian dinosaur from the Upper Triassic Upper Maleri Formation of south-central India |journal=[[Royal Society Open Science]] |language=en |volume=12 |issue=5 |article-number=250081 |doi=10.1098/rsos.250081 |issn=2054-5703 |pmc=12077243 |pmid=40370605 |doi-access=free |bibcode=2025RSOS...1250081E }}</ref>
+* "[[Maltaceratops]]" – ''nomen nudum''
+* ''[[Mamenchisaurus]]''
+* ''[[Mandschurosaurus]]''
+* ''[[Manidens]]''
+* ''[[Manipulonyx]]''<ref name="Manipulonyx">{{Cite journal|last1=Averianov |first1=A. O. |last2=Lopatin |first2=A. V. |last3=Atuchin |first3=A. A. |year=2025 |title=Forelimb structure and function in a new Late Cretaceous parvicursorine theropod dinosaur from Mongolia |journal=Proceedings of the Zoological Institute of the Russian Academy of Sciences |volume=329 |issue=4 |pages=382–408 |doi=10.31610/trudyzin/2025.329.4.382 |url=https://www.zin.ru/journals/trudyzin/eng/publication.html?id=612 |doi-access=free}}</ref>
+* ''[[Manospondylus]]'' – synonym of ''[[Tyrannosaurus]]''
+* ''[[Mansourasaurus]]''
+* ''[[Mantellisaurus]]''
+* ''[[Mantellodon]]'' – junior synonym of ''[[Mantellisaurus]]''
+* "[[Maojandino]]" – ''nomen nudum''
+* ''[[Mapusaurus]]''
+* ''[[Maraapunisaurus]]''
+* ''[[Marasuchus]]'' – subsequently found to be a non-dinosaurian [[dinosauromorph]]
+* "[[Marisaurus]]" – ''nomen nudum''
+* ''[[Marmarospondylus]]''
+* ''[[Marshosaurus]]''
+* ''[[Martharaptor]]''
+* ''[[Masiakasaurus]]''
+* ''[[Massospondylus]]''
+[[File:Microraptor Restoration.png|thumb|Life reconstruction of ''[[Microraptor]]'' with colouration based on fossilised [[melanosome]]s]]
+* ''[[Matheronodon]]''
+* ''[[Maxakalisaurus]]''
+* ''[[Mbiresaurus]]''<ref name="Mbiresaurus">{{Cite journal |last1=Griffin |first1=Christopher T. |last2=Wynd |first2=Brenen M. |last3=Munyikwa |first3=Darlington |last4=Broderick |first4=Tim J. |last5=Zondo |first5=Michel |last6=Tolan |first6=Stephen |last7=Langer |first7=Max C. |last8=Nesbitt |first8=Sterling J. |last9=Taruvinga |first9=Hazel R. |date=2022-08-31 |title=Africa's oldest dinosaurs reveal early suppression of dinosaur distribution |url= |journal=Nature |volume=609 |issue=7926 |pages=313–319 |language=en |doi=10.1038/s41586-022-05133-x |pmid=36045297 |bibcode=2022Natur.609..313G |s2cid=251977824 |issn=0028-0836}}</ref>
+* ''[[Medusaceratops]]''
+* "[[Megacervixosaurus]]" – ''nomen nudum''
+* "''[[Megadactylus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Anchisaurus]]''
+* "[[Megadontosaurus]]" – ''nomen nudum''; ''[[Microvenator]]''
+* ''[[Megalosaurus]]''
+* ''[[Megapnosaurus]]'' – possible junior synonym of ''[[Coelophysis]]''
+* ''[[Megaraptor]]''
+* ''[[Mei long|Mei]]''
+* ''[[Melanorosaurus]]''
+* ''[[Mendozasaurus]]''
+* ''[[Menefeeceratops]]''
+* ''[[Menucocelsior]]''<ref>{{Cite journal|vauthors=Rolando MA, Garcia Marsà JA, Agnolín FL, Motta MJ, Rodazilla S, Novas FE|date=2022|title=The sauropod record of Salitral Ojo del Agua: An Upper Cretaceous (Allen Formation) fossiliferous locality from northern Patagonia, Argentina|journal=Cretaceous Research|language=en|volume=129|article-number=105029|doi=10.1016/j.cretres.2021.105029|bibcode=2022CrRes.12905029R |s2cid=240577726|issn=0195-6671}}</ref>
+* ''[[Meraxes]]''<ref>{{cite journal|vauthors= Canale JI, Apesteguia S, Gallina PA, Mitchell J, Smith ND, Cullen TM, Shinya A, Haluza A, Gianechini FA, Makovicky PJ|title=New giant carnivorous dinosaur reveals convergent evolutionary trends in theropod arm reduction|journal=Current Biology|year=2022 |volume=32 |issue=14 |pages=3195–3202.e5 |doi=10.1016/j.cub.2022.05.057|pmid=35803271 |doi-access=free|bibcode=2022CBio...32.3195C }}</ref>
+* ''[[Mercuriceratops]]''
+* ''[[Meroktenos]]''
+* "[[Merosaurus]]" – ''nomen nudum''; ''[[Dornraptor]]''
+* ''[[Mesetasaurus]]''<ref>{{Cite journal|last1=Soto Núñez  |first1=M. |last2=Montenegro |first2=F. |last3=Perea |first3=D. |year=2026 |title=A new Aeolosaurini (Sauropoda, Titanosauria) from the Upper Cretaceous of Uruguay |journal=Ameghiniana |doi=10.5710/AMGH.19.06.2026.3689 |url=https://www.ameghiniana.org.ar/index.php/ameghiniana/libraryFiles/downloadPublic/170 }}</ref>
+* ''[[Metriacanthosaurus]]''
+* ''[[Mexidracon]]''<ref name="Mexidracon">{{Cite journal |last1=Serrano-Brañas |first1=Claudia Inés |last2=Espinosa-Chávez |first2=Belinda |last3=de León-Dávila |first3=Claudio |last4=Maccracken |first4=S. Augusta |last5=Barrera-Guevara |first5=Daniela |last6=Torres-Rodríguez |first6=Esperanza |last7=Prieto-Márquez |first7=Albert |date=2025-01-28 |title=A long-handed new ornithomimid dinosaur from the Campanian (Upper Cretaceous) Cerro del Pueblo Formation, Coahuila, Mexico |url=https://linkinghub.elsevier.com/retrieve/pii/S0195667125000102 |journal=[[Cretaceous Research]] |volume=169 |article-number=106087 |doi=10.1016/j.cretres.2025.106087 |bibcode=2025CrRes.16906087S |issn=0195-6671|url-access=subscription }}</ref>
+* ''[[Mi mi|Mi]]''<ref name="Mimi2026">{{Cite journal |last1=Xu |first1=Xing |author1-link=Xu Xing (paleontologist) |last2=Pei |first2=Rui |date=2026-12-16 |title=A new anchiornithine theropod from the Upper Jurassic Tiaojishan Formation of northern Hebei and its implications for avialan origin |journal=[[Earth and Environmental Science Transactions of the Royal Society of Edinburgh]] |language=en |volume=117 |issue=1-2 |pages=216–227 |doi=10.1017/S1755691026101224 |issn=1755-6910}}</ref>
+* "[[Microcephale]]" – ''nomen nudum''
+* "''[[Microceratops gobiensis|Microceratops]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Microceratus]]''
+* ''[[Microceratus]]''
+* ''[[Microcoelus]]''
+* "[[Microdontosaurus]]" – ''nomen nudum''
+* ''[[Microhadrosaurus]]''
+* ''[[Micropachycephalosaurus]]''
+* ''[[Microraptor]]''
+* ''[[Microvenator]]''
+* ''[[Mierasaurus]]''
+* "[[Mifunesaurus]]" – ''nomen nudum''
+* ''[[Migmanychion]]''<ref name=Migmanychion>{{Cite journal |last1=Wang |first1=Xuri |last2=Cau |first2=Andrea |last3=Wang |first3=Zhengdong |last4=Yu |first4=Kaifeng |last5=Wu |first5=Wenhao |last6=Wang |first6=Yang |last7=Liu |first7=Yichuan |date=2023-06-05 |title=A new theropod dinosaur from the Lower Cretaceous Longjiang Formation of Inner Mongolia (China) |journal=[[Cretaceous Research]] |volume=151 |language=en |article-number=105605 |doi=10.1016/j.cretres.2023.105605 |issn=0195-6671|doi-access=free |bibcode=2023CrRes.15105605W }}</ref>
+* ''[[Minimocursor]]''<ref>{{cite journal|last1=Manitkoon|first1=Sita|last2=Deesri|first2=Uthumporn|last3=Khalloufi|first3=Bouziane|last4=Nonsrirach|first4=Thanit|last5=Suteethorn|first5=Varavudh|last6=Chanthasit|first6=Phornphen
+|last7=Boonla|first7=Wansiri|last8=Buffetaut|first8=Eric|title=A New Basal Neornithischian Dinosaur from the Phu Kradung Formation (Upper Jurassic) of Northeastern Thailand|year=2023|journal=Diversity|volume=15|issue=7|page=851|doi=10.3390/d15070851|doi-access=free |bibcode=2023Diver..15..851M }}</ref>
+* ''[[Minmi paravertebra|Minmi]]''
+* ''[[Minotaurasaurus]]'' 
+* ''[[Minqaria]]''<ref>{{Cite journal |last1=Longrich |first1=N. R. |last2=Pereda-Suberbiola |first2=X. |last3=Bardet |first3=N. |last4=Jalil |first4=N.-E. |year=2024 |title=A new small duckbilled dinosaur (Hadrosauridae: Lambeosaurinae) from Morocco and dinosaur diversity in the late Maastrichtian of North Africa |journal=Scientific Reports |volume=14 |issue=1 |at=3665 |bibcode=2024NatSR..14.3665L |doi=10.1038/s41598-024-53447-9 |pmc=10864364 |pmid=38351204 |doi-access=free}}</ref>
+* ''[[Miragaia longicollum|Miragaia]]''
+* ''[[Mirischia]]''
+* ''[[Mnyamawamtuka]]''
+* ''[[Moabosaurus]]''
+* ''[[Mochlodon]]''
+* "[[Mohammadisaurus]]" – ''nomen nudum''; ''[[Tornieria]]''
+[[File:Muttaburrasaurus skel QM email.jpg|thumb|Cast of a ''[[Muttaburrasaurus]]'' skeleton]]
+* ''[[Mojoceratops]]'' – junior synonym of ''[[Chasmosaurus]]''
+* ''[[Mongolosaurus]]''
+* ''[[Mongolostegus]]''
+* ''[[Monkonosaurus]]''
+* ''[[Monoclonius]]''
+* ''[[Monolophosaurus]]''
+* "''[[Mononychus olecranus|Mononychus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Mononykus]]''
+* ''[[Mononykus]]''
+* ''[[Montanoceratops]]''
+* ''[[Morelladon]]''
+* ''[[Morinosaurus]]''
+* ''[[Moros intrepidus|Moros]]''
+* ''[[Morosaurus]]'' – junior synonym of ''[[Camarasaurus]]''
+* ''[[Morrosaurus]]''
+* ''[[Mosaiceratops]]''
+* "[[Moshisaurus]]" – ''nomen nudum''; possibly ''[[Mamenchisaurus]]''
+* ''[[Murusraptor]]''
+* ''[[Musango]]''<ref>{{Cite journal|last1=Barrett |first1=P. M. |last2=Botha |first2=J. |last3=Sciscio |first3=L. |last4=Stuart |first4=B. P. |last5=Lovegrove |first5=J. |last6=Munyikwa |first6=D. |last7=Zondo |first7=M. |last8=Broderick |first8=T. J. |last9=Edwards |first9=S. F. |last10=Mbambo |first10=E. |last11=Chapelle |first11=K. E. J. |last12=Dollman |first12=K. N. |last13=Tolan |first13=S. |last14=Choiniere |first14=J. N. |year=2026 |title=A new sauropodomorph dinosaur from the Pebbly Arkose Formation (Upper Triassic: Norian) of Kariba, Zimbabwe |journal= Journal of Systematic Palaeontology |volume=24 |issue=2 |article-number=2678610 |doi=10.1080/14772019.2026.2678610 |doi-access=free |bibcode=2026JSPal..2478610B }}</ref>
+* ''[[Musankwa]]''<ref name="Musankwa">{{Cite journal |last1=Barrett |first1=Paul M. |author-link1=Paul Barrett (palaeobiologist) |last2=Chapelle |first2=Kimberley E.J. |last3=Sciscio |first3=Lara |last4=Broderick |first4=Timothy J. |last5=Zondo |first5=Michel |last6=Munyikwa |first6=Darlington |last7=Choiniere |first7=Jonah N. |title=A new Late Triassic sauropodomorph dinosaur from the Mid-Zambezi Basin, Zimbabwe |journal=[[Acta Palaeontologica Polonica]] |volume=69 |issue=2 |pages=227–241 |doi=10.4202/app.01100.2023|doi-access=free }}</ref>
+* ''[[Mussaurus]]''
+* ''[[Muttaburrasaurus]]''
+* ''[[Muyelensaurus]]''
+* ''[[Mymoorapelta]]''
+
+==N==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Naashoibitosaurus]]''
+* ''[[Nagatitan]]''<ref name="Nagatitan">{{Cite journal |last1=Sethapanichsakul |first1=Thitiwoot |last2=Khansubha |first2=Sasa-On |last3=Manitkoon |first3=Sita |last4=Hanta |first4=Rattanaphorn |last5=Mannion |first5=Philip D. |last6=Upchurch |first6=Paul |date=2026-05-14 |title=The first sauropod dinosaur from the Lower Cretaceous Khok Kruat Formation of Thailand enriches the diversity of somphospondylan titanosauriforms in southeast Asia |journal=[[Scientific Reports]] |language=en |volume=16 |issue=1 |article-number=12467 |doi=10.1038/s41598-026-47482-x |issn=2045-2322 |doi-access=free |pmid=42135317 |pmc=13176339 |bibcode=2026NatSR..1612467S }}</ref>
+* ''[[Nambalia]]''
+* ''[[Nankangia]]''
+* ''[[Nanningosaurus]]''
+* ''[[Nanosaurus]]''
+* ''[[Nanotyrannus]]''
+* ''[[Nanshiungosaurus]]''
+* ''[[Nanuqsaurus]]''
+* ''[[Nanyangosaurus]]''
+* ''[[Napaisaurus]]''<ref>{{cite journal| vauthors = Ji S, Zhang P |title=First new genus and species of basal iguanodontian dinosaur (Ornithischia: Ornithopoda) from southern China |year=2022 |journal=Acta Geoscientica Sinica |volume=43 |issue=1 |pages=1–10 |doi=10.3975/cagsb.2021.090701 }}</ref>
+* ''[[Narambuenatitan]]''
+* ''[[Narindasaurus]]''
+* ''[[Nasutoceratops]]''
+* ''[[Natovenator]]''<ref name="Natovenator">{{Cite journal |last1=Lee |first1=Sungjin |last2=Lee |first2=Yuong-Nam |last3=Currie |first3=Philip J. |last4=Sissons |first4=Robin |last5=Park |first5=Jin-Young |last6=Kim |first6=Su-Hwan |last7=Barsbold |first7=Rinchen |last8=Tsogtbaatar |first8=Khishigjav |date=2022-12-01 |title=A non-avian dinosaur with a streamlined body exhibits potential adaptations for swimming |journal=Communications Biology |language=en |volume=5 |issue=1 |page=1185 |doi=10.1038/s42003-022-04119-9  |doi-access=free|pmid=36456823 |pmc=9715538 |issn=2399-3642}}</ref>
+* "[[Natronasaurus]]" – invalid name, either ''[[Alcovasaurus]]'' or ''[[Miragaia longicollum|Miragaia]]''
+[[File:Neimongosaurus.jpg|thumb|Life restoration of ''[[Neimongosaurus]]'']]
+* ''[[Navajoceratops]]'' 
+* ''[[Nebulasaurus]]''
+* "''[[Nectosaurus navajovius|Nectosaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Kritosaurus]]''
+* ''[[Nedcolbertia]]''
+* ''[[Nedoceratops]]'' – possible junior synonym of ''[[Triceratops]]''
+* ''[[Neimongosaurus]]''
+* "''[[Nemegtomaia|Nemegtia]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Nemegtomaia]]''
+* ''[[Nemegtomaia]]''
+* ''[[Nemegtonykus]]''
+* ''[[Nemegtosaurus]]''
+* "''[[Neosaurus missouriensis|Neosaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name; renamed ''[[Parrosaurus]]'', which is now ''[[Hypsibema]]''
+* ''[[Neosodon]]''
+* ''[[Neovenator]]''
+* ''[[Neuquenraptor]]''
+* ''[[Neuquensaurus]]''
+* ''[[Nevadadromeus]]''<ref>{{Cite journal |last1=Bonde |first1=Joshua W. |last2=Hall |first2=Rebecca L. |last3=Krumenacker |first3=L. J. |last4=Varricchio |first4=David J. |year=2022 |title=Nevadadromeus schmitti (gen. et sp. nov.), a New Basal Neornithischian with Affinities to the Thescelosaurinae, from the Upper Cretaceous (Cenomanian) Willow Tank Formation of Southern Nevada |url=https://bioone.org/journals/journal-of-the-arizona-nevada-academy-of-science/volume-50/issue-1/036.050.0101/Nevadadromeus-schmitti-gen-et-sp-nov-a-New-Basal-Neornithischian/10.2181/036.050.0101.full |journal=Journal of the Arizona-Nevada Academy of Science |volume=50 |issue=1 |pages=1–8 |doi=10.2181/036.050.0101 |s2cid=252931645 |issn=0193-8509|url-access=subscription }}</ref>
+* ''[[Newtonsaurus]]''<ref>{{Cite journal |last1=Evans |first1=Owain |last2=Howells |first2=Cindy |last3=Wintle |first3=Nathan |last4=Benton |first4=Michael J. |date=2025-09-11 |title=Re-assessment of a large archosaur dentary from the Late Triassic of South Wales, United Kingdom |url=https://www.sciencedirect.com/science/article/pii/S0016787825000513 |journal=Proceedings of the Geologists' Association |volume=136 |issue=6 |article-number=101142 |doi=10.1016/j.pgeola.2025.101142 |bibcode=2025PrGA..13601142E |issn=0016-7878}}</ref>
+* "[[Ngexisaurus]]" – ''nomen nudum''
+* ''[[Ngwevu]]''
+* ''[[Nhandumirim]]''
+* ''[[Nicksaurus]]'' – ''nomen manuscriptum''
+* ''[[Niebla antiqua|Niebla]]''
+* ''[[Nigersaurus]]''
+* ''[[Ningyuansaurus]]''
+* ''[[Ninjatitan]]''
+* ''[[Niobrarasaurus]]''
+* ''[[Nipponopelta]]''<ref>{{Cite journal|last1=Oyabu |first1=S. |last2=Kobayashi |first2=Y. |last3=Zelenitsky |first3=D. K. |last4=Fiorillo |first4=A. R. |last5=Kano |first5=M. |year=2026 |title=A new nodosaurid ankylosaur (Dinosauria: Ornithischia) from the Upper Cretaceous Hikagenosawa Formation in Japan reveals dispersal pattern of Asian nodosaurid ankylosaurs |journal=Cretaceous Research |volume=190 |article-number=106477 |doi=10.1016/j.cretres.2026.106477 }}</ref>
+* ''[[Nipponosaurus]]''
+* ''[[Noasaurus]]''
+* ''[[Nodocephalosaurus]]''
+* ''[[Nodosaurus]]''
+* ''[[Nomingia]]'' – possible junior synonym of ''[[Elmisaurus]]''
+* ''[[Nopcsaspondylus]]''
+* ''[[Norellraptor]]''<ref>{{cite journal |last1=Wang |first1=Xuri |last2=Ji |first2=Yannan |last3=Cau |first3=Andrea |last4=Kundrát |first4=Martin |last5=Liu |first5=Yichuan |last6=Wang |first6=Yang |last7=Ji |first7=Qiang |title=Independent assembly of the flight apparatus in a non-avian dinosaur clade |journal=Nature Communications |publisher=Nature Publishing Group |article-number=10074 |language=en |doi=10.1038/s41467-026-77804-6 |date=29 September 2026 |volume=17 |issue=1 |doi-access=free |pmid=42811055 |pmc=13623826 }}</ref>
+* ''[[Normanniasaurus]]''
+[[File:Nemegtomaia barsboldi profile1.jpg|thumb|Restored head of ''[[Nemegtomaia]]'']]
+* ''[[Notatesseraeraptor]]''
+* ''[[Nothronychus]]''
+* ''[[Notoceratops]]''
+* ''[[Notocolossus]]''
+* ''[[Notohypsilophodon]]''
+* ''[[Nqwebasaurus]]''
+* "[[Nteregosaurus]]" – ''nomen nudum''; ''[[Janenschia]]''
+* ''[[Nullotitan]]''
+* "[[Nurosaurus]]" – ''nomen nudum''
+* ''[[Nuthetes]]''
+* ''[[Nyana rooiwalensis|Nyana]]''<ref name="Nyana">{{Cite journal |last1=Moopen |first1=Atashni |last2=Botha |first2=Jennifer |last3=Benson |first3=Roger |last4=Chapelle |first4=Kimberley E. J. |last5=Barrett |first5=Paul M. |last6=Dollman |first6=Kathleen |last7=Choiniere |first7=Jonah N. |date=2026-11-11 |title=''Nyana rooiwalensis'': South Africa's earliest near-complete sauropodomorph dinosaur skull from the Late Triassic of the Eastern Cape Province |journal=[[Royal Society Open Science]] |language=en |volume=13 |issue=11 |article-number=261002 |doi=10.1098/rsos.261002 |issn=2054-5703 |doi-access=free}}</ref>
+* ''[[Nyasasaurus]]'' — possibly non-dinosaurian
+
+==O==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Obelignathus]]''<ref name="Obelignathus">{{Cite journal |last1=Czepiński |first1=Łukasz |last2=Madzia |first2=Daniel |date=2025-04-30 |title=Exploring the diversity and disparity of rhabdodontomorph ornithopods from the Late Cretaceous European archipelago |journal=[[Scientific Reports]] |language=en |volume=15 |issue=1 |page=15209 |doi=10.1038/s41598-025-98083-z |issn=2045-2322|doi-access=free |pmid=40307357 |pmc=12044058 |bibcode=2025NatSR..1515209C }}</ref>
+* ''[[Oblitosaurus]]''<ref>{{Cite journal |last1=Sánchez-Fenollosa |first1=Sergio |last2=Verdú |first2=Francisco |last3=Cobos |first3=Alberto |title=The largest ornithopod (Dinosauria: Ornithischia) from the Upper Jurassic of Europe sheds light on the evolutionary history of basal ankylopollexians |url=https://academic.oup.com/zoolinnean/advance-article-abstract/doi/10.1093/zoolinnean/zlad076/7223755 |journal=Zoological Journal of the Linnean Society |date=2023 |volume=199 |issue=4 |pages=1013–1033 |doi=10.1093/zoolinnean/zlad076|url-access=subscription }}</ref>
+* ''[[Oceanotitan]]''
+* ''[[Ohmdenosaurus]]''
+* ''[[Ojoceratops]]'' – possible synonym of ''[[Eotriceratops]]''
+* ''[[Ojoraptorsaurus]]''
+* ''[[Oksoko avarsan|Oksoko]]''
+* ''[[Oligosaurus]]'' – possible synonym of ''[[Mochlodon]]''
+* ''[[Olorotitan]]''
+* ''[[Omeisaurus]]''
+* "''[[Omosaurus armatus|Omosaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Dacentrurus]]''
+* ''[[Ondogurvel]]''<ref>{{Cite journal|last1=Averianov|first1=Alexander O.|last2=Lopatin|first2=Alexey V.|date=2022-02-19|title=A new alvarezsaurid theropod dinosaur from the Upper Cretaceous of Gobi Desert, Mongolia|url=https://www.sciencedirect.com/science/article/pii/S0195667122000325|journal=Cretaceous Research|volume=135 |language=en|article-number=105168|doi=10.1016/j.cretres.2022.105168|bibcode=2022CrRes.13505168A |s2cid=247000540|issn=0195-6671|url-access=subscription}}</ref>
+* ''[[Onychosaurus]]'' – junior synonym of ''[[Zalmoxes]]'' or ''[[Rhabdodon]]'', or an [[ankylosauria]]n
+* ''[[Oohkotokia]]''
+* ''[[Opisthocoelicaudia]]''
+* ''[[Oplosaurus]]''
+* "[[Orcomimus]]" – ''nomen nudum''
+* ''[[Orinosaurus]]'' – junior synonym (unneeded replacement name) of ''[[Orosaurus]]''
+* ''[[Orkoraptor]]''
+* ''[[Ornatops]]''
+* ''[[Ornatotholus]]'' – junior synonym of ''[[Stegoceras]]''
+* ''[[Ornithodesmus]]''
+* "[[Ornithoides]]" – ''nomen nudum''; ''[[Saurornithoides]]''
+* ''[[Ornitholestes]]''
+* ''[[Ornithomerus]]'' – possible synonym of ''[[Mochlodon]]''
+* ''[[Ornithomimoides]]''
+* ''[[Ornithomimus]]''
+* ''[[Ornithopsis]]''
+[[File:Omeisaurus tianfuensis34.jpg|thumb|Life reconstruction of ''[[Omeisaurus]]'']]
+* ''[[Ornithosuchus]]'' – subsequently found to be a non-dinosaurian [[archosaur]]
+* ''[[Ornithotarsus]]'' – junior synonym of ''[[Hadrosaurus]]''
+* ''[[Orodromeus]]''
+* ''[[Orosaurus]]'' 
+* ''[[Orthogoniosaurus]]''
+* ''[[Orthomerus]]''
+* ''[[Oryctodromeus]]''
+* "[[Oshanosaurus]]" – ''nomen nudum''
+* ''[[Osmakasaurus]]''
+* ''[[Ostafrikasaurus]]''
+* ''[[Ostromia]]'' 
+* ''[[Othnielia]]'' – possible junior synonym of ''[[Nanosaurus]]''
+* ''[[Othnielosaurus]]'' – possible junior synonym of ''[[Nanosaurus]]''
+* ''[[Otogosaurus]]'' — possibly a ''nomen nudum''
+* ''[[Ouranosaurus]]''
+* ''[[Overoraptor]]''
+* ''[[Overosaurus]]''
+* ''[[Oviraptor]]''
+* "[[Ovoraptor]]" – ''nomen nudum''; ''[[Velociraptor]]''
+* ''[[Owenodon]]''
+* ''[[Oxalaia]]'' – possible junior synonym of ''[[Spinosaurus]]''
+* ''[[Ozraptor]]''
+
+==P==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Pachycephalosaurus]]''
+* ''[[Pachyrhinosaurus]]''
+* ''[[Pachysauriscus]]'' – possible junior synonym of ''[[Plateosaurus]]''
+* ''[[Pachysaurops]]'' – junior synonym of ''[[Pachysauriscus]]''; possible junior synonym of ''[[Plateosaurus]]''
+* "''[[Pachysaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Pachysauriscus]]''; possible junior synonym of ''[[Plateosaurus]]''
+* ''[[Pachyspondylus]]'' – junior synonym of ''[[Massospondylus]]''
+* ''[[Pachysuchus]]''
+* ''[[Padillasaurus]]''
+* "[[Pakisaurus]]" – ''nomen nudum''
+* ''[[Palaeoctonus]]'' – subsequently found to be a [[phytosaur]]
+* ''[[Palaeocursornis]]'' – subsequently found to be an [[azhdarchoid]] [[pterosaur]]
+* "[[Palaeolimnornis]]" – ''nomen nudum''; ''[[Palaeocursornis]]'', pterodactyloid pterosaur belonging to [[Azhdarchoidea]]
+* ''[[Palaeopteryx]]'' – possibly a [[bird]]
+* ''[[Palaeosauriscus]]'' – junior synonym of ''[[Palaeosaurus]]''
+* ''[[Palaeosaurus]]'' – subsequently found to be a non-dinosaurian [[reptile]]
+* "''[[Palaeosaurus sternbergii|Palaeosaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Sphenosaurus]]'' and considered to be a non-dinosaurian [[procolophonid]]
+* ''[[Palaeoscincus]]''
+* ''[[Paleosaurus]]'' – subsequently found to be a non-dinosaurian [[archosaur]]; junior synonym (unneeded replacement name) of ''[[Palaeosaurus]]''
+* ''[[Paludititan]]''
+* ''[[Paludohadros]]''<ref name="Paludohadros">{{Cite journal |last1=Sacamoto |first1=Ricardo J. |last2=Lockwood |first2=Jeremy A. F. |last3=Langer |first3=Max C. |last4=Clark |first4=Brett |last5=Barrett |first5=Paul M. |last6=Turner |first6=Alice |last7=Maidment |first7=Susannah C. R. |date=2026-10-26 |title=A new iguanodontian dinosaur from the Weald Clay Formation (Lower Cretaceous) of Smokejacks Brickworks, southern England |journal=[[Journal of Systematic Palaeontology]] |language=en |volume=24 |issue=2 |doi=10.1080/14772019.2026.2726221 |issn=1477-2019}}</ref>
+* ''[[Paluxysaurus]]'' – junior synonym of ''[[Sauroposeidon]]''
+* ''[[Pampadromaeus]]''
+[[File:Pachycephalosaurus Reconstruction.jpg|thumb|Life restoration of ''[[Pachycephalosaurus]]'']]
+* ''[[Pamparaptor]]''
+* ''[[Panamericansaurus]]''
+* ''[[Pandoravenator]]''
+* ''[[Panguraptor]]''
+* ''[[Panoplosaurus]]''
+* ''[[Panphagia]]''
+* ''[[Pantydraco]]'' – possible synonym of ''[[Thecodontosaurus]]''
+* ''[[Papiliovenator]]''<ref>{{cite journal |last1=Pei |first1=R. |last2=Qin |first2=Yuying |last3=Wen |first3=Aishu |last4=Zhao |first4=Q. |last5=Wang |first5=Z. |last6=Liu |first6=Z. |last7=Guo |first7=W. |last8=Liu |first8=P. |last9=Ye |first9=W. |last10=Wang |first10=L. |last11=Yin |first11=Z. |last12=Dai |first12=R. |last13=Xu|first13=X. |year=2022 |title=A New Troodontid from the Upper Cretaceous Gobi Basin of Inner Mongolia, China |journal=Cretaceous Research |volume=130 |article-number=105052 |doi=10.1016/j.cretres.2021.105052|bibcode=2022CrRes.13005052P |s2cid=244186762 }}</ref>
+* "[[Paraiguanodon]]" – ''nomen nudum''; ''[[Bactrosaurus]]''
+* ''[[Paralitherizinosaurus]]''<ref>{{Cite journal |last1=Kobayashi |first1=Yoshitsugu |last2=Takasaki |first2=Ryuji |last3=Fiorillo |first3=Anthony R. |last4=Chinzorig |first4=Tsogtbaatar |last5=Hikida |first5=Yoshinori |date=2022-05-03 |title=New therizinosaurid dinosaur from the marine Osoushinai Formation (Upper Cretaceous, Japan) provides insight for function and evolution of therizinosaur claws |journal=Scientific Reports |language=en |volume=12 |issue=1 |page=7207 |doi=10.1038/s41598-022-11063-5  |doi-access=free|pmid=35504901 |pmc=9065154 |bibcode=2022NatSR..12.7207K |issn=2045-2322}}</ref>
+* ''[[Paralititan]]''
+* ''[[Paranthodon]]''
+* ''[[Pararhabdodon]]''
+* ''[[Parasaurolophus]]''
+* ''[[Paraxenisaurus]]''
+* ''[[Pareiasaurus]]'' – subsequently found to be a [[pareiasaur]]
+* ''[[Pareisactus]]''
+* ''[[Parksosaurus]]''
+* ''[[Paronychodon]]''
+* ''[[Parrosaurus]]'' – now known as ''[[Hypsibema missouriensis]]''
+* ''[[Parvicursor]]''
+* ''[[Patagonykus]]''
+* ''[[Patagopelta]]''<ref>{{Cite journal |last1=Riguetti |first1=Facundo |last2=Pereda-Suberbiola |first2=Xabier |last3=Ponce |first3=Denis |last4=Salgado |first4=Leonardo |last5=Apesteguía |first5=Sebastián |last6=Rozadilla |first6=Sebastián |last7=Arbour |first7=Victoria |date=2022-12-31 |title=A new small-bodied ankylosaurian dinosaur from the Upper Cretaceous of North Patagonia (Río Negro Province, Argentina) |journal=Journal of Systematic Palaeontology |volume=20 |issue=1 |article-number=2137441 |doi=10.1080/14772019.2022.2137441 |bibcode=2022JSPal..2037441R |s2cid=254212751 |issn=1477-2019}}</ref>
+* ''[[Patagosaurus]]''
+* ''[[Patagotitan]]''
+* ''[[Paulodon]]''<ref name="Paulodon">{{Cite journal |last1=Sancarlo |first1=Franco |last2=Mandorlo |first2=Davide |last3=Ford |first3=Tracy Lee |date=December 18, 2025 |title=Reassessment of Iguanodon galvensis classification |journal=Mesozoic |volume=2 |issue=4 |pages=302–312 |doi=10.11646/mesozoic.2.4.3 |issn=3021-1867 |doi-access=free}}</ref>
+* ''[[Pawpawsaurus]]''
+* ''[[Pectinodon]]''
+* ''[[Pedopenna]]'' 
+* ''[[Pegomastax]]''
+* ''[[Peishansaurus]]''
+* ''[[Pekinosaurus]]'' – subsequently found to be a [[pseudosuchia]]n; junior synonym of ''[[Revueltosaurus]]''
+* ''[[Pelecanimimus]]''
+* ''[[Pellegrinisaurus]]''
+* ''[[Peloroplites]]''
+* ''[[Pelorosaurus]]''
+* "''[[Peltosaurus (dinosaur)|Peltosaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Sauropelta]]''
+* ''[[Pendraig]]''<ref>{{cite journal |last1=Spiekman |first1=SN |last2=Ezcurra |first2=MD |author-link2=Martín Ezcurra |last3=Butler |first3=RJ |last4=Fraser |first4=NC |last5=Maidment |first5=SC |author-link5=Susannah Maidment |year=2021 |title=''Pendraig milnerae'', a new small-sized coelophysoid theropod from the Late Triassic of Wales |journal=Royal Society Open Science |volume=8 |issue=10 |bibcode=2021RSOS....810915S |doi=10.1098/rsos.210915 |pmc=8493203 |pmid=34754500 |doi-access=free |article-number=210915}}</ref>
+* ''[[Penelopognathus]]''
+* ''[[Pentaceratops]]''
+[[File:Plateosaurus BW.jpg|thumb|Life restoration of ''[[Plateosaurus]]'']]
+* ''[[Perijasaurus]]''<ref>{{Cite journal|vauthors=Rincón AF, Raad Pájaro DA, Jiménez Velandia HF, Ezcurra MD, Wilson Mantilla JA |year=2022 |title=A sauropod from the Lower Jurassic La Quinta Formation (Dept. Cesar, Colombia) and the initial diversification of eusauropods at low latitudes |journal=Journal of Vertebrate Paleontology |volume=42 |issue=1 |article-number=e2077112|doi=10.1080/02724634.2021.2077112 |bibcode=2022JVPal..42E7112R |s2cid=251501541 |url=https://figshare.com/articles/dataset/A_sauropod_from_the_Lower_Jurassic_La_Quinta_formation_Dept_Cesar_Colombia_and_the_initial_diversification_of_eusauropods_at_low_latitudes/20464696 |url-access=subscription }}</ref>
+* ''[[Petrobrasaurus]]''
+* ''[[Petrustitan]]''<ref name="DMCU25">{{cite journal |last1=Díaz |first1=Verónica Díez |last2=Mannion |first2=Philip D. |last3=Csiki-Sava |first3=Zoltán |last4=Upchurch |first4=Paul |date=20 February 2025 |title=Revision of Romanian sauropod dinosaurs reveals high titanosaur diversity and body-size disparity on the latest Cretaceous Haţeg Island, with implications for titanosaurian biogeography |journal=Journal of Systematic Palaeontology |volume=23 |issue=1 |article-number=2441516 |bibcode=2025JSPal..2341516D |doi=10.1080/14772019.2024.2441516 |doi-access=free}}</ref>
+* ''[[Phaedrolosaurus]]''
+* ''[[Philovenator]]''
+* ''[[Phosphatotitan]]''<ref name="Phosphatotitan">{{Cite journal |last1=Longrich |first1=Nicholas R. |last2=Pérez-Moreno |first2=Agustín |last3=Díez Díaz |first3=Verónica |last4=Pereda-Suberbiola |first4=Xabier |last5=Bardet |first5=Nathalie |last6=Jalil |first6=Nour-Eddine |date=2026-04-22 |title=A titanosaurian sauropod with South American affinities (Lognkosauria: Argentinosauridae) from the Late Maastrichtian of Morocco and evidence for dinosaur endemism in Africa |journal=Diversity |language=en |volume=18 |issue=5 |pages=241 |doi=10.3390/d18050241 |issn=1424-2818 |doi-access=free}}</ref>
+* ''[[Phuwiangosaurus]]''
+* ''[[Phuwiangvenator]]''
+* ''[[Phyllodon]]''
+* ''[[Piatnitzkysaurus]]''
+* ''[[Picrodon]]'' – possibly non-dinosaurian
+* ''[[Pilmatueia]]''
+* ''[[Pinacosaurus]]''
+* ''[[Pisanosaurus]]'' — possibly non-dinosaurian
+* ''[[Pitekunsaurus]]''
+* ''[[Piveteausaurus]]''
+* ''[[Planicoxa]]''
+* ''[[Plateosauravus]]'' 
+* ''[[Plateosaurus]]''
+* ''[[Platyceratops]]'' – possible junior synonym of ''[[Bagaceratops]]''
+* ''[[Platypelta]]''
+* ''[[Platytholus]]''<ref>{{Cite journal |last1=Horner |first1=J. R. |author-link=Jack Horner (paleontologist) |last2=Goodwin |first2=M. B. |last3=Evans |first3=D. C. |year=2023 |title=A new pachycephalosaurid from the Hell Creek Formation, Garfield County, Montana, U.S.A. |journal=Journal of Vertebrate Paleontology |volume=42 |issue=4 |at=e2190369 |doi=10.1080/02724634.2023.2190369 |s2cid=258154892}}</ref>
+* ''[[Plesiohadros]]''
+* ''[[Plesiolophus]]''<ref name="Plesiolophus">{{Cite journal |last1=McFeeters |first1=Bradley D. |last2=Evans |first2=David C. |last3=Ryan |first3=Michael J. |last4=Maddin |first4=Hillary C. |title=A new parasaurolophin dinosaur (Hadrosauridae: Lambeosaurinae) from the Oldman Formation of southern Alberta |date=July 2026 |journal=[[Canadian Journal of Earth Sciences]] |volume=63 |page=0013 |doi=10.1139/cjes-2026-0013 |bibcode=2026CaJES..63.0013M }}</ref>
+* ''[[Pleurocoelus]]'' – possible junior synonym of ''[[Astrodon]]''
+* ''[[Pleuropeltus]]'' – junior synonym of ''[[Struthiosaurus]]''
+* ''[[Pneumatoarthrus]]'' – subsequently found to be a [[turtle]]
+* ''[[Pneumatoraptor]]''
+* "[[Podischion]]" – ''nomen nudum''; ''[[Hypacrosaurus]]''
+* ''[[Podokesaurus]]''
+* ''[[Poekilopleuron]]''
+* ''[[Polacanthoides]]'' – chimera of ''[[Hylaeosaurus]]'' and ''[[Polacanthus]]''
+* ''[[Polacanthus]]''
+* ''[[Polyodontosaurus]]''
+* ''[[Polyonax]]''
+* ''[[Ponerosteus]]'' – subsequently found to be a non-dinosaurian [[archosaur]]
+* ''[[Poposaurus]]'' – subsequently found to be a non-dinosaurian [[archosaur]]
+* ''[[Portellsaurus]]''<ref>{{Cite journal|last1=Santos-Cubedo|first1=Andrés|last2=de Santisteban|first2=Carlos|last3=Poza|first3=Begoña|last4=Meseguer|first4=Sergi|date=2021-07-07|title=A new styracosternan hadrosauroid (Dinosauria: Ornithischia) from the Early Cretaceous of Portell, Spain|journal=PLOS ONE|volume=16|issue=7|article-number=e0253599|doi=10.1371/journal.pone.0253599|issn=1932-6203|pmc=8262792|pmid=34232957|bibcode=2021PLoSO..1653599S|doi-access=free}}</ref>
+*''[[Postosuchus]]'' – subsequently found to be a [[rauisuchia]]n
+* ''[[Powellvenator]]''
+* ''[[Pradhania]]''
+* ''[[Prenocephale]]''
+* ''[[Prenoceratops]]''
+* ''[[Priconodon]]''
+* ''[[Priodontognathus]]''
+[[File:Prosaurolophus maximus2.JPG|thumb|''[[Prosaurolophus]]'' skull]]
+* ''[[Proa valdearinnoensis|Proa]]''
+* ''[[Probactrosaurus]]''
+* ''[[Probrachylophosaurus]]''
+* ''[[Proceratops]]'' – junior synonym (unneeded replacement name) of ''[[Ceratops]]''
+* ''[[Proceratosaurus]]''
+* ''[[Procerosaurus]]'' – subsequently found to be a [[Tanystropheidae|tanystropheid]] [[Protorosauria|protorosaur]], ''[[Tanystropheus]]''
+* "''[[Procerosaurus exogirarum|Procerosaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Ponerosteus]]''
+* ''[[Procheneosaurus]]'' – junior synonym of ''[[Lambeosaurus]]''
+* ''[[Procompsognathus]]''
+* ''[[Prodeinodon]]'' 
+* "[[Proiguanodon]]" – ''nomen nudum''; ''[[Iguanodon]]''
+* ''[[Propanoplosaurus]]''
+* ''[[Proplanicoxa]]'' – junior synonym of ''[[Mantellisaurus]]''
+* ''[[Prosaurolophus]]''
+* ''[[Protarchaeopteryx]]''
+* ''[[Protathlitis]]''<ref>{{Cite journal |last1=Santos-Cubedo |first1=A. |last2=de Santisteban |first2=C. |last3=Poza |first3=B. |last4=Meseguer |first4=S. |year=2023 |title=A new spinosaurid dinosaur species from the Early Cretaceous of Cinctorres (Spain) |journal=Scientific Reports |volume=13 |issue=1 |at=6471 |doi=10.1038/s41598-023-33418-2 |pmid=37202441 |pmc=10195869 |bibcode=2023NatSR..13.6471S |doi-access=free }}</ref>
+* ''[[Protecovasaurus]]'' – subsequently found to be a non-dinosaurian [[archosauriform]]
+* ''[[Protiguanodon]]'' – junior synonym of ''[[Psittacosaurus]]''
+* ''[[Protoavis]]'' – described as a bird, probably a [[chimera (paleontology)|chimera]] including [[theropoda|theropod]] dinosaur bones
+* ''[[Protoceratops]]''
+* ''[[Protognathosaurus]]''
+* "''[[Protognathus oxyodon|Protognathus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Protognathosaurus]]''
+* ''[[Protohadros]]''
+* "''[[Protorosaurus belli|Protorosaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Chasmosaurus]]''
+* ''[[Protorosaurus]]'' – subsequently found to be a non-dinosaurian [[reptile]]
+* "[[Proyandusaurus]]" – ''nomen nudum''; ''[[Hexinlusaurus]]''.
+* ''[[Pseudolagosuchus]]'' – possibly non-dinosaurian; a junior synonym of ''[[Lewisuchus]]''
+* ''[[Psittacosaurus]]''
+* ''[[Pterolestes]]''<ref name=Pterolestes>{{Cite journal|last1=Napoli |first1=J. G. |last2=Powers |first2=M. J. |last3=Ruebenstahl |first3=A. A. |last4=Voris |first4=J. T. |last5=Forcellati |first5=M. R. |last6=Chinzorig |first6=T. |last7=Bhullar |first7=B.-A. S. |last8=Makovicky |first8=P. J. |last9=Turner |first9=A. H. |last10=Currie |first10=P. J. |last11=Flynn |first11=J. J. |last12=Norell |first12=M. A. |year=2026 |title=Cryptic species in the dinosaur fossil record |journal=Proceedings of the National Academy of Sciences of the United States of America |volume=123 |issue=51 |article-number=e2614968123 |doi=10.1073/pnas.2614968123 |doi-access=free }}</ref> – preoccupied name, species "''Pterolestes''" ''fenex''
+* ''[[Pteropelyx]]''
+* ''[[Pterospondylus]]''
+* ''[[Ptychotherates]]''<ref name="Ptychotherates">{{Cite journal |last1=Srivastava |first1=Simba |last2=Nesbitt |first2=Sterling J. |author2-link=Sterling Nesbitt |date=2026-04-14 |title=A new taxon of saurischian dinosaur from the Coelophysis Quarry of New Mexico, USA (Triassic: latest Norian or Rhaetian) highlights herrerasaurian diversity in the latest Triassic |journal=[[Papers in Palaeontology]] |language=en |volume=12 |issue=2 |article-number=e70069 |doi=10.1002/spp2.70069 |bibcode=2026PPal...1270069S |issn=2056-2799}}</ref>
+* ''[[Puertasaurus]]''
+* ''[[Pukyongosaurus]]''
+* ''[[Pulanesaura]]''
+* ''[[Pulaosaurus]]''<ref>{{Cite journal |last1=Yang |first1=Y. |last2=King |first2=J. L. |last3=Xu |first3=X. |year=2025 |title=A new neornithischian dinosaur from the Upper Jurassic Tiaojishan Formation of northern China |journal=PeerJ |volume=13 |article-number=e19664 |doi=10.7717/peerj.19664 |doi-access=free |pmid=40661901 |pmc=12258161 |bibcode=2025PeerJ..1319664Y }}</ref>
+* ''[[Punatitan]]''
+* ''[[Pycnonemosaurus]]''
+* ''[[Pyroraptor]]''
+
+==Q==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* "[[Qaikshaheen]]" – ''nomen nudum''
+* ''[[Qantassaurus]]''
+* ''[[Qianjiangsaurus]]''<ref name="Qianjiangsaurus">{{Cite journal |last1=Dai |first1=Hui |last2=Ma |first2=Qingyu |last3=Xiong |first3=Can |last4=Lin |first4=Yu |last5=Zeng |first5=Hui |last6=Tan |first6=Chao |last7=Wang |first7=Jun |last8=Zhang |first8=Yuguang |last9=Xing |first9=Hai |date=2024-08-27 |title=A new late-diverging non-hadrosaurid hadrosauroid (Dinosauria: Ornithopoda) from southwest China: support for interchange of dinosaur faunas across East Asia during the Late Cretaceous |url=https://linkinghub.elsevier.com/retrieve/pii/S019566712400168X |journal=[[Cretaceous Research]] |volume=166 |article-number=105995 |issue=in press |doi=10.1016/j.cretres.2024.105995 |issn=0195-6671|url-access=subscription }}</ref>
+* ''[[Qianlong shouhu|Qianlong]]''<ref>{{Cite journal |last1=Han |first1=F. |last2=Yu |first2=Y. |last3=Zhang |first3=S. |last4=Zeng |first4=R. |last5=Wang |first5=X. |last6=Cai |first6=H. |last7=Wu |first7=T. |last8=Wen |first8=Y. |last9=Cai |first9=S. |last10=Li |first10=C. |last11=Wu |first11=R. |last12=Zhao |first12=W. |last13=Xu |first13=X. |year=2023 |title=Exceptional early Jurassic fossils with leathery eggs shed light on dinosaur reproductive biology |journal=National Science Review |volume=11 |issue=6 |article-number=nwad258 |doi=10.1093/nsr/nwad258 |doi-access=free |pmid=38707200 |pmc=11067957 }}</ref>
+[[File:Qiupalong Restoration.png|thumb|Life reconstruction of ''[[Qiupalong]]'']]
+* ''[[Qianzhousaurus]]''
+* ''[[Qiaowanlong]]''
+* ''[[Qijianglong]]''
+* ''[[Qingxiusaurus]]''
+* ''[[Qinlingosaurus]]''
+* ''[[Qiupalong]]''
+* ''[[Qiupanykus]]''
+* ''[[Quaesitosaurus]]''
+* ''[[Quetecsaurus]]''
+* ''[[Quilmesaurus]]''
+* ''[[Qunkasaura]]''<ref name=Qunkasaura>{{Cite journal|last1=Mocho |first1=P. |last2=Escaso |first2=F. |last3=Marcos-Fernández |first3=F. |last4=Páramo |first4=A. |last5=Sanz |first5=J. L. |last6=Vidal |first6=D. |last7=Ortega |first7=F. |title=A Spanish saltasauroid titanosaur reveals Europe as a melting pot of endemic and immigrant sauropods in the Late Cretaceous |year=2024 |journal=Communications Biology |volume=7 |issue=1 |at=1016 |doi=10.1038/s42003-024-06653-0 |doi-access=free |pmid=39232208 |pmc=11375222 }}</ref>
+
+==R==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Rachitrema]]'' – subsequently found to be a [[chimera (paleontology)|chimera]] primarily based on [[Ichthyosauria|ichthyosaur]] fossils
+* ''[[Rahiolisaurus]]''
+* "''[[Rahona ostromi|Rahona]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Rahonavis]]''
+* ''[[Rahonavis]]'' – possibly a [[bird]]
+* ''[[Rajasaurus]]''
+* ''[[Rapator]]''
+* ''[[Rapetosaurus]]''
+* ''[[Raptorex]]'' – possible junior synonym of ''[[Tarbosaurus]]''
+* ''[[Ratchasimasaurus]]''
+* ''[[Rativates]]''
+* ''[[Rayososaurus]]''
+* ''[[Razanandrongobe]]'' – subsequently found to be a [[crocodylomorph]]
+* ''[[Rebbachisaurus]]''
+* ''[[Regaliceratops]]''
+* ''[[Regnosaurus]]''
+* ''[[Revueltosaurus]]'' – subsequently found to be a [[pseudosuchia]]n
+* ''[[Rewasaurus]]''<ref>{{Cite journal |last1=Sen |first1=S. |last2=Basu |first2=P. |last3=Ray |first3=s. |title=First definitive record of a silesaurid (Avemetatarsalia: Dinosauriformes) from the Upper Triassic of India with new insights on its origin and dispersal |year=2026 |journal=The Anatomical Record |doi=10.1002/ar.70366 }}</ref> – possibly non-dinosaurian
+* ''[[Rhabdodon]]''
+* ''[[Rhadinosaurus]]'' – may be non-dinosaurian, possibly [[crocodilia]]n
+* ''[[Rhinorex]]'' – possible synonym of ''[[Gryposaurus]]''
+* ''[[Rhodanosaurus]]'' – junior synonym of ''[[Struthiosaurus]]''
+* ''[[Rhoetosaurus]]''
+* ''[[Rhomaleopakhus]]''<ref>{{cite journal |last1=Upchurch |first1=P |last2=Xu |first2=X |last3=Barrett |first3=PM |author-link3=Paul Barrett (palaeobiologist) |year=2021 |title=Re-assessment of the Late Jurassic eusauropod dinosaur ''Hudiesaurus sinojapanorum'' Dong, 1997, from the Turpan Basin, China, and the evolution of hyper-robust antebrachia in sauropods |journal=Journal of Vertebrate Paleontology |volume=41 |issue=4 |bibcode=2021JVPal..41E4414U |doi=10.1080/02724634.2021.1994414 |s2cid=245164168 |doi-access=free |article-number=e1994414}}</ref>
+* ''[[Rhopalodon]]'' – subsequently found to be a [[synapsid]]
+* ''[[Riabininohadros]]'' 
+* ''[[Richardoestesia]]''
+[[File:Ruyangosaurus skeleton.jpg|thumb|''[[Ruyangosaurus]]'' skeleton]]
+* "''[[Rileya bristolensis|Rileya]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Rileyasuchus]]''
+* ''[[Rileyasuchus]]'' – subsequently found to be a [[phytosaur]]
+* ''[[Rinchenia]]''
+* ''[[Rinconraptor]]''<ref>{{Cite journal |last1=Méndez |first1=A. H. |last2=Paulina-Carabajal |first2=A. |last3=Filippi |first3=L. S. |last4=Gianechini |first4=F. A. |last5=González-Dionis |first5=J. |last6=Vettorazzi |first6=L. F. |last7=Seculi-Pereyra |first7=E. E. |last8=Ulloa-Guaiquin |first8=K. |last9=Barrios |first9=F. T. |last10=Cruzado-Caballero |first10=P. |last11=Bellardini |first11=F. |last12=Previtera |first12=M. E. |last13=Valdez |first13=H. |last14=Heredia |first14=A. M. |last15=Cárdenas |first15=M. |last16=Garrido |first16=A. C. |last17=Kim |first17=D.-K. |last18=Lee |first18=Y.-N. |year=2026 |title=Expanding the dinosaur diversity of the Cerro Overo–La Invernada area (Bajo de la Carpa Formation, Santonian), Northern Patagonia: Description of a new species and additional megaraptorid remains |journal=Palaeontologia Electronica |volume=29 |issue=3 |article-number=29.3.a41 |doi=10.26879/1738 |url=https://palaeo-electronica.org/content/2026/5975-new-megaraptorid-from-patagonia |doi-access=free }}</ref>
+* ''[[Rinconsaurus]]''
+* ''[[Rioarribasaurus]]'' – junior synonym of ''[[Coelophysis]]''
+* "[[Riodevasaurus]]" – ''nomen nudum''; ''[[Turiasaurus]]''
+* ''[[Riojasaurus]]''
+* ''[[Riojasuchus]]'' – subsequently found to be a non-dinosaurian [[archosaur]]
+* ''[[Riojavenatrix]]''<ref>{{Cite journal|last1=Isasmendi |first1=E. |last2=Cuesta |first2=E. |last3=Díaz-Martínez |first3=I. |last4=((Company)) |first4=J. |last5=Sáez-Benito |first5=P. |last6=Viera |first6=L. I. |last7=Torices |first7=A. |last8=Pereda-Suberbiola |first8=P. |year=2024 |title=Increasing the theropod record of Europe: a new basal spinosaurid from the Enciso Group of the Cameros Basin (La Rioja, Spain). Evolutionary implications and palaeobiodiversity |journal=Zoological Journal of the Linnean |volume=202 |issue=3 |article-number=zlad193 |doi=10.1093/zoolinnean/zlad193 |url=https://academic.oup.com/zoolinnean/advance-article-abstract/doi/10.1093/zoolinnean/zlad193/7564790 |url-access=subscription }}</ref>
+* ''[[Riparovenator]]''<ref name=Ceratosuchops/>
+* ''[[Rocasaurus]]''
+* "[[Roccosaurus]]" – ''nomen nudum''; ''[[Melanorosaurus]]''
+* "[[List of informally named dinosaurs#Ronaldoraptor|Ronaldoraptor]]" – ''nomen nudum''
+*''[[Rubeosaurus]]'' – junior synonym of ''[[Styracosaurus]]''
+* ''[[Ruehleia]]''
+* ''[[Rugocaudia]]''
+* ''[[Rugops]]''
+* ''[[Ruixinia]]''<ref>{{Cite journal |last1=Mo |first1=Jinyou |last2=Ma |first2=Feimin |last3=Yu |first3=Yilun |last4=Xu |first4=Xing |date=2022-12-09 |title=A New Titanosauriform Sauropod with An Unusual Tail from the Lower Cretaceous of Northeastern China |url=https://www.sciencedirect.com/science/article/pii/S0195667122003135 |journal=Cretaceous Research |volume=144 |language=en |article-number=105449 |doi=10.1016/j.cretres.2022.105449 |s2cid=254524890 |issn=0195-6671|url-access=subscription }}</ref>
+* ''[[Rukwatitan]]''
+* "[[Rutellum]]" – ''nomen oblitum''
+* ''[[Ruyangosaurus]]''
+
+==S==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* "[[Sabinosaurus]]" – ''nomen nudum''
+* ''[[Sacisaurus]]'' – possibly non-dinosaurian
+* ''[[Sahaliyania]]'' – possible junior synonym of ''[[Amurosaurus]]''
+* ''[[Saichania]]''
+* "[[Saldamosaurus]]" – ''nomen nudum''
+* ''[[Saltasaurus]]''
+* "[[Saltillomimus]]" – ''nomen nudum''
+* ''[[Saltopus]]'' – possibly non-dinosaurian
+* "[[Saltriosaurus]]" – ''nomen nudum''; ''[[Saltriovenator]]''
+* ''[[Saltriovenator]]''
+* "[[Sanchusaurus]]" – ''nomen nudum''; possible ''[[Gallimimus]]''
+* "[[Sangonghesaurus]]" – ''nomen nudum''; ''[[Tianchisaurus]]''
+* ''[[Sanjuansaurus]]'' 
+* ''[[Sanpasaurus]]''
+* ''[[Santanaraptor]]''
+* ''[[Sanxiasaurus]]''
+* ''[[Sarahsaurus]]''
+* ''[[Saraikimasoom]]'' – ''nomen manuscriptum''
+* "[[Saraikisaurus]]" – ''nomen nudum''
+* ''[[Sarcolestes]]''
+* ''[[Sarcosaurus]]''
+* ''[[Sarmientosaurus]]''
+* ''[[Sasayamagnomus]]''<ref>{{cite journal |last1=Tanaka |first1=Tomonori |last2=Chiba |first2=Kentaro |last3=Ikeda |first3=Tadahiro |last4=Ryan |first4=Michael J. |title=A new neoceratopsian (Ornithischia, Ceratopsia) from the Lower Cretaceous Ohyamashimo Formation (Albian), southwestern Japan |journal=Papers in Palaeontology |date=September 2024 |volume=10 |issue=5 |article-number=e1587 |doi=10.1002/spp2.1587|bibcode=2024PPal...10E1587T }}</ref>
+* ''[[Saturnalia tupiniquim|Saturnalia]]''
+* "[[Sauraechinodon]]" – ''nomen nudum''; ''[[Echinodon]]''
+[[File:Scelidosaurus harrisonii.png|thumb|Life restoration of ''[[Scelidosaurus]]'']]
+* "[[Sauraechmodon]]" – ''nomen nudum''; ''[[Echinodon]]''
+* "[[Saurechinodon]]" – ''nomen nudum''; ''[[Echinodon]]''
+* ''[[Saurolophus]]''
+* ''[[Sauroniops]]'' 
+* ''[[Sauropelta]]''
+* ''[[Saurophaganax]]'' 
+* "''[[Saurophagus maximus|Saurophagus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Saurophaganax]]''
+* ''[[Sauroplites]]''
+* "[[Sauropodus]]" – ''nomen nudum''; ''[[Bustingorrytitan]]''
+* ''[[Sauroposeidon]]''
+* ''[[Saurornithoides]]''
+* ''[[Saurornitholestes]]''
+* ''[[Savannasaurus]]''
+* ''[[Scansoriopteryx]]'' 
+* ''[[Scaphonyx]]'' – subsequently found to be a [[rhynchosaur]], ''[[Hyperodapedon]]''
+* ''[[Scelidosaurus]]''
+* ''[[Schleitheimia]]''
+* ''[[Scipionyx]]''
+* ''[[Sciurumimus]]''
+* ''[[Scleromochlus]]'' – subsequently found to be a non-dinosaurian [[avemetatarsalia]]n
+* ''[[Scolosaurus]]''
+* ''[[Scutellosaurus]]''
+* ''[[Secernosaurus]]''
+* ''[[Sefapanosaurus]]''
+* ''[[Segisaurus]]''
+* ''[[Segnosaurus]]''
+* ''[[Seismosaurus]]'' – junior synonym of ''[[Diplodocus]]''
+* ''[[Seitaad]]''
+* ''[[Sektensaurus]]''
+* ''[[Sellacoxa]]'' – junior synonym of ''[[Barilium]]''
+* ''[[Sellosaurus]]'' – junior synonym of ''[[Plateosaurus]]''
+* ''[[Serendipaceratops]]''
+* ''[[Serikornis]]'' 
+* ''[[Shamosaurus]]''
+* ''[[Shanag]]''
+* ''[[Shanshanosaurus]]'' – junior synonym of ''[[Tarbosaurus]]''
+* ''[[Shantungosaurus]]''
+* ''[[Shanxia]]''
+* ''[[Shanyangosaurus]]''
+* ''[[Shaochilong]]''
+[[File:Sinosaurus triassicus.JPG|thumb|''[[Sinosaurus]]'' skeleton, [[Museo delle Scienze]] of Trento, Italy]]
+* ''[[Shenzhousaurus]]''
+* ''[[Shidaisaurus]]''
+* ''[[Shingopana]]''
+* ''[[Shishugounykus]]''
+* ''[[Shixinggia]]''
+* ''[[Shri (genus)|Shri]]''
+* ''[[Shuangbaisaurus]]'' – possible synonym of ''[[Sinosaurus]]''
+* ''[[Shuangmiaosaurus]]''
+* ''[[Shunosaurus]]''
+* ''[[Shuvosaurus]]'' – subsequently found to be a [[rauisuchia]]n
+* ''[[Shuvuuia]]''
+* ''[[Siamodon]]''
+* "[[Siamodracon]]" – ''nomen nudum''
+* ''[[Siamosaurus]]''
+* ''[[Siamotyrannus]]''
+* ''[[Siamraptor]]''
+* ''[[Siats]]''
+* "[[Sibirosaurus]]" – ''nomen nudum''; ''[[Sibirotitan]]''
+* ''[[Sibirotitan]]''
+* ''[[Sidersaura]]''<ref name="Sidersaura">{{Cite journal |last1=Lerzo |first1=Lucas Nicolás |last2=Gallina |first2=Pablo Ariel |last3=Canale |first3=Juan Ignacio |last4=Otero |first4=Alejandro |last5=Carballido |first5=José Luis |last6=Apesteguía |first6=Sebastián |last7=Makovicky |first7=Peter Juraj |date=2024-01-03 |title=The last of the oldies: a basal rebbachisaurid (Sauropoda, Diplodocoidea) from the early Late Cretaceous (Cenomanian–Turonian) of Patagonia, Argentina |journal=[[Historical Biology]] |volume=37 |issue=2 |language=en |pages=208–233 |doi=10.1080/08912963.2023.2297914 |issn=0891-2963}}</ref>
+* "[[Sidormimus]]" – ''nomen nudum''
+*''[[Sierraceratops]]''<ref>{{Cite journal|last1=Dalman |first1=S.G. |last2=Lucas |first2=S.G. |last3=Jasinski |first3=S.E. |last4=Longrich |first4=N.R. |title=''Sierraceratops turneri'', a new chasmosaurine ceratopsid from the Hall Lake Formation (Upper Cretaceous) of south-central New Mexico |journal=Cretaceous Research|year=2022|volume=130|article-number=105034|doi=10.1016/j.cretres.2021.105034|bibcode=2022CrRes.13005034D |s2cid=244210664 }}</ref>
+* ''[[Sigilmassasaurus]]'' – possible junior synonym of ''[[Spinosaurus]]''
+* ''[[Silesaurus]]'' – possibly non-dinosaurian
+* ''[[Siluosaurus]]''
+* ''[[Silutitan]]''<ref name=Hamititan/>
+* ''[[Silvisaurus]]''
+* ''[[Similicaudipteryx]]''
+* ''[[Sinankylosaurus]]''
+* ''[[Sinocalliopteryx]]''
+* ''[[Sinocephale]]''<ref>{{cite journal | url=https://cdnsciencepub.com/doi/full/10.1139/cjes-2020-0190 | title=Description and revised diagnosis of Asia's first recorded pachycephalosaurid, Sinocephale bexelli gen. nov., from the Upper Cretaceous of Inner Mongolia, China | last1=Evans | first1=David | last2=Brown | first2=Caleb M. | last3=You | first3=Hailu | last4=Campione | first4=Nicolás E. | journal=Canadian Journal of Earth Sciences | year=2021 | volume=e-First | issue=10 | pages=981–992 | doi=10.1139/cjes-2020-0190| bibcode=2021CaJES..58..981E | hdl=1807/107516 | s2cid=244227050 | url-access=subscription }}</ref> 
+* ''[[Sinoceratops]]''
+* ''[[Sinocoelurus]]''
+* "[[Sinopelta]]" – ''nomen nudum''; synonym of ''[[Sinopeltosaurus]]''
+* "[[Sinopeltosaurus]]" – ''nomen nudum''
+* ''[[Sinopliosaurus]]'' – a pliosaur; one species, ''[["Sinopliosaurus" fusuiensis|"S." fusuiensis]]'', is actually a dinosaur that may be synonymous with ''[[Siamosaurus]]''
+* ''[[Sinornithoides]]''
+[[File:Skorpiovenator skull.jpg|thumb|''[[Skorpiovenator]]'' skull]]
+* ''[[Sinornithomimus]]''
+* ''[[Sinornithosaurus]]''
+* ''[[Sinosauropteryx]]''
+* ''[[Sinosaurus]]''
+* ''[[Sinotyrannus]]''
+* ''[[Sinovenator]]''
+* ''[[Sinraptor]]''
+* ''[[Sinusonasus]]''
+* ''[[Sirindhorna]]''
+* "[[Skaladromeus]]" – ''nomen nudum''
+* ''[[Skorpiovenator]]''
+* "''[[Zanclodon|Smilodon]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Zanclodon]]''
+* ''[[Smitanosaurus]]''
+* ''[[Smok wawelski|Smok]]'' — possibly non-dinosaurian
+* ''[[Sonidosaurus]]''
+* ''[[Sonorasaurus]]''
+* ''[[Soriatitan]]''
+* ''[[Soumyasaurus]]'' – possibly non-dinosaurian
+* ''[[Spectrovenator]]''
+* ''[[Sphaerotholus]]''
+* ''[[Sphenosaurus]]'' – subsequently found to be a non-dinosaurian [[reptile]]
+* ''[[Sphenospondylus]]'' – junior synonym of ''[[Mantellisaurus]]''
+* ''[[Spiclypeus]]''
+* ''[[Spicomellus]]''<ref>{{Cite journal |last1=Maidment |first1=Susannah C. R. |author-link=Susannah Maidment |last2=Strachan |first2=Sarah J. |last3=Ouarhache |first3=Driss |last4=Scheyer |first4=Torsten M. |last5=Brown |first5=Emily E. |last6=Fernandez |first6=Vincent |last7=Johanson |first7=Zerina |last8=Raven |first8=Thomas J. |last9=Barrett |first9=Paul M. |author-link9=Paul Barrett (palaeobiologist) |date=2021-09-23 |title=Bizarre dermal armour suggests the first African ankylosaur |url=https://www.nature.com/articles/s41559-021-01553-6 |journal=Nature Ecology & Evolution |language=en |volume=5 |issue=12 |pages=1576–1581 |bibcode=2021NatEE...5.1576M |doi=10.1038/s41559-021-01553-6 |issn=2397-334X |pmid=34556830 |s2cid=237616095 |url-access=subscription}}</ref>
+* ''[[Spinophorosaurus]]''
+* ''[[Spinops]]''
+* ''[[Spinosaurus]]''
+* ''[[Spinostropheus]]''
+* ''[[Spinosuchus]]'' – subsequently found to be a non-dinosaurian [[reptile]]
+* ''[[Spondylosoma]]'' – subsequently found to be an [[aphanosaur]]
+* ''[[Squalodon]]'' – subsequently found to be a [[cetacea]]n
+* ''[[Staurikosaurus]]''
+* ''[[Stegoceras]]''
+* ''[[Stegopelta]]''
+* ''[[Stegosaurides]]''
+* ''[[Stegosaurus]]''
+* "[[Stegotitanus]]" – ''nomen nudum''; informal replacement of ''[[Stegosaurus]]''
+* ''[[Stegouros]]''<ref>{{cite journal|last1=Soto-Acuña|first1=Sergio|last2=Vargas|first2=Alexander|last3=Kaluza|first3=Jonatan|last4=Leppe|first4=Marcelo|last5=Botelho|first5=Joao|last6=Palma-Liberona|first6=José|last7=Gutstein|first7=Carolina|last8=Fernández|first8=Roy|last9=Ortiz|first9=Hector|last10=Milla|first10=Verónica|last11=Aravena|first11=Bárbara|last12=Manríquez|first12=Leslie M. E.|last13=Alarcón-Muñoz|first13=Jhonatan|last14=Pino|first14=Juan Pablo|last15=Trevisan|first15=Cristine|last16=Mansilla|first16=Héctor|last17=Hinojosa|first17=Luis Felipe|last18=Muñoz-Walther|first18=Vicente|last19=Rubilar-Rogers|first19=David|year=2021|title=Bizarre tail weaponry in a transitional ankylosaur from subantarctic Chile|url=https://www.researchsquare.com/article/rs-821192/v1|journal=Nature|volume=600|issue=7888|pages=259–263|doi=10.1038/s41586-021-04147-1|pmid=34853468|bibcode=2021Natur.600..259S|s2cid=244799975}}</ref>
+* ''[[Stellasaurus]]''
+* ''[[Stenonychosaurus]]''
+[[File:Stegosaurus stenops sophie wiki martyniuk.png|thumb|Life restoration of ''[[Stegosaurus]]'']]
+* ''[[Stenopelix]]''
+* ''[[Stenotholus]]'' – junior synonym of ''[[Stygimoloch]]'', which is a possible junior synonym of ''[[Pachycephalosaurus]]''
+* ''[[Stephanosaurus]]''
+* "''[[Stereocephalus tutus|Stereocephalus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Euoplocephalus]]''
+* ''[[Sterrholophus]]'' – junior synonym of ''[[Triceratops]]''
+* ''[[Stokesosaurus]]''
+* ''[[Stormbergia]]'' – junior synonym of ''[[Lesothosaurus]]''
+* ''[[Strenusaurus]]'' – junior synonym of ''[[Riojasaurus]]''
+* ''[[Streptospondylus]]''
+* ''[[Struthiomimus]]''
+* ''[[Struthiosaurus]]''
+* ''[[Stygimoloch]]'' – possible junior synonym of ''[[Pachycephalosaurus]]''
+* ''[[Stygivenator]]'' – possible junior synonym of ''[[Tyrannosaurus]]''
+* ''[[Styracosaurus]]''
+* ''[[Succinodon]]'' – subsequently found to be [[fossil]]ized [[mollusc]] borings
+* ''[[Suchomimus]]''
+* ''[[Suchoprion]]'' – subsequently found to be a [[phytosaur]]
+* ''[[Suchosaurus]]'' – possible synonym of ''[[Baryonyx]]''
+* "[[Suciasaurus]]" – ''nomen nudum''
+* "[[Sugiyamasaurus]]" – ''nomen nudum''
+* "[[Sulaimanisaurus]]" – ''nomen nudum''
+* ''[[Supersaurus]]''
+* ''[[Suskityrannus]]''
+* ''[[Suuwassea]]''
+* ''[[Suzhousaurus]]''
+* ''[[Symphyrophus]]'' – junior synonym of ''[[Camptosaurus]]''
+* ''[[Syngonosaurus]]'' 
+* "''[[Coelophysis? kayentakatae|Syntarsus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, sometimes assigned to ''[[Coelophysis]]'' or ''[[Megapnosaurus]]''
+* ''[[Syrmosaurus]]'' – junior synonym of ''[[Pinacosaurus]]''
+* ''[[Szechuanosaurus]]''
+
+==T==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Tachiraptor]]''
+[[File:Thecondontosaurus life restoration 2018.jpg|thumb|Life restoration of ''[[Thecodontosaurus]]'']]
+* ''[[Talarurus]]''
+* ''[[Talenkauen]]''
+* ''[[Taleta]]''<ref name="Taleta">{{Cite journal |last1=Longrich |first1=Nicholas R. |last2=Pereda-Suberbiola |first2=Xabier |last3=Bardet |first3=Nathalie |last4=Jalil |first4=Nour-Eddine |date=2025-05-28 |title=A new hadrosaurid dinosaur from the late Maastrichtian Phosphates of Morocco provides evidence for an African radiation of lambeosaurines |journal=[[Gondwana Research]] |volume=145 |pages=142–151 |issue=in press |language=en |doi=10.1016/j.gr.2025.05.006 |bibcode=2025GondR.145..142L }}</ref>
+* ''[[Talos sampsoni|Talos]]''
+* ''[[Tamarro]]''
+* ''[[Tambatitanis]]''
+* ''[[Tameryraptor]]''<ref name="Tameryraptor">{{Cite journal |last1=Kellermann |first1=Maximilian |last2=Cuesta |first2=Elena |last3=Rauhut |first3=Oliver W. M. |author-link3=Oliver Walter Mischa Rauhut |date=2025-01-14 |title=Re-evaluation of the Bahariya Formation carcharodontosaurid (Dinosauria: Theropoda) and its implications for allosauroid phylogeny |journal=[[PLOS One]] |language=en |volume=20 |issue=1 |bibcode=2025PLoSO..2011096K |doi=10.1371/journal.pone.0311096 |issn=1932-6203 |pmc=11731741 |pmid=39808629 |doi-access=free |article-number=e0311096}}</ref>
+* ''[[Tangvayosaurus]]''
+* ''[[Tanius]]''
+* ''[[Tanycolagreus]]''
+* ''[[Tanystropheus]]'' – subsequently found to be a [[protorosaur]]
+* ''[[Tanystrosuchus]]''
+* ''[[Taohelong]]''
+* ''[[Tapinocephalus]]'' – subsequently found to be a [[therapsid]]
+* ''[[Tapuiasaurus]]''
+* ''[[Tarascosaurus]]''
+* ''[[Tarbosaurus]]''
+* ''[[Tarchia]]''
+* ''[[Tastavinsaurus]]''
+* ''[[Tatankacephalus]]''
+* ''[[Tatankaceratops]]'' – probable junior synonym of ''[[Triceratops]]''
+* ''[[Tataouinea]]''
+* ''[[Tatisaurus]]''
+* ''[[Taurovenator]]'' 
+* ''[[Taveirosaurus]]'' – possibly a [[eutriconodont]] mammal
+* ''[[Tawa hallae|Tawa]]'' 
+* ''[[Tawasaurus]]'' – junior synonym of ''[[Lufengosaurus]]''
+* ''[[Tazoudasaurus]]''
+* ''[[Technosaurus]]'' – possibly non-dinosaurian
+* ''[[Tecovasaurus]]'' – subsequently found to be a non-dinosaurian [[archosauriform]]
+* ''[[Tehuelchesaurus]]''
+* "[[Teihivenator]]" – ''nomen nudum''
+* ''[[Teinurosaurus]]''
+* ''[[Teleocrater]]'' – subsequently found to be a basal [[avemetatarsalian]]
+* ''[[Telmatosaurus]]''
+* "[[Tenantosaurus]]" – ''nomen nudum''; ''[[Tenontosaurus]]''
+* "[[Tenchisaurus]]" – ''nomen nudum''; an unpublished museum name for ''[[Tianchisaurus]]''
+* ''[[Tendaguria]]''
+* ''[[Tengrisaurus]]''
+* ''[[Tenontosaurus]]''
+* ''[[Teratophoneus]]''
+* ''[[Teratosaurus]]'' – subsequently found to be a non-dinosaurian [[archosaur]]
+* ''[[Termatosaurus]]'' – subsequently found to be a [[phytosaur]]
+* ''[[Terminocavus]]''
+[[File:Coast watch (1979) (20472080340).jpg|thumb|''[[Thescelosaurus]]'' fossil]]
+* ''[[Tethyshadros]]''
+* ''[[Tetragonosaurus]]'' – junior synonym of ''[[Lambeosaurus]]''
+* ''[[Texacephale]]''
+* ''[[Texasetes]]''
+* ''[[Teyuwasu]]'' – possible junior synonym of ''[[Staurikosaurus]]''
+* ''[[Thanatotheristes]]'' 
+* ''[[Thanos simonattoi|Thanos]]''
+* ''[[Tharosaurus]]''<ref name="Tharosaurus">{{Cite journal |last1=Bajpai |first1=S. |last2=Datta |first2=D. |last3=Pandey |first3=P. |last4=Ghosh |first4=T. |last5=Kumar |first5=K. |last6=Bhattacharya |first6=D. |year=2023 |title=Fossils of the oldest diplodocoid dinosaur suggest India was a major centre for neosauropod radiation |journal=Scientific Reports |volume=13 |issue=1 |at=12680 |doi=10.1038/s41598-023-39759-2 |pmid=37542094 |pmc=10403599 |doi-access=free |bibcode=2023NatSR..1312680B }}</ref>
+* ''[[Thecocoelurus]]''
+* ''[[Thecodontosaurus]]''
+* ''[[Thecospondylus]]''
+* ''[[Theiophytalia]]''
+* ''[[Therizinosaurus]]''
+* ''[[Therosaurus]]'' – synonym of ''[[Iguanodon]]''
+* ''[[Thescelosaurus]]''
+* ''[[Thespesius]]''
+* "[[Thotobolosaurus]]" – ''nomen nudum''; ''[[Kholumolumo]]''
+* ''[[Thyreosaurus]]''<ref>{{Cite journal |last1=Zafaty |first1=O. |last2=Oukassou |first2=M. |last3=Riguetti |first3=F. |last4=((Company)) |first4=J. |last5=Bendrioua |first5=S. |last6=Tabuce |first6=R. |last7=Charrière |first7=A. |last8=Pereda-Suberbiola |first8=X. |date=2024 |title=A new stegosaurian dinosaur (Ornithischia: Thyreophora) with a remarkable dermal armour from the Middle Jurassic of North Africa |journal=Gondwana Research |volume=131 |pages=344–362 |doi=10.1016/j.gr.2024.03.009 |doi-access=free|bibcode=2024GondR.131..344Z }}</ref>
+* ''[[Tiamat valdecii|Tiamat]]''<ref name=Tiamat>{{Cite journal|last1=Pereira |first1=P. V. L. G. C. |last2=Bandeira |first2=K. L. N. |last3=Vidal |first3=L. S. |last4=Ribeiro |first4=T. B. |last5=Candeiro |first5=C. R. A. |last6=Bergqvist |first6=L. P. |title=A new sauropod species from north-western Brazil: biomechanics and the radiation of Titanosauria (Sauropoda: Somphospondyli) |year=2024 |journal=Zoological Journal of the Linnean Society |volume=202 |issue=4 |article-number=zlae054 |doi=10.1093/zoolinnean/zlae054 }}</ref>
+* ''[[Tianchiasaurus]]'' – alternate spelling of ''[[Tianchisaurus]]''
+* ''[[Tianchisaurus]]'' 
+* "[[Tianchungosaurus]]" – ''nomen nudum''; ''[[Dianchungosaurus]]'', a [[crocodilia]]n
+* ''[[Tianyulong]]''
+* ''[[Tianyuraptor]]''
+* ''[[Tianzhenosaurus]]''
+* ''[[Tichosteus]]''
+* ''[[Tienshanosaurus]]''
+* ''[[Tietasaura]]''<ref name=bandeira2024>{{cite journal | title=A reassessment of the historical fossil findings from Bahia State (Northeast Brazil) reveals a diversified dinosaur fauna in the Lower Cretaceous of South America | last1=Bandeira | first1=Kamila L. N. | last2=Navarro | first2=Bruno A. | last3=Pêgas | first3=Rodrigo V. | last4=Brilhante | first4=Natan S. | last5=Brum | first5=Arthur S. | last6=de Souza | first6=Lucy G. | last7=de Silva | first7=Rafael C. | last8=Gallo | first8=Valéria | journal=Historical Biology | year=2024 | volume=37 | issue=3 | pages=548–589 | doi=10.1080/08912963.2024.2318406| doi-access=free }}</ref>
+* ''[[Timimus]]''
+* ''[[Timurlengia]]''
+* ''[[Titanoceratops]]''
+* ''[[Titanomachya]]''<ref>{{Cite journal|last1=Pérez-Moreno |first1=A. |last2=Salgado |first2=L. |last3=Carballido |first3=J. L. |last4=Otero |first4=A. |last5=Pol |first5=D. |year=2024 |title=A new titanosaur from the La Colonia Formation (Campanian-Maastrichtian), Chubut Province, Argentina |journal=Historical Biology: An International Journal of Paleobiology |volume=37 |issue=4 |pages=792–811 |doi=10.1080/08912963.2024.2332997 |doi-access=free}}</ref>
+* ''[[Titanosaurus]]''
+* "''[[Titanosaurus montanus|Titanosaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Atlantosaurus]]''
+* ''[[Tlatolophus]]''
+* ''[[Tochisaurus]]''
+* "''[[Tomodon horrificus|Tomodon]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Diplotomodon]]''
+*''[[Tonganosaurus]]''
+* ''[[Tongnanlong]]''<ref>{{Cite journal |last1=Wei |first1=X. |last2=Tan |first2=Y. |last3=Jiang |first3=S. |last4=Ding |first4=J. |last5=Li |first5=L. |last6=Wang |first6=X. |last7=Liu |first7=Y. |last8=Wei |first8=G. |last9=Li |first9=D. |last10=Liu |first10=Y. |last11=Peng |first11=G. |last12=Zhang |first12=S. |last13=Lao |first13=C. |year=2025 |title=A new mamenchisaurid from the Upper Jurassic Suining Formation of the Sichuan Basin in China and its implication on sauropod gigantism |journal=Scientific Reports |volume=15 |issue=1 |article-number=24808 |doi=10.1038/s41598-025-09796-0 |doi-access=free |pmid=40640344 |pmc=12246415 |bibcode=2025NatSR..1524808W }}</ref>
+* ''[[Tongtianlong]]''
+* "[[Tonouchisaurus]]" – ''nomen nudum''
+* ''[[Torilion]]'' – junior synonym of ''[[Barilium]]''
+* ''[[Tornieria]]''
+* ''[[Torosaurus]]''
+[[File:Triceratops Specimen at the Houston Museum of Natural Science.JPG|thumb|Skeleton of ''[[Triceratops]]'' at the [[Houston Museum of Natural Science]]]]
+* ''[[Torvosaurus]]''
+* ''[[Tototlmimus]]''
+* ''[[Trachelosaurus]]'' – subsequently found to be a basal [[archosauromorph]]
+* ''[[Trachodon]]'' 
+* ''[[Tralkasaurus]]''
+* ''[[Transylvanosaurus]]''<ref>{{Cite journal |last1=Augustin |first1=Felix J. |last2=Bastiaans |first2=Dylan |last3=Dumbravă |first3=Mihai D. |last4=Csiki-Sava |first4=Zoltán |date=2022-11-23 |title=A new ornithopod dinosaur, Transylvanosaurus platycephalus gen. et sp. nov. (Dinosauria: Ornithischia), from the Upper Cretaceous of the Haţeg Basin, Romania |url=https://www.tandfonline.com/doi/abs/10.1080/02724634.2022.2133610 |journal=Journal of Vertebrate Paleontology |volume=42 |issue=2 |article-number=e2133610 |doi=10.1080/02724634.2022.2133610 |bibcode=2022JVPal..42E3610A |s2cid=253964320 |issn=0272-4634}}</ref>
+* ''[[Tratayenia]]''
+* ''[[Traukutitan]]''
+* ''[[Trialestes]]'' – subsequently found to be a basal [[crocodylomorph]]
+* "''[[Triassolestes]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Trialestes]]''
+* ''[[Tribelesodon]]'' – junior synonym of ''[[Tanystropheus]]'', a [[protorosaur]]
+* ''[[Triceratops]]''
+* ''[[Trierarchuncus]]''
+* ''[[Trigonosaurus]]''
+* ''[[Trimucrodon]]''
+* ''[[Trinisaura]]''
+* ''[[Triunfosaurus]]''
+* ''[[Tromerosaurus]]''<ref name="Tromerosaurus">{{Cite journal |last1=Powers |first1=Mark J. |last2=Napoli |first2=James G. |last3=Coppock |first3=Colton C. |last4=Sharpe |first4=Henry S. |last5=Garros |first5=Christiana W. |last6=Demers-Potvin |first6=Alexandre V. |last7=Raun |first7=Gorm S. |last8=Stock |first8=Jordan C. |last9=Miyashita |first9=Tetsuto |last10=Currie |first10=Philip J. |date=2026-10-02 |title=A new albertosaurine from the Oldman Formation, Alberta, Canada, illuminates ambiguity between albertosaurine and tyrannosaurine characteristics |journal=[[Journal of Vertebrate Paleontology]] |language=en |doi=10.1080/02724634.2026.2728669 |issn=0272-4634 |article-number=e2728669}}</ref>
+* ''[[Troodon]]''
+* ''[[Tsaagan]]''
+* ''[[Tsagantegia]]''
+* ''[[Tsintaosaurus]]''
+* ''[[Tuebingosaurus]]''<ref>{{Cite journal|vauthors=Regalado Fernández OR, Werneburg I |year=2022 |title=A new massopodan sauropodomorph from Trossingen Formation (Germany) hidden as {{'}} ''Plateosaurus''{{'}} for 100 years in the historical Tübingen collection |journal=Vertebrate Zoology |volume=72 |pages=771–822 |doi=10.3897/vz.72.e86348 | doi-access = free }}</ref>
+* ''[[Tugulusaurus]]''
+* ''[[Tuojiangosaurus]]''
+* ''[[Turanoceratops]]''
+* ''[[Turiasaurus]]''
+* ''[[Tylocephale]]''
+* ''[[Tylosteus]]'' – synonym of ''[[Pachycephalosaurus]]''
+* ''[[Tyrannomimus]]''<ref>{{Cite journal|last1=Hattori |first1=S. |last2=Shibata |first2=M. |last3=Kawabe |first3=S. |last4=Imai |first4=T. |last5=Nishi |first5=H. |last6=Azuma |first6=Y. |title=New theropod dinosaur from the Lower Cretaceous of Japan provides critical implications for the early evolution of ornithomimosaurs |year=2023 |journal=Scientific Reports |volume=13 |issue=1 |at=13842 |doi=10.1038/s41598-023-40804-3 |doi-access=free |pmid=37679444 |pmc=10484975 |bibcode=2023NatSR..1313842H }}</ref>
+* ''[[Tyrannosaurus]]''
+* ''[[Tyrannotitan]]''
+
+==U==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+[[File:Udanoceratops Restoration.png|thumb|Restoration of ''[[Udanoceratops]]'']]
+* ''[[Uberabatitan]]''
+* "[[Ubirajara jubatus|Ubirajara]]" – ''nomen nudum''
+* ''[[Udanoceratops]]''
+* ''[[Udelartitan]]''<ref name="Uderlartitan">{{Cite journal |last1=Soto |first1=M. |last2=Carballido |first2=J. L. |last3=Langer |first3=M. C. |last4=Silva |first4=J. C. G. Junior |last5=Montenegro |first5=F. |last6=Perea |first6=D. |year=2024 |title=Phylogenetic relationships of a new titanosaur (Dinosauria, Sauropoda) from the Upper Cretaceous of Uruguay |journal=Cretaceous Research |volume=160 |at=105894 |bibcode=2024CrRes.16005894S |doi=10.1016/j.cretres.2024.105894 |article-number=105894 |hdl=11336/237411 }}</ref>
+* ''[[Ugrosaurus]]'' – junior synonym of ''[[Triceratops]]''
+* ''[[Ugrunaaluk]]'' – junior synonym of ''[[Edmontosaurus]]''
+* ''[[Uintasaurus]]'' – junior synonym of ''[[Camarasaurus]]''
+* ''[[Ultrasauros]]'' – junior synonym of ''[[Supersaurus]]''
+* "''[[Ultrasauros|Ultrasaurus]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, renamed ''[[Ultrasauros]]'' which is now a junior synonym of ''[[Supersaurus]]''
+* ''[[Ultrasaurus]]''
+* ''[[Ulughbegsaurus]]''<ref>{{cite journal | vauthors = Tanaka K, Anvarov OU, Zelenitsky DK, Ahmedshaev AS, Kobayashi Y | title = A new carcharodontosaurian theropod dinosaur occupies apex predator niche in the early Late Cretaceous of Uzbekistan | journal = Royal Society Open Science | volume = 8 | issue = 9 | article-number = 210923 | year = 2021 | doi = 10.1098/rsos.210923 | pmid = 34527277 | pmc = 8424376 | bibcode = 2021RSOS....810923T | doi-access = free }}</ref>
+* "[[Umarsaurus]]" – ''nomen nudum''; ''[[Barsboldia]]''
+* ''[[Unaysaurus]]''
+* ''[[Unenlagia]]''
+* ''[[Unescoceratops]]''
+* "[[Unicerosaurus]]" – ''nomen nudum'', subsequently found to be a [[fish]]
+* ''[[Unquillosaurus]]''
+* ''[[Uragasaurus]]''<ref>{{Cite journal |last1=Nilpanapan |first1=Apirut |last2=Manitkoon |first2=Sita |last3=Suteethorn |first3=Varavudh |author3-link=Varavudh Suteethorn |last4=Lauprasert |first4=Komsorn |date=2026-07-08 |title=A new mamenchisaurid sauropod from the Lower Phu Kradung Formation, Upper Jurassic of northeastern Thailand |journal=[[Scientific Reports]] |language=en |volume=16 |issue=1 |article-number=21205 |doi=10.1038/s41598-026-49822-3 |issn=2045-2322 |doi-access=free |pmid=42420324 |pmc=13346820 |bibcode=2026NatSR..1621205N }}</ref>
+* ''[[Urbacodon]]''
+* ''[[Uriash]]''<ref name=DMCU25/>
+* ''[[Utahceratops]]''
+* ''[[Utahraptor]]''
+* ''[[Uteodon]]''
+* ''[[Utetitan]]''<ref name="Utetitan">{{Cite journal |last1=Paul |first1=Gregory S. |author1-link=Gregory S. Paul |date=2025-10-07 |title=Stratigraphic and anatomical evidence for multiple titanosaurid dinosaur taxa in the Late Cretaceous (Campanian-Maastrichtian) of southwestern North America |url=https://giw.utahgeology.org/giw/index.php/GIW/article/view/156 |journal=Geology of the Intermountain West |volume=12 |pages=201–220 |doi=10.31711/giw.v12.pp201-220}}</ref>
+
+==V==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Vagaceratops]]''
+* ''[[Vahiny]]''
+* ''[[Valdoraptor]]'' – possible synonym of ''[[Thecocoelurus]]''
+* ''[[Valdosaurus]]''
+* ''[[Vallibonavenatrix]]''
+* ''[[Variraptor]]''
+* ''[[Vayuraptor]]''
+* ''[[Vectaerovenator]]''
+* ''[[Vectensia]]'' – junior synonym of ''[[Polacanthus]]'' or ''[[Hylaeosaurus]]''
+* ''[[Vectidromeus]]''<ref>{{Cite journal |last1=Longrich |first1=Nicholas R. |last2=Martill |first2=David M. |last3=Munt |first3=Martin |last4=Green |first4=Mick |last5=Penn |first5=Mark |last6=Smith |first6=Shaun |date=2023-09-13 |title=Vectidromeus insularis, a new hypsilophodontid dinosaur from the Lower Cretaceous Wessex Formation of the Isle of Wight, England |url=https://www.sciencedirect.com/science/article/pii/S0195667123002355 |journal=Cretaceous Research |volume=154 |article-number=105707 |doi=10.1016/j.cretres.2023.105707 |issn=0195-6671|url-access=subscription }}</ref>
+* ''[[Vectipelta]]''<ref name="Vectipelta">{{Cite journal |last1=Pond |first1=Stuart |last2=Strachan |first2=Sarah-Jane |last3=Raven |first3=Thomas J. |last4=Simpson |first4=Martin I. |last5=Morgan |first5=Kirsty |last6=Maidment |first6=Susannah C. R. |author-link6=Susannah Maidment |date=2023-01-01 |title=''Vectipelta barretti'', a new ankylosaurian dinosaur from the Lower Cretaceous Wessex Formation of the Isle of Wight, UK |url=https://figshare.com/articles/journal_contribution/23528329 |journal=Journal of Systematic Palaeontology |language=en |volume=21 |issue=1 |article-number=2210577 |bibcode=2023JSPal..2110577P |doi=10.1080/14772019.2023.2210577 |issn=1477-2019 |s2cid=259393929 |url-access=subscription}}</ref>
+* ''[[Vectiraptor]]''<ref>{{Cite journal|last1=Longrich|first1=Nicholas R.|last2=Martill|first2=David M.|last3=Jacobs|first3=Megan L.|date=2021-12-17|title=A new dromaeosaurid dinosaur from the Wessex Formation (Lower Cretaceous, Barremian) of the Isle of Wight, and implications for European palaeobiogeography|url=https://www.sciencedirect.com/science/article/pii/S0195667121003712|journal=Cretaceous Research|volume=134 |language=en|article-number=105123|doi=10.1016/j.cretres.2021.105123|s2cid=245324247|issn=0195-6671|url-access=subscription}}</ref>
+[[File:Velociraptor Restoration.png|thumb|Life restoration of ''[[Velociraptor]]'']]
+* ''[[Vectisaurus]]'' – junior synonym of ''[[Mantellisaurus]]''
+* "[[Vectispinus]]" – ''nomen nudum''
+* ''[[Velafrons]]''
+* ''[[Velocipes]]''
+* ''[[Velociraptor]]''
+* ''[[Velocisaurus]]''
+* ''[[Venaticosuchus]]'' – subsequently found to be a non-dinosaurian [[archosaur]]
+* ''[[Venenosaurus]]''
+* ''[[Vespersaurus]]''
+* ''[[Veterupristisaurus]]''
+* ''[[Viavenator]]''
+* "[[List of informally named dinosaurs#Vitakridrinda|Vitakridrinda]]" – ''nomen nudum''
+* "[[Vitakrisaurus]]" – ''nomen nudum''
+* ''[[Vitosaura]]''<ref name="Vitosaura">{{Cite journal |last1=Jiménez Velandia |first1=Harold |last2=Ezcurra |first2=Martín D. |author-link2=Martín Ezcurra |last3=Hechenleitner |first3=E. Martín |last4=Basilici |first4=Giorgio |last5=Martinelli |first5=Agustín G. |last6=Fiorelli |first6=Lucas E. |year=2025 |title=A new Late Cretaceous abelisaurid species from La Rioja Province, northwestern Argentina |url=https://www.ameghiniana.org.ar/index.php/ameghiniana/libraryFiles/downloadPublic/147 |journal=[[Ameghiniana]] |volume=65 |issue=1 |pages=1–23 |issn=0002-7014}}</ref>
+* ''[[Vividavenatrix]]''<ref>{{Cite journal|last1=Fabbri |first1=M. |last2=Nebreda |first2=S. M. |last3=Napoli |first3=J. G. |last4=Foster |first4=W. |last5=Lee |first5=N. |last6=Chinzorig |first6=T. |last7=Wiemann |first7=J. |last8=Ruebenstahl |first8=A. |last9=Cruz-Vega |first9=E. J. |last10=Cooper |first10=C. |last11=Leibstein |first11=M. |last12=Auditore |first12=M. |last13=Shinya |first13=A. |last14=Bhullar |first14=B.-A. S. |last15=Shubin |first15=N. H. |last16=O'Connor |first16=J. K. |last17=Norell |first17=M. A. |year=2026 |title=New short-armed troodontid sheds light on the mosaic assembly of the diverse theropod body plan |journal=Proceedings of the National Academy of Sciences of the United States of America |volume=123 |issue=51 |article-number=e2614965123 |doi=10.1073/pnas.2614965123 |doi-access=free }}</ref>
+* ''[[Volgatitan]]''
+* ''[[Volkheimeria]]''
+* ''[[Vouivria]]''
+* ''[[Vulcanodon]]''
+
+==W==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Wadhurstia]]'' – junior synonym of ''[[Hypselospinus]]''
+* ''[[Wakinosaurus]]''
+* ''[[Walgettosuchus]]'' – possible synonym of ''[[Rapator]]''
+* "''[[Walkeria maleriensis|Walkeria]]''" – [[International Code of Zoological Nomenclature|preoccupied]] name, now known as ''[[Alwalkeria]]'' 
+* "[[Walkersaurus]]" – ''nomen nudum''; ''[[Duriavenator]]''
+* ''[[Wamweracaudia]]''
+* ''[[Wannanosaurus]]''
+* ''[[Weewarrasaurus]]''
+[[File:Новая реконструкция Монстра из Миндена.jpg|thumb|Life restoration of ''[[Wiehenvenator]]'']]
+* ''[[Wellnhoferia]]'' – possibly a [[bird]]; possible junior synonym of ''[[Archaeopteryx]]''
+* ''[[Wendiceratops]]''
+* ''[[Wiehenvenator]]''
+* ''[[Willinakaqe]]''
+*''[[Wintonotitan]]''
+* ''[[Wudingloong]]''<ref name="Wudingloong">{{Cite journal |last1=Wang |first1=Y.-M. |last2=Zhang |first2=Q.-N. |last3=Wang |first3=Y.-C. |last4=Xu |first4=H. |last5=Chen |first5=J. |last6=Feng |first6=Z. |last7=Xu |first7=X. |last8=Wang |first8=T. |last9=You |first9=H.-L. |year=2025 |title=A new Early Jurassic dinosaur represents the earliest-diverging and oldest sauropodomorph of East Asia |journal=[[Scientific Reports]] |volume=15 |issue=1 |article-number=26749 |doi=10.1038/s41598-025-12185-2 |doi-access=free |pmid=40702136 |pmc=12287354 |bibcode=2025NatSR..1526749W }}</ref>
+* ''[[Wuerhosaurus]]''
+* ''[[Wulagasaurus]]''
+* ''[[Wulatelong]]''
+* "[[Wulatesaurus]]" – ''nomen nudum''; ''[[Bannykus]]''
+* ''[[Wulong bohaiensis|Wulong]]''
+* ''[[Wyleyia]]'' – possibly a [[bird]]
+* "[[Wyomingraptor]]" – ''nomen nudum''; synonym of ''[[Allosaurus]]''
+
+==X==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Xenoceratops]]''
+* ''[[Xenoposeidon]]''
+* ''[[Xenotarsosaurus]]''
+* ''[[Xenovenator]]''<ref name="Xenovenatorv">{{Cite journal |last1=Rivera-Sylva |first1=Hector E. |last2=Aguillón-Martinez |first2=Martha C. |last3=Flores-Ventura |first3=Jose |last4=Sánchez-Uribe |first4=Ivan E. |last5=Guzman-Gutierrez |first5=Jose Ruben |last6=Longrich |first6=Nicholas R. |date=January 9, 2026 |title=A thick-skulled troodontid theropod from the Late Cretaceous of Mexico |journal=Diversity |language=en |volume=18 |issue=1 |page=38 |doi=10.3390/d18010038 |issn=1424-2818 |doi-access=free |bibcode=2026Diver..18...38R }}</ref>
+* ''[[Xiangyunloong]]''<ref>{{Cite journal|last1=Hu |first1=S.-B. |last2=Wang |first2=Y.-C. |last3=Mo |first3=X. |last4=Wang |first4=X.-Q. |last5=Zeng |first5=W.-T |last6=Wang |first6=T. |last7=Sun |first7=Z.-B |last8=Dong |first8=Q.-X. |last9=Guan |first9=Q. |last10=Lu |first10=Y.-H |last11=Zang |first11=Y.-S. |last12=Bing |first12=Y. |last13=Wang |first13=Y.-M |last14=You |first14=H.-L |year=2026 |title=A new sauropodomorph dinosaur from the Lower Jurassic Fengjiahe Formation of Dali of Yunnan Province, China |journal=Royal Society Open Science |volume=13 |issue=3 |article-number=252219 |doi=10.1098/rsos.252219 |doi-access=free |bibcode=2026RSOS...1352219H }}</ref>
+* ''[[Xianshanosaurus]]''
+* ''[[Xiaosaurus]]''
+[[File:Xiongguanlong NT.jpg|thumb|Life reconstruction of ''[[Xiongguanlong]]'']]
+* ''[[Xiaotingia]]''
+* "[[Xinghesaurus]]" – ''nomen nudum''
+* ''[[Xingtianosaurus]]''
+* ''[[Xingxiulong]]''
+* ''[[Xinjiangovenator]]''
+* ''[[Xinjiangtitan]]''
+* ''[[Xiongguanlong]]''
+* ''[[Xixianykus]]''
+* ''[[Xixiasaurus]]''
+* ''[[Xixiposaurus]]''
+* ''[[Xiyunykus]]''
+* ''[[Xuanhanosaurus]]''
+* ''[[Xuanhuaceratops]]''
+* "[[Xuanhuasaurus]]" – ''nomen nudum''; ''[[Xuanhuaceratops]]''
+* ''[[Xunmenglong]]''
+* ''[[Xuwulong]]''
+
+==Y==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Yaleosaurus]]'' – junior synonym of ''[[Anchisaurus]]''
+* ''[[Yamaceratops]]''
+* ''[[Yamanasaurus]]''
+* ''[[Yamatosaurus]]''
+* ''[[Yanbeilong]]''<ref name="Yanbeilong">{{Cite journal |last1=Jia |first1=Lei |last2=Li |first2=Ning |last3=Dong |first3=Liyang |last4=Shi |first4=Jianru |last5=Kang |first5=Zhishuai |last6=Wang |first6=Suozhu |last7=Xu |first7=Shichao |last8=You |first8=Hailu |date=2024-01-31 |title=A new stegosaur from the late Early Cretaceous of Zuoyun, Shanxi Province, China |journal=[[Historical Biology]] |volume=37 |issue=2 |language=en |pages=420–429 |doi=10.1080/08912963.2024.2308214 |issn=0891-2963}}</ref>
+* ''[[Yandusaurus]]''
+* ''[[Yangchuanosaurus]]''
+* ''[[Yantaloong]]''<ref name="Yantaloong">{{Cite journal |last1=Zhang |first1=Xiao-Qin |last2=Wang |first2=Ya-Ming |last3=Wang |first3=Zhen-Ji |last4=Wang |first4=Yan-Chao |last5=Wang |first5=Tao |last6=Wang |first6=Guo-Fu |last7=Zou |first7=Yi |last8=Dong |first8=Qi-Xing |last9=Su |first9=Xing |last10=Jiang |first10=Hua |last11=Wang |first11=Yan-Jun |last12=You |first12=Hai-Lu |date=2026-02-03 |title=The first turiasaurian sauropod (Dinosauria: Eusauropoda) from East Asia |journal=Zoological Journal of the Linnean Society |language=en |volume=206 |issue=2 |article-number=zlaf201 |doi=10.1093/zoolinnean/zlaf201 |issn=0024-4082}}</ref>
+* ''[[Yaverlandia]]'' – possibly non-dinosaurian<ref name="Naish&Sweetman2026">{{Cite journal |last1=Naish |first1=Darren |last2=Sweetman |first2=Steven C. |date=2026-03-16 |title=A second specimen of the enigmatic Wealden reptile ''Yaverlandia'' |journal=[[Proceedings of the Geologists' Association]] |volume=137 |issue=3 |language=en |article-number=101179 |doi=10.1016/j.pgeola.2026.101179 |bibcode=2026PrGA..13701179N }}</ref>
+* ''[[Yehuecauhceratops]]''
+* ''[[Yeneen]]''<ref name="Yeneen">{{Cite journal|last1=Filippi |first1=L. S. |last2=Bellardini |first2=F. |last3=Carballido |first3=J. I. |last4=Méndez |first4=A. H. |last5=Garrido |first5=A. C. |date=2026-01-12 |title=''Yeneen houssayi'' gen. et sp. nov. and an overview of the sauropod titanosaurian diversity from Cerro Overo – La Invernada area (Bajo de la Carpa Formation, Santonian), North Patagonia, Argentina |journal=[[Historical Biology: An International Journal of Paleobiology]] |volume=38 |issue=8 |pages=2652–2688 |doi=10.1080/08912963.2025.2584707 |bibcode=2026HBio...38.2652F }}</ref>
+* "[[Yezosaurus]]" – ''nomen nudum''; subsequently found to be a junior synonym of the [[mosasaur]] ''[[Taniwhasaurus]]''
+* ''[[Yi (dinosaur)|Yi]]'' 
+* "[[Yibinosaurus]]" – ''nomen nudum''
+[[File:Yangchuanosaurus NT small.jpg|thumb|Life restoration of ''[[Yangchuanosaurus]]'']]
+* ''[[Yimenosaurus]]''
+* ''[[Yingshanosaurus]]''
+* ''[[Yinlong]]''
+* ''[[Yixianosaurus]]'' 
+* ''[[Yizhousaurus]]'' 
+* ''[[Yongjinglong]]''
+* ''[[Ypupiara]]''<ref>{{Cite journal|last1=Brum|first1=Arthur S.|last2=Pêgas|first2=Rodrigo V.|last3=Bandeira|first3=Kamila L. N.|last4=Souza|first4=Lucy G.|last5=Campos|first5=Diogenes A.|last6=Kellner|first6=Alexander W. A.|date=November 2021|editor-last=Benson|editor-first=Roger|title=A new unenlagiine (Theropoda, Dromaeosauridae) from the Upper Cretaceous of Brazil|url=https://onlinelibrary.wiley.com/doi/10.1002/spp2.1375|journal=Papers in Palaeontology|language=en|volume=7|issue=4|pages=2075–2099|doi=10.1002/spp2.1375|bibcode=2021PPal....7.2075B |s2cid=238854675 |issn=2056-2799|url-access=subscription}}</ref>
+* ''[[Yuanmouraptor]]''<ref name="Yuanmouraptor">{{Cite journal |last1=Zou |first1=Yi |last2=Chen |first2=Li |last3=Wang |first3=Tao |last4=Wang |first4=Guo-Fu |last5=Zhang |first5=Wei-Gang |last6=Zhang |first6=Xiao-Qin |last7=Wang |first7=Zhen-Ji |last8=Wu |first8=Xiao-Chun |last9=You |first9=Hai-Lu |date=2025-04-02 |title=A new metriacanthosaurid theropod dinosaur from the Middle Jurassic of Yunnan Province, China |journal=[[PeerJ]] |language=en |volume=13 |article-number=e19218 |doi=10.7717/peerj.19218 |issn=2167-8359 |doi-access=free|pmid=40191750 |pmc=11971988 |bibcode=2025PeerJ..1319218Z }}</ref>
+* ''[[Yuanmousaurus]]''
+* ''[[Yuanyanglong]]''<ref name="Yuanyanglong">{{Cite journal |last1=Hao |first1=Mingze |last2=Li |first2=Zhiyu |last3=Wang |first3=Zhili |last4=Wang |first4=Shuqiong |last5=Ma |first5=Feimin |last6=Qinggele |last7=King |first7=J. Logan |last8=Pei |first8=Rui |last9=Zhao |first9=Qi |last10=Xu |first10=Xing |date=2024-10-24 |title=A new oviraptorosaur from the Lower Cretaceous Miaogou Formation of western Inner Mongolia, China |url=https://linkinghub.elsevier.com/retrieve/pii/S0195667124001964 |journal=[[Cretaceous Research]] |volume=167 |language=en |article-number=106023 |issue=in press |doi=10.1016/j.cretres.2024.106023|url-access=subscription }}</ref>
+* ''[[Yueosaurus]]''
+* ''[[Yulong mini|Yulong]]''
+* ''[[Yunganglong]]''
+* ''[[Yunmenglong]]''
+* ''[[Yunnanosaurus]]''
+* "[[Yunxianosaurus]]" – ''nomen nudum''
+* ''[[Yunyangosaurus]]''
+* ''[[Yurgovuchia]]''
+* ''[[Yutyrannus]]''
+* ''[[Yuxisaurus]]''<ref>{{Cite journal |last1=Yao |first1=X. |last2=Barrett |first2=P. M. |last3=Lei |first3=Y. |last4=Xu |first4=X. |last5=Bi |first5=S. |year=2022 |title=A new early-branching armoured dinosaur from the Lower Jurassic of southwestern China |journal=[[eLife]] |volume=11 |article-number=e75248 |doi=10.7554/eLife.75248|pmid=35289749 |pmc=8929930 |s2cid=247452893 |doi-access=free }}</ref>
+* ''[[Yuzhoulong]]''<ref>{{cite journal |vauthors=Dai H, Tan C, Xiong C, Ma Q, Li N, Yu H, Wei Z, Wang P, Yi J, Wei G, You H, Ren X |year=2022 |title=New macronarian from the Middle Jurassic of Chongqing, China: phylogenetic and biogeographic implications for neosauropod dinosaur evolution |journal=Royal Society Open Science |volume=9 |issue=11 |article-number=220794 |bibcode=2022RSOS....920794D |doi=10.1098/rsos.220794 |pmc=9627447 |pmid=36340515 |doi-access=free}}</ref>
+
+==Z==
+{| id="toc" border="0"
+! {{MediaWiki:Toc}}:
+| [[#A|A]] [[#B|B]] [[#C|C]] [[#D|D]] [[#E|E]] [[#F|F]] [[#G|G]] [[#H|H]] [[#I|I]] [[#J|J]] [[#K|K]] [[#L|L]] [[#M|M]] [[#N|N]] [[#O|O]] [[#P|P]] [[#Q|Q]] [[#R|R]] [[#S|S]] [[#T|T]] [[#U|U]] [[#V|V]] [[#W|W]] [[#X|X]] [[#Y|Y]] [[#Z|Z]] – [[#See also|See also]]__NOTOC__
+|}
+* ''[[Zalmoxes]]''
+* ''[[Zanabazar junior|Zanabazar]]''
+* ''[[Zanclodon]]'' – subsequently found to be non-dinosaurian
+* ''[[Zapalasaurus]]''
+* ''[[Zapsalis]]''
+* ''[[Zaraapelta]]''
+* ''[[Zatomus]]'' – subsequently found to be a non-dinosaurian [[archosaur]]
+* ''[[Zavacephale]]''<ref name="Zavacephale">{{Cite journal |last1=Chinzorig |first1=Tsogtbaatar |last2=Takasaki |first2=Ryuji |last3=Yoshida |first3=Junki |last4=Tucker |first4=Ryan T. |last5=Buyantegsh |first5=Batsaikhan |last6=Mainbayar |first6=Buuvei |last7=Tsogtbaatar |first7=Khishigjav |last8=Zanno |first8=Lindsay E. |author-link8=Lindsay Zanno |date=September 17, 2025 |title=A domed pachycephalosaur from the early Cretaceous of Mongolia |journal=[[Nature (journal)|Nature]] |volume=646 |issue=8087 |language=en |pages=1138–1145 |doi=10.1038/s41586-025-09213-6 |pmid=40963012 |bibcode=2025Natur.646.1138C |issn=1476-4687}}</ref>
+* ''[[Zby]]''
+* ''[[Zephyrosaurus]]''
+* ''[[Zhanghenglong]]''
+* ''[[Zhejiangosaurus]]''
+* ''[[Zhenyuanlong]]''
+[[File:Zby NT small.jpg|thumb|Life restoration of ''[[Zby]]'']]
+* ''[[Zhongjianosaurus]]''
+* ''[[Zhongornis]]'' – subsequently found to be a [[bird]]
+* ''[[Zhongyuansaurus]]'' – possible junior synonym of ''[[Gobisaurus]]''
+* ''[[Zhuchengceratops]]''
+* ''[[Zhuchengosaurus]]'' – junior synonym of ''[[Shantungosaurus]]''
+* ''[[Zhuchengtitan]]''
+* ''[[Zhuchengtyrannus]]''
+* ''[[Ziapelta]]''
+* ''[[Zigongosaurus]]'' 
+* ''[[Zizhongosaurus]]''
+* ''[[Zuniceratops]]''
+* "[[Zunityrannus]]" – ''nomen nudum'', ''[[Suskityrannus]]''
+* ''[[Zuolong]]''
+* ''[[Zuoyunlong]]''
+* ''[[Zupaysaurus]]''
+* ''[[Zuul]]''
+
+==See also==
+{{Portal|Dinosaurs}}
+{{Div col}}
+* [[Dinosaur classification]]
+* [[List of informally named dinosaurs]]
+* [[List of dinosaur ichnogenera]]
+* [[List of fossil bird genera]]
+* [[List of birds]] {{small|(orders and families)}}
+* [[List of bird genera]]
+* [[List of ichthyosauromorph genera]]
+* [[List of plesiosaur genera]]
+* [[List of Mesozoic birds]]
+* [[List of mosasaur genera]]
+* [[List of pterosaur genera]]
+* [[List of South American dinosaurs]]
+* [[List of North American dinosaurs]]
+* [[List of African dinosaurs]]
+* [[List of Asian dinosaurs]]
+* [[List of European dinosaurs]]
+* [[List of Indian and Madagascan dinosaurs]]
+* [[List of Australian and Antarctic dinosaurs]]
+{{Div col end}}
+
+== Notes ==
+* Most uncited genus names are taken from Olshevsky's "Dinosaur Genera List".<ref name="Olshevsky"/> Non-dinosaur [[dinosauromorphs]] and non-[[avebrevicauda]]n avialans are also listed by Olshevsky, but are omitted from this list as they are not considered "non-avian dinosaurs" in most published sources.
+
+== References ==
+{{Reflist|30em}}
+
+== Further reading ==
+* Lambert, D. (1993). "A to Z of Dinosaurs" In: ''The Ultimate Dinosaur Book''. Dorling Kindersley, 192 pp.&nbsp;{{ISBN|0-7513-0047-0}}
+* Olshevsky, G. (1995–2021). [http://www.polychora.com/dinolist.html Dinosaur Genera List] {{Webarchive|url=https://web.archive.org/web/20110715102453/http://www.polychora.com/dinolist.html |date=2011-07-15 }}. Retrieved July 30, 2013.
+* Walters, M. & J. Paker (1995). ''Dictionary of Prehistoric Life''. Claremont Books. {{ISBN|1-85471-648-4}}.
+* Weishampel, D.B., P. Dodson & H. Osmólska (eds.) (2004). ''The Dinosauria, Second Edition''. University of California Press, 861 pp.&nbsp;{{ISBN|0-520-24209-2}}.
+{{Portal bar|Animals|Paleontology |Reptiles|Dinosaurs}}
+{{Authority control}}
+{{Featured list}}
+
+{{DEFAULTSORT:List Of Dinosaurs}}
+[[Category:Lists of dinosaurs|*]]
+[[Category:Lists of prehistoric animal genera (alphabetic)|Dinosaurs]]

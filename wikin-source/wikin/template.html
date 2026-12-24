@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wikin — brew an obscure answer</title>
+<style>
+/* Libertinus Serif (SIL OFL 1.1), the maintained Linux Libertine fork used for Wikipedia's wordmark */
+@font-face{font-family:'WikiSerif';font-weight:700;src:url(data:font/woff2;base64,/*FONT*/) format('woff2')}
+:root{--bg:#241208;--panel:rgba(36,18,8,.84);--ink:#fff1d6;--dim:#d9b88a;--green:#ffb347;--gold:#ffd24a;--pink:#ff7a5a}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.4 "Courier New",ui-monospace,monospace;font-weight:700}
+canvas{image-rendering:pixelated;image-rendering:crisp-edges;display:block}
+#scene{position:fixed;inset:0;width:100vw;height:100vh;object-fit:cover;object-position:50% 60%;z-index:0}
+#ui{position:relative;z-index:1;min-height:100vh;display:flex;justify-content:space-between;align-items:stretch;gap:16px;padding:16px;pointer-events:none}
+#ui>section{pointer-events:auto;width:min(380px,100%)}
+#top{position:absolute;top:10px;left:16px;right:16px;display:flex;align-items:center;gap:20px;pointer-events:none}
+#top>*{pointer-events:auto}
+#left,#right{align-self:flex-end}
+#left .box,#right .box{margin-bottom:0}
+#left>*+*,#right>*+*{margin-top:10px}
+h1 .bigw{font-size:1.45em;line-height:0;margin-right:1px}
+h1 .w{font-family:'WikiSerif','Libertinus Serif','Linux Libertine',Georgia,serif;font-size:1.3em;letter-spacing:1px}
+h1{margin:0;font-size:32px;letter-spacing:4px;color:var(--green);text-shadow:4px 4px 0 #6b2a0a}
+#name h1{line-height:1.12}#ver{font-size:11px;line-height:1;color:var(--dim);margin:1px 0 0 5px}
+.sub{color:var(--dim);margin:0 0 8px;font-size:14px}
+.box{background:var(--panel);border:4px solid #7a4a22;padding:10px;margin:10px 0}
+#hist{width:100%;image-rendering:auto;background:#1a0d06;border:4px solid #7a4a22}
+form{display:flex;gap:8px;position:relative}
+input{flex:1;min-width:0;font:inherit;padding:10px;background:#1a0d06;color:var(--ink);border:4px solid #7a4a22;outline:none}
+input:focus{border-color:var(--green)}
+button{font:inherit;padding:10px 16px;background:var(--green);color:#2a1206;border:0;box-shadow:0 4px 0 #a8641a;cursor:pointer;text-transform:uppercase}
+button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
+#sugg{position:absolute;left:0;right:90px;top:100%;background:#1a0d06;border:4px solid #7a4a22;z-index:5;display:none}
+#sugg div{padding:6px 10px;cursor:pointer}#sugg div:hover,#sugg .on{background:#5a3418}
+.msg{min-height:1.4em;color:var(--pink)}
+.row{display:flex;justify-content:space-between;gap:8px;padding:4px 0;border-bottom:2px dashed #7a4a22}
+.row:last-child{border:0}.score{color:var(--gold)}
+.total{font-size:22px;color:var(--gold)}
+.small{color:var(--dim);font-size:13px}
+.note{background:var(--panel);border:4px solid #7a4a22;padding:8px 10px}
+.brief{display:none}
+#how{margin-bottom:13px}#how summary{display:none}
+@media (max-width:860px){
+  /* phones: title strip, the whole cabin scene, then the answer field and the graph */
+  body{display:flex;flex-direction:column;height:auto;min-height:100%}
+  #ui{display:contents}
+  #top{order:0;position:static;justify-content:space-between;gap:10px;padding:6px 10px 8px}
+  #top h1{font-size:23px;line-height:1;text-shadow:3px 3px 0 #6b2a0a}#ver{font-size:10px;margin-left:3px}
+  #cats{display:flex;gap:6px}#cats button{font-size:12px;padding:8px 9px;margin:0!important}
+  #scene{order:1;position:static;align-self:center;width:min(100vw,106vh);height:auto;aspect-ratio:16/9;flex:none}
+  #left{order:2}#right{order:3}
+  #ui>section{width:auto;align-self:stretch;padding:0 10px}
+  #left .box,#right .box{margin-top:8px}#right{padding-bottom:16px!important}
+  .sub{font-size:13px}
+  #again{width:100%}
+  .long{display:none!important}.brief{display:block!important}
+  #how{cursor:default}#how summary{display:list-item;cursor:pointer}#how[open] summary{margin-bottom:6px}
+}
+/* upright phones: the cabin sits behind the answer window, with the graph right after it */
+@media (max-width:860px) and (orientation:portrait){
+  :root{--u:calc(140vw / 240);--bar:50px} /* one scene pixel; 171 of 240 columns show: jars to window */
+  body{display:block;background:#2a170c}
+  #ui{display:block;position:relative;padding:0;min-height:100vh;min-height:100svh}
+  #top{height:var(--bar);padding:4px 10px 0}
+  #scene{position:absolute;inset:auto;top:var(--bar);left:0;width:100vw;height:calc(135*var(--u));aspect-ratio:auto;object-fit:cover;object-position:48% 50%}
+  #ui>#left{position:relative;display:flex;flex-direction:column;padding:calc(124*var(--u)) 12px 0;padding-top:clamp(124*var(--u),100svh - 480px,134*var(--u))}
+  #ui::before{content:"";position:absolute;z-index:-1;inset:calc(var(--bar) + 135*var(--u)) 0 0;background:var(--floor) calc(-33*var(--u)) calc(-7*var(--u))/calc(36*var(--u)) calc(12*var(--u));image-rendering:pixelated}
+  #left .box{margin-top:0}
+  #ui>#right{padding:0 12px 16px}
+}
+</style></head><body>
+<canvas id="scene" width="240" height="135"></canvas>
+<div id="ui">
+<div id="top">
+ <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v/*VERSION*/</div></div>
+ <div id="cats"></div>
+</div>
+<section id="left">
+ <div class="box">
+  <p class="sub" id="sub"></p>
+  <form id="f" autocomplete="off"><input id="q" placeholder="Name a dinosaur genus…" autofocus><button>Brew</button><div id="sugg"></div></form>
+  <div class="msg" id="msg"></div>
+  <div id="log"></div>
+  <div class="total" id="total"></div>
+ </div>
+ <button id="again" style="display:none">Brew again</button>
+</section>
+<section id="right">
+ <div class="box"><div class="small long" style="margin-bottom:6px"><span id="histcap"></span></div>
+ <canvas id="hist" width="640" height="256"></canvas><div id="ticks" style="position:relative;height:1.3em;font-size:12px;color:var(--dim)"></div><div class="small long" style="text-align:center">inbound Wikipedia links → (obscure on the left, famous on the right)</div><div class="small brief"><div style="display:flex;justify-content:space-between"><span>← obscure</span><span>links</span><span>famous →</span></div></div></div>
+ <details id="how" class="small note"><summary>How scoring works</summary>Score = % of <span id="catnoun"></span> that are <i>more</i> linked than your answer (higher = more obscure). <span id="catnote"></span></details>
+</section>
+</div>
+<script>
+const CATS=/*DATA*/null, ROUNDS=5;
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]/g,"");
+let cat,pages,links,N,aliasMap,sorted,NB=40,maxL,minL,counts,names;
+const bin=x=>Math.max(0,Math.min(NB-1,Math.floor((Math.log10(Math.max(x,1))-minL)/(maxL-minL)*NB)));
+function score(i){ // % of items strictly more linked than this one (ties split)
+  const x=links[i]; let lo=0,hi=N; while(lo<hi){const m=(lo+hi)>>1; sorted[m]<x?lo=m+1:hi=m}
+  let h=lo; while(h<N&&sorted[h]===x)h++;
+  const more=N-h, tie=h-lo; return Math.round(100*(more+tie/2)/N);
+}
+function setCat(key){
+  cat=CATS[key];cat.key=key;pages=cat.pages;links=pages.map(p=>p[1]);N=pages.length;
+  aliasMap=new Map(cat.aliases.map(([n,i])=>[norm(n),i]));names=cat.aliases.map(a=>a[0]);
+  sorted=[...links].sort((a,b)=>a-b);maxL=Math.log10(Math.max(...links)+1);minL=Math.max(0,Math.log10(Math.max(1,Math.min(...links)))-0.15);
+  counts=new Array(NB).fill(0);links.forEach(x=>counts[bin(x)]++);
+  $("sub").innerHTML=`Brew <b>5 ${cat.plural}</b>. The fewer Wikipedia pages link to them, the more potent the potion.`;
+  $("histcap").textContent=`Where your guesses fall among all ${cat.label} on Wikipedia (log scale, by inbound links):`;
+  $("catnoun").textContent=cat.label;$("catnote").textContent=cat.note;$("q").placeholder=`Name ${cat.ph}…`;
+  $("ticks").innerHTML="";[1,10,100,1000,10000,100000].filter(v=>v<=Math.max(...links)*1.5&&v>=Math.pow(10,minL)*0.9).forEach(v=>{const d=document.createElement("div");d.textContent=v>=1e6?(v/1e6)+"M":v>=1000?(v/1000)+"k":v;d.style.cssText=`position:absolute;transform:translateX(-50%);left:${(16+bin(v)*3+1)/160*100}%`;$("ticks").appendChild(d)});
+  document.querySelectorAll("#cats button").forEach(b=>b.style.opacity=b.dataset.k===key?1:.45);
+  guesses=[];used=new Set();$("msg").textContent="";$("q").disabled=false;hideS();render();
+}
+var guesses=[], used=new Set(), t=0;
+const $=id=>document.getElementById(id), sc=$("scene").getContext("2d"), hc=$("hist").getContext("2d");
+// score explanation: always shown on desktop, a dropdown on phones
+const narrow=matchMedia("(max-width:860px)"),setHow=()=>{$("how").open=!narrow.matches};setHow();narrow.addEventListener("change",setHow);
+// floorboard tile, so the cabin floor carries on below the scene on phones (same pattern as buildBG)
+{const f=document.createElement("canvas");f.width=36;f.height=12;const c=f.getContext("2d"),r=(x,y,w,h,k)=>{c.fillStyle=k;c.fillRect(x,y,w,h)};
+ r(0,0,36,12,"#5a3a20");r(0,0,36,1,"#2e1b0e");r(0,6,36,1,"#2e1b0e");r(24,0,1,6,"#2e1b0e");r(6,6,1,6,"#2e1b0e");
+ [[4,3],[15,2],[30,4],[12,9],[21,10],[31,8]].forEach(([x,y])=>r(x,y,2,1,"#6d4828"));
+ document.documentElement.style.setProperty("--floor",`url(${f.toDataURL()})`)}
+// ---- pixel scene: witch's hut ----
+const W=240,H=135,FLOOR=104;
+const bg=document.createElement("canvas");bg.width=W;bg.height=H;const g=bg.getContext("2d");
+const R=(c,x,y,w,h,col)=>{c.fillStyle=col;c.fillRect(x,y,w,h)};
+// open book on the lectern, sloped toward the witch: column 0 is her (low) side, rising one pixel every two columns
+const BX=147,deskY=c=>92-(c>>1);
+function inkLine(c,i,len,far,col){const k=18-i*4;R(c,BX+k,deskY(k)-(far?7:1)-len,far?1:2,len,col)} // line 0 at the top of her page
+const LX=229; // lantern centre x (far upper right)
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const jarCols=["#ffb347","#ff7a5a","#ffd24a","#d9703a","#e8a23a"];
+function jar(c,x,y,col,fill){ // 7x10 jar
+  R(c,x+1,y,5,1,"#8a6a3a");R(c,x+2,y+1,3,1,"#c9a227");
+  R(c,x,y+2,7,8,"#3a2a24");R(c,x+1,y+3,5,6,fill?col:"#24160f");
+  if(fill){R(c,x+1,y+3,5,1,"#ffffff55")}
+  R(c,x+1,y+3,1,6,"#ffffff22");R(c,x,y+9,7,1,"#180e09");
+}
+function toad(c,x,y,p){ // p: -1 idle, else 0..1 progress of the throat-puff event
+  const T=["..ll...ll..",".lYYg.gYYl.",".gkkgggkkg.",".gldllldlg.",".gdddddddg.","..gbbbbbg..",".ggbbbbbgg.","gdggbbbggdg","gg.gg.gg.gg"];
+  const C={g:"#6f7f2a",d:"#46561a",Y:"#e8c040",k:"#1a1020",b:"#c0b070",l:"#93a540"};
+  T.forEach((row,j)=>[...row].forEach((ch,i)=>{if(ch!==".")R(c,x+i,y+j,1,1,C[ch])}));
+  // vocal sac: balloons under the chin in two pulses while the eyes squeeze to slits
+  const puff=p>=0?Math.abs(Math.sin(p*Math.PI*2))*Math.min(1,p*6)*Math.min(1,(1-p)*6):0,r=Math.round(puff*3);
+  if(r){const W=[[5,5],[5,7,5],[7,9,9,7]][r-1];
+    W.forEach((w,j)=>{R(c,x+5-(w>>1),y+5+j,w,1,j===W.length-1?"#b89a50":"#dcc67c");R(c,x+5+(w>>1),y+5+j,1,1,"#b89a50")});
+    R(c,x+3,y+5+(r>1?1:0),2,1,"#f8eeb8");
+    if(r>1){R(c,x+2,y+1,2,1,C.l);R(c,x+7,y+1,2,1,C.l)}}
+}
+function skull(c,x,y){R(c,x+1,y,5,1,"#e8e0cc");R(c,x,y+1,7,3,"#e8e0cc");R(c,x+1,y+4,5,2,"#cfc6ae");R(c,x+1,y+2,2,2,"#1a1020");R(c,x+4,y+2,2,2,"#1a1020");R(c,x+3,y+4,1,1,"#1a1020")}
+function book(c,x,y,w,h,col){R(c,x,y,w,h,col);R(c,x,y,1,h,"#ffffff33");R(c,x,y+2,w,1,"#ffd24a88");R(c,x,y+h-3,w,1,"#ffd24a88")}
+function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8,3,4,col);R(c,x+2,y+12,1,2,col);R(c,x+1,y+9,1,2,"#00000033")}
+(function buildBG(){
+  // wall planks
+  for(let x=0;x<W;x+=12){R(g,x,0,12,FLOOR,x%24?"#3f2616":"#46291a");R(g,x,0,1,FLOOR,"#22130b");R(g,x+1,0,1,FLOOR,"#5a3822")}
+  for(let i=0;i<260;i++){R(g,Math.floor(rnd()*W),Math.floor(rnd()*FLOOR),1+Math.floor(rnd()*2),1,"#2c1a0f")}
+  // ceiling beams
+  R(g,0,0,W,9,"#2a170c");R(g,0,9,W,2,"#170b05");for(let x=0;x<W;x+=40){R(g,x,0,4,9,"#1b0e06")}
+  R(g,0,5,W,1,"#3a2214");
+  // floor
+  R(g,0,FLOOR,W,H-FLOOR,"#5a3a20");
+  for(let y=FLOOR;y<H;y+=6){R(g,0,y,W,1,"#2e1b0e");for(let x=((y/6)%2)*18;x<W;x+=36)R(g,x,y,1,6,"#2e1b0e")}
+  for(let i=0;i<200;i++){R(g,Math.floor(rnd()*W),FLOOR+Math.floor(rnd()*(H-FLOOR)),2,1,"#6d4828")}
+  R(g,0,FLOOR-2,W,2,"#24130a");R(g,0,FLOOR,W,1,"#8a5c33");
+  // window
+  const wx=172,wy=20,ww=40,wh=44;
+  R(g,wx-3,wy-3,ww+6,wh+6,"#24130a");
+  // moonlit swamp: crescent moon, far treeline, mist, water, bare mossy cypress, cattails, lily pads, fireflies
+  const p=(x,y,w,h,c)=>{const x0=Math.max(0,x),y0=Math.max(0,y),x1=Math.min(ww,x+w),y1=Math.min(wh,y+h);if(x1>x0&&y1>y0)R(g,wx+x0,wy+y0,x1-x0,y1-y0,c)};
+  const sky=b=>b.forEach(([y,c],i)=>p(0,y,ww,(b[i+1]?b[i+1][0]:wh)-y,c));
+  const disc=(cx,cy,r,c)=>{for(let y=-r;y<=r;y++){const w=Math.floor(Math.sqrt(r*r+r*.6-y*y));p(cx-w,cy+y,w*2+1,1,c)}};
+  const ln=(x0,y0,x1,y1,w,c)=>{const n=Math.max(Math.abs(x1-x0),Math.abs(y1-y0))||1;for(let i=0;i<=n;i++)p(Math.round(x0+(x1-x0)*i/n),Math.round(y0+(y1-y0)*i/n),w,1,c)};
+  sky([[0,"#0e1a28"],[9,"#152838"],[16,"#1f3c46"],[23,"#315652"]]);
+  disc(27,12,8,"#1f3444");
+  for(let y=-6;y<=6;y++)for(let x=-6;x<=6;x++)if(x*x+y*y<=38&&(x-3)*(x-3)+(y+2)*(y+2)>29)p(27+x,12+y,1,1,"#f6e8b4"); // crescent moon
+  for(let x=0;x<ww;x++)p(x,26-Math.round(2*Math.abs(Math.sin(x*.55))+1.5*Math.sin(x*.21)),1,8,"#18302e");
+  p(0,31,ww,13,"#10242a");p(0,30,ww,1,"#5a7a6c");p(0,29,ww,1,"#3a5a54");
+  [[24,32,7],[25,34,6],[23,36,7],[26,38,4],[24,40,5]].forEach(([x,y,w])=>p(x,y,w,1,"#c8b880"));
+  [[5,35,6],[13,33,5],[14,39,6]].forEach(([x,y,w])=>p(x,y,w,1,"#24444a"));
+  const T="#0a1210";ln(9,8,10,33,3,T);p(7,31,7,2,T);p(5,33,11,2,T);ln(10,15,16,9,1,T);ln(16,9,17,5,1,T);ln(14,11,18,12,1,T);ln(9,12,5,6,1,T);ln(10,20,15,18,1,T);ln(9,18,4,15,1,T);
+  [[15,11,5],[17,13,4],[13,19,5],[15,18,4],[5,16,6],[7,17,4]].forEach(([x,y,h])=>p(x,y,1,h,"#3c5440"));
+  [[31,29,15],[33,26,18],[35,31,13],[28,34,10]].forEach(([x,y,h])=>{p(x,y,1,h,"#0c1a12");p(x,y,1,4,"#5a3a1e")});
+  p(18,41,5,1,"#2e5a34");p(27,42,4,1,"#2e5a34");
+  // shelves
+  const shelf=(x,y,w)=>{R(g,x,y,w,3,"#6b4524");R(g,x,y,w,1,"#9a6a3a");R(g,x,y+3,w,1,"#1b0e06");R(g,x+3,y+4,2,5,"#2a170c");R(g,x+w-5,y+4,2,5,"#2a170c")};
+  shelf(8,40,103);shelf(8,70,64);
+  // top shelf: books + skull (jars drawn dynamically at slots)
+  // mismatched books, the last one slumped against the rest
+  const tome=(x,h,w,col,bands)=>{for(let r=0;r<h;r++){const y=40-h+r;
+    R(g,x,y,w,1,bands.includes(r)?"#d8a840":col);R(g,x,y,1,1,"#ffffff33");R(g,x+w-1,y,1,1,"#00000044")}};
+  tome(9,10,4,"#8a2a1a",[2]);tome(13,13,5,"#6a3a1a",[3,4,11]);tome(18,8,3,"#a8641a",[3]);tome(21,11,3,"#4a5a3a",[1,8]);
+  ["..bbd...","lbbbd...","lbyyd...",".lybbd..",".lbbbd..",".lbbbd..","..lbbbd.","..lbyyd.","..lybbd.","...lbbbd","...lbbbd","...lbb.."]
+    .forEach((row,j)=>[...row].forEach((ch,i)=>{if(ch!==".")R(g,24+i,28+j,1,1,{l:"#c08a4e",b:"#a8622a",d:"#6e3f18",y:"#e8b848"}[ch])}));
+  skull(g,98,34);R(g,92,30,2,10,"#fff1d6");
+  // lower shelf items
+  jar(g,12,60,"#e8a23a",true);jar(g,22,60,"#ff7a5a",true);jar(g,48,60,"#d9703a",true);
+  book(g,60,56,5,14,"#8a5a1f");book(g,65,58,4,12,"#6a4a2a");
+  // lantern frame (light and flame are drawn live)
+  R(g,LX-1,8,3,1,"#c8a040");R(g,LX,9,1,4,"#2a2a34");R(g,LX-1,12,3,1,"#2a2a34");R(g,LX-2,14,5,1,"#3a3a48");R(g,LX-3,15,7,1,"#2a2a34");
+  R(g,LX-4,16,1,10,"#2a2a34");R(g,LX+4,16,1,10,"#2a2a34");R(g,LX-3,16,7,1,"#2a2a34");R(g,LX-3,25,7,1,"#2a2a34");R(g,LX-3,26,7,1,"#3a3a48");R(g,LX-2,27,5,1,"#2a2a34");
+  // rug
+  for(let x=0;x<72;x++)for(let y=0;y<10;y++){const e=(x<2||x>69||y<1||y>8);R(g,84+x,FLOOR+17+y,1,1,e?"#ffd24a":((x>>3)+(y>>1))%2?"#7a2a1a":"#a8461e")}
+  // recipe book on a wooden lectern beside the cat, sloped toward the witch (low edge on her side)
+  {const W="#8a5a2c",Wl="#b8803f",Wd="#573415",p=(x,y,w,h,c)=>R(g,x,y,w,h,c);
+   p(148,118,21,1,"#24130a");p(149,115,19,3,W);p(149,115,19,1,Wl);p(149,117,19,1,Wd);p(152,112,13,3,W);p(152,112,13,1,Wl);p(163,113,2,2,Wd); // foot
+   p(156,88,5,24,W);p(156,88,1,24,Wl);p(159,88,2,24,Wd);                                       // turned post
+   [[95,1],[103,2],[109,1]].forEach(([y,b])=>{p(156-b,y,5+2*b,3,W);p(156-b,y,5+2*b,1,Wl);p(156-b,y+2,5+2*b,1,Wd)});
+   p(153,88,11,3,Wd);p(155,91,7,1,Wd);
+   for(let c=-1;c<=22;c++){const x=BX+c,y=deskY(c),edge=c<1||c>21;
+     p(x,y+1,1,3,W);p(x,y+1,1,1,Wl);p(x,y+3,1,1,Wd);                       // board
+     p(x,y-13,1,14,"#6a1e14");p(x,y,1,1,"#4a140f");                         // cover
+     if(!edge){p(x,y-12,1,12,c===21?"#fff6da":c<3?"#d8c28e":"#f2e4ba");p(x,y-1,1,1,"#d8c28e");p(x,y-7,1,2,"#cdb684");p(x,y-6,1,1,"#94713c")}} // pages, gutter
+   for(let c=-3;c<-1;c++){const y=deskY(c);p(BX+c,y-13,1,17,c<-2?Wl:W);p(BX+c,y+3,1,1,Wd)} // ledge that stops the book sliding
+   for(let i=0;i<5;i++)inkLine(g,i,[4,3,4,3,4][i],true,"#a88a58");
+  }
+})();
+// herbs on the rod: a tight row on desktop (the title covers the left), spread across the ceiling on phones
+const herbLayer=(rod,at)=>{const cv=document.createElement("canvas");cv.width=W;cv.height=H;const g=cv.getContext("2d");
+  R(g,rod[0],9,rod[1],1,"#6b4a22");
+  const tie=(x,y)=>{R(g,x,y,1,2,"#c8a85a");R(g,x-1,y+2,3,1,"#8a6a3a")};
+  // sage bunch (grey-green leaves)
+  (function(x,y){tie(x+3,y);for(let r=0;r<12;r++){const w=2+Math.min(r,6);for(let i=0;i<w;i++){const px=x+3-(w>>1)+i;R(g,px,y+3+r,1,1,rnd()<.35?"#5a6a3a":rnd()<.5?"#8a9a6a":"#6f7f4a")}}})(at.sage,10);
+  // chili string
+  (function(x,y){R(g,x,y,1,24,"#8a6a3a");for(let k=0;k<5;k++){const yy=y+3+k*4,l=k%2?-2:1;R(g,x+l,yy,2,1,"#4a7a2a");R(g,x+l,yy+1,2,3,"#c8301a");R(g,x+l+(l<0?0:1),yy+1,1,3,"#8a1a0a");R(g,x+l,yy+4,1,1,"#c8301a")}})(at.chili,10);
+  // garlic braid
+  (function(x,y){R(g,x+1,y,2,4,"#c8a85a");for(let k=0;k<3;k++){const yy=y+4+k*4,l=k%2?-2:1;R(g,x+l,yy,4,4,"#e8dcc0");R(g,x+l,yy+3,4,1,"#b8a888");R(g,x+l+1,yy,2,1,"#fff1d6")}R(g,x+1,y+16,2,2,"#c8a85a")})(at.garlic,10);
+  // lavender bunch (dusty mauve flower spikes)
+  (function(x,y){tie(x+3,y);for(let i=0;i<7;i++){const px=x+i-0,len=8+(i%3)*2;R(g,px,y+3,1,3,"#6a7a3a");R(g,px,y+6,1,len-3,i%2?"#a8607a":"#8a4a6a");R(g,px,y+6+len-3,1,1,"#c8809a")}})(at.lavender,10);
+  // dried marigolds, heads down
+  (function(x,y){tie(x+3,y);for(let i=0;i<3;i++){const px=x+i*3;R(g,px+1,y+3,1,5+i%2,"#6a7a3a");const cy=y+8+i%2*2;R(g,px-0,cy,4,3,"#e8962a");R(g,px+1,cy+1,2,2,"#ffd24a");R(g,px,cy,1,1,"#c8601a")}})(at.marigold,10);
+  // wheat sheaf
+  (function(x,y){tie(x+3,y);for(let i=0;i<6;i++){const px=x+i,len=9+(i%2)*2;R(g,px,y+3,1,len,"#c8a03a");R(g,px,y+3+len-4,1,4,"#e8c060");R(g,px,y+3+len,1,2,"#a88020")}})(at.wheat,10);
+  return cv};
+const HERBS=herbLayer([78,92],{sage:84,marigold:96,garlic:113,wheat:128,chili:142,lavender:154}),
+      HERBSNARROW=herbLayer([36,126],{sage:39,marigold:59,garlic:80,wheat:101,chili:126,lavender:148});
+// window cross, sill and curtains, drawn over the fireflies
+const WINFRONT=(()=>{const cv=document.createElement("canvas");cv.width=W;cv.height=H;const g=cv.getContext("2d");const wx=172,wy=20,ww=40,wh=44;
+  // window cross + sill
+  R(g,wx+ww/2-1,wy,2,wh,"#24130a");R(g,wx,wy+wh/2-1,ww,2,"#24130a");
+  R(g,wx-5,wy+wh+3,ww+10,3,"#5a3822");R(g,wx-5,wy+wh+6,ww+10,1,"#22130b");
+  // curtains: two panels tied back, joined across the top by a scalloped valance
+  const CUR="#8a2a1a",CURd="#6a1f14",CURl="#aa3a22";
+  for(let y=0;y<wh+4;y++){const o=Math.round(1.5*Math.sin(y/4)),flare=y>26?Math.min(3,(y-26)>>2):0,nar=(y>18&&y<28)?2:0;
+    const lw=8+o+flare-nar,rw=8+o+flare-nar;
+    R(g,wx-5,wy-3+y,lw,1,CUR);R(g,wx+ww+5-rw,wy-3+y,rw,1,CUR);
+    R(g,wx-5,wy-3+y,1,1,CURl);R(g,wx+ww+4,wy-3+y,1,1,CURd);
+    if(y%4===1){R(g,wx-3,wy-3+y,1,1,CURd);R(g,wx+ww+1,wy-3+y,1,1,CURd)}}
+  // tiebacks
+  R(g,wx-5,wy+22,7,2,"#e8c060");R(g,wx+ww-2,wy+22,7,2,"#e8c060");
+  // valance across the top, scalloped lower edge
+  for(let x=-5;x<ww+5;x++){const d=4+Math.round(2*Math.abs(Math.sin((x+5)*Math.PI/8)));R(g,wx+x,wy-3,1,d,CUR);R(g,wx+x,wy-3,1,1,CURl);R(g,wx+x,wy-3+d-1,1,1,CURd)}
+  R(g,wx-7,wy-6,ww+14,3,"#3a2214");R(g,wx-8,wy-6,2,3,"#c8a040");R(g,wx+ww+6,wy-6,2,3,"#c8a040");
+  return cv})();
+// fireflies wander slowly on their own loops and pulse: [x,y,range x,range y,speed,phase] relative to the window
+const FLIES=[[13,28,5,3,.31,0],[22,27,7,4,.23,2.1],[17,37,6,3,.27,4.4],[28,25,4,5,.19,1.3],[26,38,6,3,.35,5.2],[12,35,3,4,.22,3.3]];
+function fireflies(sec){
+  for(const [fx,fy,ax,ay,v,ph] of FLIES){
+    const x=172+Math.round(fx+ax*(.7*Math.sin(sec*v+ph)+.3*Math.sin(sec*v*2.7+ph*3))),
+          y=20+Math.round(fy+ay*(.7*Math.cos(sec*v*1.3+ph*2)+.3*Math.sin(sec*v*3.1+ph))),
+          glow=.5+.5*Math.sin(sec*(1.1+v*3)+ph*4);
+    if(glow>.55){sc.globalAlpha=(glow-.55)*.8;R(sc,x-1,y,3,1,"#e4f070");R(sc,x,y-1,1,3,"#e4f070")}
+    sc.globalAlpha=.35+.65*glow;R(sc,x,y,1,1,"#eef880");sc.globalAlpha=1}
+}
+// witch (procedural; her arms and spoon are drawn separately, over the pot)
+function drawWitch(c,x,y){
+  const f=(a,b,w,h,col)=>R(c,x+a,y+b,w,h,col);
+  // hat
+  f(10,0,4,3,"#5a1a14");f(8,3,8,3,"#7a2a1c");f(6,6,12,4,"#8a3a24");f(8,3,1,7,"#3a0f0a");f(2,10,20,3,"#5a1a14");f(2,10,20,1,"#a8502e");f(6,8,12,2,"#2a0a06");f(10,8,4,2,"#ffd24a");f(11,8,2,2,"#2a0a06");
+  // hair (stringy, dark)
+  f(5,13,14,6,"#2a1a14");f(4,16,3,14,"#2a1a14");f(17,16,3,14,"#2a1a14");f(5,13,14,1,"#5a3a28");f(3,24,2,6,"#2a1a14");f(19,26,2,5,"#2a1a14");f(4,18,1,8,"#5a3a28");
+  // face (green, scowling) - rounded, pointed chin
+  const SK="#9aaa3a",SKm="#8a9a30",SKd="#7a8a2a";
+  [[15,8,8],[16,7,10],[17,7,10],[18,7,10],[19,7,10],[20,7,10],[21,8,8],[22,9,6],[23,10,4]].forEach(([r,x0,w])=>f(x0,r,w,1,SK));
+  f(7,16,1,5,SKm);f(16,16,1,5,SKd);f(8,21,1,1,SKm);f(15,21,1,1,SKd);f(9,22,6,1,SKd);f(10,23,4,1,SKd);f(10,15,4,1,"#b0c04a");
+  f(10,24,4,2,"#5a6a1c"); // neck
+  f(8,16,3,1,"#1a1020");f(14,16,3,1,"#1a1020"); // relaxed brows (worry/grimace only in the concentration animation)
+  f(9,17,2,2,"#ffe14a");f(13,17,2,2,"#ffe14a");f(10,18,1,1,"#c8200a");f(13,18,1,1,"#c8200a"); // glowing eyes
+  f(11,18,2,3,SKm);f(12,20,3,2,SKd);f(14,21,1,1,SKd); // long hooked nose
+  f(15,19,1,1,"#8a4a2a"); // wart
+  f(10,22,4,1,"#7a1f2a");f(14,22,1,1,"#7a1f2a"); // calm, slightly smug mouth
+  // robe: rounded shoulders, slight waist, apron bib; the arms are drawn later, in front of the pot
+  f(7,24,10,1,"#a8502e");f(5,25,14,6,"#7a2a1c");f(6,31,12,6,"#7a2a1c");f(5,37,14,16,"#7a2a1c");
+  f(5,25,2,1,"#a8502e");f(17,25,2,1,"#a8502e");f(17,27,2,4,"#5a1a14");f(16,31,2,6,"#5a1a14");f(17,37,2,16,"#5a1a14");
+  f(8,26,8,20,"#641f17");f(9,25,6,1,"#641f17");f(8,26,1,20,"#8f3a24");f(15,26,1,20,"#4a140f"); // darker front panel
+  f(11,27,1,19,"#4a140f");f(12,29,1,1,"#d8a840");f(12,32,1,1,"#d8a840");f(12,35,1,1,"#d8a840");f(12,38,1,1,"#d8a840"); // seam, buttons
+  f(11,24,2,2,"#ffd24a");f(11,24,1,1,"#fff1c0"); // brooch
+}
+// ---- stirring: a long wooden spoon held in both hands ----
+// One angle drives spoon, hands, elbows and shoulders, stepped in whole poses so the limbs move together
+// like drawn frames. Arm bones keep a fixed length and the elbows are solved from them.
+const POSES=32,TURNS=2,REST=20,PX=20,PY=12; // PX,PY: offset of the witch's origin inside a pose canvas
+function poseOf(p){ // progress of the stir event (-1 = resting) -> pose number; eases in and out of the turning
+  if(p<0)return REST;
+  const r=.2,v=1/(1-r),q=p<r?v*p*p/(2*r):p>1-r?1-v*(1-p)*(1-p)/(2*r):v*(p-r/2);
+  return (REST+Math.round(q*TURNS*POSES))%POSES;
+}
+function elbowOf(a,h,l1,l2,side){ // side: +1 bends to our right, -1 to our left
+  let dx=h[0]-a[0],dy=h[1]-a[1];const d=Math.hypot(dx,dy);dx/=d;dy/=d;
+  const m=Math.min(d,l1+l2-.01),q=(l1*l1-l2*l2+m*m)/(2*m),k=Math.sqrt(Math.max(0,l1*l1-q*q));
+  return [a[0]+dx*q+side*dy*k,a[1]+dy*q-side*dx*k];
+}
+const tipAt=a=>[12+9*Math.cos(a),47.5+1.2*Math.sin(a)]; // where the spoon meets the potion
+function poseGeo(k){
+  const a=k/POSES*2*Math.PI,c=Math.cos(a),s=Math.sin(a),sway=Math.round(c),dip=s>.5?1:0;
+  const up=[14+2*c,31+.8*s],tip=tipAt(a),L=Math.hypot(tip[0]-up[0],tip[1]-up[1]),d=[(tip[0]-up[0])/L,(tip[1]-up[1])/L];
+  const lo=[up[0]+d[0]*7.5,up[1]+d[1]*7.5],top=[up[0]-d[0]*4,up[1]-d[1]*4];
+  const sR=[17+sway,28+dip],sL=[7+sway,28+dip];
+  return {a,sway,dip,up,lo,top,tip,sR,sL,eR:elbowOf(sR,up,8,7.5,1),eL:elbowOf(sL,lo,8,7.5,-1)};
+}
+function limb(c,A,B,ra,rb,hang,cuff,open){ // tapered, shaded, outlined; no outline on the first `open` share (the joint)
+  const dx=B[0]-A[0],dy=B[1]-A[1],L=Math.hypot(dx,dy);
+  for(let y=0;y<56;y++)for(let x=0;x<64;x++){
+    const X=x+.5-A[0],Y=y+.5-A[1],t=(X*dx+Y*dy)/(L*L),u=Math.max(0,Math.min(1,t)),ox=X-dx*u,oy=Y-dy*u,d=Math.hypot(ox,oy);
+    const r=ra+(rb-ra)*u+(oy>0?hang*u:0);if(cuff&&t>1)continue;
+    if(d<=r){const lit=(-oy*.85-ox*.4)/r;R(c,x,y,1,1,cuff&&(1-t)*L<1.2?"#a8502e":lit>.38?"#a8502e":lit<-.45?"#5a1a14":"#7a2a1c")}
+    else if(d<=r+1&&t>open&&!(cuff&&(1-t)*L<1))R(c,x,y,1,1,"#3a0f0a");
+  }
+}
+function arm(c,S,E,H){ // upper arm, then a bell sleeve that widens and hangs toward the wrist
+  const f=Math.hypot(H[0]-E[0],H[1]-E[1]),W=[H[0]-(H[0]-E[0])/f*2,H[1]-(H[1]-E[1])/f*2]; // cuff stops short of the hand
+  limb(c,S,E,2,2,0,false,.3);limb(c,E,W,2,2.1,1,true,.12);
+  for(let i=0;i<=4;i++){const x=W[0]+(H[0]-W[0])*i/4,y=W[1]+(H[1]-W[1])*i/4;R(c,Math.floor(x-.5),Math.floor(y-.5),2,2,"#8a9a30")} // wrist
+}
+function fist(c,H){const x=Math.round(H[0]-1.5),y=Math.round(H[1]-1.5);
+  R(c,x,y,3,3,"#9aaa3a");R(c,x,y,3,1,"#b0c04a");R(c,x,y+2,3,1,"#7a8a2a");R(c,x+2,y+1,1,1,"#7a8a2a")}
+const poseCache=[];
+function stirPose(k){ // arms + spoon for pose k, drawn once and kept
+  if(poseCache[k])return poseCache[k];
+  const cv=document.createElement("canvas");cv.width=64;cv.height=56;const c=cv.getContext("2d"),g=poseGeo(k);
+  const o=v=>[v[0]+PX,v[1]-PY];
+  arm(c,o(g.sR),o(g.eR),o(g.up));
+  // spoon handle, row by row, down to the surface of the potion
+  const T=o(g.top),B=o(g.tip);
+  for(let y=Math.round(T[1]);y<=Math.floor(B[1]);y++){const x=Math.round(T[0]+(B[0]-T[0])*(y+.5-T[1])/(B[1]-T[1])-1);R(c,x,y,1,1,"#b08a4a");R(c,x+1,y,1,1,"#6b4a22")}
+  fist(c,o(g.up));
+  arm(c,o(g.sL),o(g.eL),o(g.lo));fist(c,o(g.lo));
+  return poseCache[k]={cv,...g};
+}
+// ---- animation timeline: one thing moves at a time (fire stays lit) ----
+// ---- intermittent animations: quasi-random order and gaps, never overlapping ----
+const slow=()=>performance.now()/1000;
+const EV={stir:7,cat:4,wink:2.2,stars:2.5,bat:5,blink:4.5,frog:3};   // durations (s)
+let curEv=null,nextAt=slow()+2,bag=[],lastEv="";
+function pickEv(){
+  if(!bag.length){bag=Object.keys(EV).sort(()=>Math.random()-.5);if(Math.random()<.4)bag=bag.filter(n=>n!=='bat');if(bag[bag.length-1]===lastEv)bag.unshift(bag.pop())} // shuffled bag: no fixed rotation, no immediate repeat
+  return lastEv=bag.pop();
+}
+function tickEv(sec){
+  if(curEv&&sec>=curEv.s+curEv.d){curEv=null;nextAt=sec+1.5+Math.random()*3.5}      // 1.5-5 s of quiet between events
+  if(!curEv&&sec>=nextAt){const n=pickEv();curEv={n,s:sec,d:EV[n]*(.9+Math.random()*.2)}}
+}
+const prog=n=>curEv&&curEv.n===n?Math.min(.999,(slow()-curEv.s)/curEv.d):-1;
+window.WIKIN_FORCE=n=>{curEv={n,s:slow(),d:EV[n]}};  // for testing
+// fire, candles, lantern, bubbles are always on
+const STARS=[[6,5],[14,4],[30,4],[33,9],[23,4],[11,6],[34,15]]; // clear sky only (not on the moon or tree)
+const CAT=[
+"...k.......k.....","...kk.....kk.....","...kpk...kpk.....","...kkkkkkkkk.....","..kkkkkkkkkkk....",
+"..kkekkkkkekk....","..kkkkkpkkkkk....","...hkkkkkkkh.....","....kkkkkkk......","....kkkkkkk......",
+"...kkkkkkkkk.....","..kkkkkkkkkkk....","..kkkkhkkkkkkkk..",".kkkkkkkkkkkkkkk.",".kkkkkkkkkkkkkkk.",
+".kkkkhkkkkkkkkkk.","..kkkkkkkkkkkkk..","..kkkhhkkhhkkkk..","...kkkhh..hhkkk.."];
+const CATC={k:"#1a1a24",h:"#34344a",e:"#ffd24a",p:"#9a4a4a"};
+function drawCat(c,x,y,ph){
+  CAT.forEach((row,j)=>[...row].forEach((ch,i)=>{if(ch!=="."){R(c,x+i,y+j,1,1,CATC[ch])}}));
+  // soft highlight on the back and a pair of whiskers
+  R(c,x+12,y+12,1,1,"#34344a");R(c,x+13,y+13,1,1,"#34344a");
+  R(c,x,y+6,2,1,"#6a6a80");R(c,x+12,y+6,2,1,"#6a6a80");
+  // curled tail; tip sways with ph
+  const tip=Math.round(ph*1.5);
+  [[15,16],[16,16],[17,15],[18,14],[18,13],[18,12]].forEach(([i,j])=>R(c,x+i,y+j,2,2,"#1a1a24"));
+  [[18,11],[17,10],[16,10]].forEach(([i,j],k)=>R(c,x+i+tip*(k+1)/3,y+j,2,2,"#1a1a24"));
+}
+function drawBat(c,x,y,up){
+  const k="#120806";R(c,x+4,y+2,3,3,k);R(c,x+4,y+1,1,1,k);R(c,x+6,y+1,1,1,k);R(c,x+4,y+3,1,1,"#ff4a2a");R(c,x+6,y+3,1,1,"#ff4a2a");
+  if(up){R(c,x,y,4,2,k);R(c,x+1,y+2,3,1,k);R(c,x+7,y,4,2,k);R(c,x+7,y+2,3,1,k);R(c,x-1,y-1,2,1,k);R(c,x+10,y-1,2,1,k)}
+  else{R(c,x,y+3,4,2,k);R(c,x+1,y+2,3,1,k);R(c,x+7,y+3,4,2,k);R(c,x+7,y+2,3,1,k);R(c,x-1,y+5,2,1,k);R(c,x+10,y+5,2,1,k)}
+}
+var flash=0,burstUntil=0,nextB=0;const bubs=[];
+const slots=[0,1,2,3,4].map(i=>({x:34+i*12,y:30}));
+const ease=p=>Math.sin(Math.PI*p);
+// candle flicker: each flame re-rolls its height and lean at random moments, with the odd deep gutter
+const mkF=()=>({h:4,sw:0,next:0});
+const FL={c1:mkF(),c2:mkF(),lan:mkF()};
+function stepF(f,sec){if(sec<f.next)return;const r=Math.random();
+  f.h=r<.06?2:r<.3?3:r<.75?4:5;f.sw=r<.22?-1:r<.44?1:0;f.next=sec+(r<.06?.3+Math.random()*.2:.05+Math.random()*.22)}
+const glowAt=(c,cx,cy,r,a)=>{c.fillStyle=`rgba(255,180,80,${a})`;for(let dy=-r;dy<=r;dy++){const w=Math.round(Math.sqrt(r*r-dy*dy));c.fillRect(cx-w,cy+dy,w*2+1,1)}};
+// rarity tiers in MMO item order: grey 0-45, green 46-70, blue 71-85, purple 86-95, orange 96-100
+const TIERS=["#a3a3a8","#3fc436","#2f86ff","#ac42ea","#ff8c1a"];
+const rarity=score=>TIERS[score>95?4:score>85?3:score>70?2:score>45?1:0];
+const LEGEND=TIERS[4];
+// sparkles for orange: each slot twinkles at its own pace, somewhere new every time
+const hash=(a,b)=>{const v=Math.sin(a*127.1+b*311.7)*43758.5453;return v-Math.floor(v)};
+function twinkle(sec,slot,every,life,at){ // at(r1,r2) -> [x,y,maxSize]
+  const c=sec/every+hash(slot,7),n=Math.floor(c),q=(c-n)*every/life;if(q>=1)return;
+  const [x,y,m]=at(hash(slot,n),hash(slot+50,n)),z=Math.round(Math.sin(q*Math.PI)*m);
+  if(z){R(sc,x-z,y,z*2+1,1,"#ffd24a");R(sc,x,y-z,1,z*2+1,"#ffd24a")}if(z>1){R(sc,x-1,y,3,1,"#fff1b0");R(sc,x,y-1,1,3,"#fff1b0")}R(sc,x,y,1,1,"#ffffff");
+}
+var burstCol="#ffb347";
+function drawScene(){
+  sc.drawImage(bg,0,0);sc.drawImage(narrow.matches?HERBSNARROW:HERBS,0,0);tickEv(slow());
+  const lvl=guesses.length, sec=slow();
+  // stars (window at 172,20) - steady dim dots, twinkling one by one in their slot
+  const sp=prog('stars');
+  STARS.forEach(([sx,sy],i)=>{const X=172+sx,Y=20+sy;let tw=0;
+    if(sp>=0){const lt=sp*5-i*.4;if(lt>0&&lt<1.2)tw=ease(lt/1.2)}
+    R(sc,X,Y,1,1,tw>.25?"#ffffff":"#d8c8b0");
+    if(tw>.4){R(sc,X-1,Y,3,1,"#fff1d6");R(sc,X,Y-1,1,3,"#fff1d6")}
+    if(tw>.8){R(sc,X-2,Y,1,1,"#ffb347");R(sc,X+2,Y,1,1,"#ffb347")}});
+  fireflies(sec);sc.drawImage(WINFRONT,0,0);
+  // jars on top shelf (slots)
+  slots.forEach((p,i)=>{jar(sc,p.x,p.y,guesses[i]?guesses[i].col:jarCols[i],i<lvl);
+    if(guesses[i]&&guesses[i].col===LEGEND)twinkle(sec,90+i,1.7,.7,(a,b)=>[p.x+1+Math.floor(a*5),p.y+3+Math.floor(b*5),2])});
+  // lantern: warm glass, steady flame with a slow flicker, soft glow on the wall
+  stepF(FL.lan,sec);{const fx=LX+FL.lan.sw,fh=FL.lan.h;
+   for(let k=3;k>=1;k--){const r=k*9;sc.fillStyle=`rgba(255,190,90,${.04+.012*(FL.lan.h-2)})`;for(let dy=-r;dy<=r;dy+=1){const w=Math.round(Math.sqrt(r*r-dy*dy));sc.fillRect(LX-w,21+dy,w*2+1,1)}}
+   R(sc,LX-3,17,7,8,"#7a4a1a");R(sc,LX-2,18,5,6,"#e8a23a");R(sc,LX-2,18,5,2,"#ffcf6a");
+   R(sc,fx,24-fh,1,fh,"#ffd24a");R(sc,LX,24-fh+1,1,fh-1,"#fff1d6");R(sc,LX-1,24,3,1,"#8a6a3a");
+   R(sc,LX-4,16,1,10,"#2a2a34");R(sc,LX+4,16,1,10,"#2a2a34");R(sc,LX,17,1,1,"#2a2a34")}
+  toad(sc,33,61,prog('frog'));
+  // skull wink (top shelf skull at 98,34): it lifts off its jaw into a grin, shuts one eye, and a glint pops at the corner of that eye
+  const wk=prog('wink');
+  if(wk>.08&&wk<.92){const full=wk>.16&&wk<.84,shut=wk>.27&&wk<.73;
+    const K=full?[".wwwww.","wwwwwww",shut?"wkkwwww":"wkkwkkw","wkkwkkw","wwwkwww","wkwwwkw",".jkkkj.",".jjjjj."]
+                :[".wwwww.","wwwwwww","wkkwkkw","wkkwkkw","wwwkwww",".jjjjj.",".jjjjj."];
+    K.forEach((row,j)=>[...row].forEach((ch,i)=>{if(ch!==".")R(sc,98+i,40-K.length+j,1,1,{w:"#e8e0cc",j:"#cfc6ae",k:"#1a1020"}[ch])}));
+    if(shut){const z=wk>.36&&wk<.62?2:1;R(sc,104,34-z,1,z*2+1,"#ffb01e");R(sc,104-z,34,z*2+1,1,"#ffb01e");R(sc,104,34,1,1,"#ffffff")}}
+  // fire glow + fire (always lit, gently)
+  const flick=(Math.sin(sec*5)+Math.sin(sec*3.3))*.5;
+  for(let k=4;k>=1;k--){sc.fillStyle=`rgba(255,140,30,${.025+.01*flick})`;const r=k*20;sc.fillRect(120-r,FLOOR+10-r*.7,r*2,r*.7+(H-FLOOR))}
+  const stp=prog('stir'),pose=stirPose(poseOf(stp));
+  const WX=108+pose.sway,WY=42+pose.dip;drawWitch(sc,WX,WY);
+  // witch's concerned blink: worried brows, two slow blinks, a bead of sweat
+  {const bp=prog('blink');if(bp>=0){const SKd2="#7a8a2a";const u=ease(Math.min(1,bp*1.6>1?1:bp*1.6)*(bp>.8?(1-bp)/.2:1)),SK="#9aaa3a",K="#1a1020";
+    const px=(i,j,w,h,col)=>R(sc,WX+i,WY+j,w,h,col);
+    px(8,15,8,1,SK);px(7,16,10,1,SK); // clear angry brows
+    [[8,16],[9,16],[10,15],[11,15],[15,16],[14,16],[13,15],[12,15]].forEach(([i,j])=>px(i,j-(u>.5?1:0),1,1,K));
+    const closed=(bp>.22&&bp<.36)||(bp>.55&&bp<.69);
+    if(closed){px(9,17,2,2,SK);px(13,17,2,2,SK);px(9,18,2,1,K);px(13,18,2,1,K)}
+    px(17,19+Math.floor(bp*5),1,2,"#9ad8ff");px(17,19+Math.floor(bp*5),1,1,"#ffffff");
+    if(bp>.3){px(9,22,6,1,SK);px(10,23,4,1,SK); // gritted-teeth grimace
+      px(9,22,1,1,K);px(14,22,1,1,K);px(10,22,4,1,"#e8e0cc");px(12,22,1,1,"#9a8a6a");px(10,23,4,1,"#5a1a14");px(9,23,1,1,SKd2)}
+  }}
+  // fire behind the pot: wide and tall, tongues rise up both sides (the pot hides the middle)
+  const fy=118;
+  for(let i=0;i<14;i++){ // about as wide as the pot, inside the stone ring
+    const x=99+i*3, tri=1-Math.abs(i-6.5)/7;           // triangle: peak in the (hidden) middle, low sides
+    let red=2+24*tri+2*Math.sin(sec*4.3+i*2.1+.7);
+    let org=1.5+14*tri+1.6*Math.sin(sec*5.6+i*1.9+2.2);
+    red=Math.round(red);org=Math.min(Math.round(org),red-2);
+    R(sc,x,fy-1-red,3,red+2,"#c8300a");R(sc,x,fy-1-Math.max(org,1),3,Math.max(org,1)+2,"#f07010"); // +2: down to the stones
+  }
+  // cauldron
+  const cx=102,cy=82;
+  R(sc,cx+3,cy,30,1,"#5a5a70");R(sc,cx,cy+1,36,2,"#3a3a48");R(sc,cx-2,cy+3,40,22,"#24242e");R(sc,cx,cy+25,36,3,"#24242e");R(sc,cx+4,cy+28,28,2,"#24242e");
+  R(sc,cx-2,cy+3,40,6,"#3a3a48");R(sc,cx+3,cy+2,30,1,"#17171f");R(sc,cx+1,cy+3,34,2,"#17171f");
+  const potion=(col,al)=>{sc.globalAlpha=al;R(sc,cx+1,cy+5,34,1,col);R(sc,cx,cy+6,36,2,col);R(sc,cx+2,cy+8,32,1,col);sc.globalAlpha=1};
+  potion("#17171f",1);potion("#8fd0de",.55);R(sc,cx+5,cy+6,8,1,"#dff6fa");R(sc,cx+22,cy+7,6,1,"#8cc0cc"); // clear water until the first answer
+  R(sc,cx-2,cy+9,40,1,"#5a5a70");R(sc,cx,cy+11,3,12,"#4a4a5e");
+  R(sc,cx-4,cy+8,3,4,"#24242e");R(sc,cx+37,cy+8,3,4,"#24242e");
+  // firelight on the pot's belly: warmer and stronger toward the bottom, flickering with the fire
+  for(let y=cy+14;y<=cy+29;y++){const t=(y-(cy+14))/15,x0=y<=cy+24?cx-2:y<=cy+27?cx:cx+4,x1=y<=cy+24?cx+37:y<=cy+27?cx+35:cx+31;
+    sc.globalAlpha=Math.min(.5,(.03+.3*t*t)*(1+.12*flick));R(sc,x0,y,x1-x0+1,1,"#ff7a20")}
+  sc.globalAlpha=1;
+  // campfire in front of the pot: stone ring, logs, triangular flame (red > orange > yellow, bars move independently)
+  R(sc,98,fy+4,44,2,"#24242e");
+  for(let i=0;i<7;i++){const x=96+i*7;R(sc,x,fy+1,6,5,"#5b5b6e");R(sc,x,fy+1,6,1,"#8a8a9e");R(sc,x,fy+5,6,1,"#3a3a48")}
+  R(sc,104,fy-1,32,3,"#3a1a0a");R(sc,108,fy-3,9,3,"#4a2410");R(sc,123,fy-3,9,3,"#4a2410");
+  for(let i=0;i<9;i++){
+    const x=106+i*3, tri=1-Math.abs(i-4)/4.6;
+    let red=3+8.5*tri+1.5*Math.sin(sec*5.1+i*2.3);
+    let org=2+5.5*tri+1.2*Math.sin(sec*6.3+i*1.7+1);
+    let yel=1+3*tri+1*Math.sin(sec*7.7+i*3.1+2);
+    red=Math.round(red);org=Math.min(Math.round(org),red-2);yel=Math.min(Math.round(yel),org-2);
+    R(sc,x,fy-1-red,3,red,"#e0420a");
+    R(sc,x,fy-1-org,3,org,"#ff8a1a");
+    R(sc,x,fy-1-Math.max(yel,1),3,Math.max(yel,1),"#ffd24a");
+  }
+  // claw feet: a leg swelling into a ball gripped by three claws
+  {const F=["..kkkk.","..kkkh.","..kkkh.",".kkkkkh","kkhkkkh",".kkkkh.","kk.k.kk","c..c..c"];
+   const COL={k:"#3a3a48",h:"#6a6a80",c:"#b0b0c4"};
+   const drawFoot=(x0,mir)=>F.forEach((row,j)=>[...(mir?[...row].reverse().join(""):row)].forEach((ch,i)=>{if(ch==="."||ch==="")return;R(sc,x0+i,cy+28+j,1,1,COL[ch])}));
+   drawFoot(cx+2,false);drawFoot(cx+27,true)}
+  if(lvl){potion(guesses[lvl-1].col,1);sc.globalAlpha=.5;R(sc,cx+5,cy+6,8,1,"#fff6e0");sc.globalAlpha=1} // potion takes the last answer's rarity color
+  // recipe book: one line per guess, inked in its rarity color once brewed
+  for(let i=0;i<5;i++)inkLine(sc,i,[4,3,4,3,4][i],false,i<lvl?guesses[i].col:"#a88a58");
+  // witch's arms and spoon reach over the rim; the spoon stands in the potion with a ripple around it
+  {const bx=108+Math.round(pose.tip[0]),by=42+Math.floor(pose.tip[1]);
+   if(stp>=0){const v=Math.min(1,stp*6,(1-stp)*5);  // wake trailing behind the moving spoon
+     for(let i=1;i<=5;i++){const q=tipAt(pose.a-i*.34);sc.globalAlpha=.6*v*(1-i/6);R(sc,107+Math.round(q[0]),42+Math.floor(q[1]),2,1,"#fff6e0")}
+     sc.globalAlpha=1}
+   sc.drawImage(pose.cv,108-PX,42+PY);
+   sc.globalAlpha=.6;R(sc,bx-3,by,2,1,"#fff6e0");R(sc,bx+1,by,2,1,"#fff6e0");sc.globalAlpha=1}
+  // bubbles & steam: always on, many more right after a guess
+  const bursting=sec<burstUntil,brew=lvl?guesses[lvl-1].col:"#b4e2ea"; // bubbles always match the potion
+  if(sec>=nextB){bubs.push({x:Math.random()*28,b:sec,d:2.4+Math.random()*1.6,big:Math.random()<(bursting?.5:.2)});nextB=sec+(bursting?.1:1.1)*(.7+Math.random()*.6)}
+  for(let i=bubs.length-1;i>=0;i--){const o=bubs[i],q=(sec-o.b)/o.d;if(q>1){bubs.splice(i,1);continue}
+    const px=cx+3+Math.round(o.x+Math.sin(q*5+o.x)*1.5),py=cy+5-Math.round(q*(bursting?13:9)),z=o.big?3:2;
+    R(sc,px,py,z,z,brew);if(o.big){R(sc,px,py+2,3,1,"rgba(30,8,20,.22)");R(sc,px+2,py,1,2,"rgba(30,8,20,.22)")}R(sc,px,py,1,1,"#fff");if(q<.12){sc.globalAlpha=.5;R(sc,px-1,cy+6,z+2,1,"#fff6e0");sc.globalAlpha=1}}
+  for(let i=0;i<3;i++){const q=(sec*.22+i/3)%1;sc.fillStyle=`rgba(255,230,190,${(bursting?.4:.22)*(1-q)})`;sc.fillRect(cx+10+i*10+Math.round(Math.sin(q*4+i)*3),cy-Math.round(q*28),4,2)}
+  if(flash>0){sc.globalAlpha=flash/60;sc.fillStyle=burstCol;sc.fillRect(cx-2,cy-30,40,36);sc.globalAlpha=1;flash--}
+  // orange brew: the potion glitters and sparkles ring the cauldron (thicker right after the guess)
+  if(lvl&&guesses[lvl-1].col===LEGEND){
+    for(let i=0;i<5;i++)twinkle(sec,i,1.1,.6,(a,b)=>[cx+3+Math.floor(a*30),cy+6+Math.floor(b*2),1]);
+    for(let i=0;i<24;i+=bursting?1:2)twinkle(sec,10+i,1.6,.9,(a,b)=>{const an=(-205+230*(i+a)/24)*Math.PI/180,k=1+.35*b;return [Math.round(cx+17.5+Math.cos(an)*25*k),Math.round(cy+14+Math.sin(an)*21*k),b>.45?2:1]})}
+  // cat: tail swish only in its slot
+  const cp=prog('cat');drawCat(sc,152,FLOOR+10,cp>=0?Math.sin(cp*Math.PI*3)*ease(cp)*1.6:0);
+  // candles
+  stepF(FL.c1,sec);stepF(FL.c2,sec);
+  const flame=(x,y,f)=>{glowAt(sc,x,y-3,5+f.h,.035+.012*f.h);
+    R(sc,x-1,y-2,3,2,"#e8801a");R(sc,x,y-f.h,1,f.h,"#ffd24a");R(sc,x+f.sw,y-f.h-1,1,1,"#ff9a2a");R(sc,x,y-2,1,2,"#fff1d6")};
+  R(sc,66,63,3,7,"#fff1d6");flame(67,63,FL.c1);
+  R(sc,92,30,2,10,"#fff1d6");flame(92,30,FL.c2);
+  // bat flyby
+  const bt=prog('bat');
+  if(bt>=0){const x=-14+bt*(W+28),y=16+Math.round(Math.sin(bt*9)*5+bt*14);drawBat(sc,Math.round(x),y,Math.floor(sec*8)%2===0)}
+  t++;requestAnimationFrame(drawScene);
+}
+const DIG={1:[".#.","##.",".#.",".#.","###"],2:["##.","..#",".#.","#..","###"],3:["##.","..#",".#.","..#","##."],4:["#.#","#.#","###","..#","..#"],5:["###","#..","##.","..#","##."]};
+function drawHist(){
+  const K=4,h=hc,W=160*K,H=64*K,base=54*K,top=4*K,mx=Math.max(...counts),bw=3*K;
+  h.fillStyle="#1a0d06";h.fillRect(0,0,W,H);
+  counts.forEach((c,i)=>{const bh=Math.round(c/mx*(base-top-6*K));h.fillStyle="#7a4a22";h.fillRect(16*K+i*bw,base-bh,bw-K,bh)});
+  h.fillStyle="#d9b88a";h.fillRect(16*K,base,NB*bw,K);
+  [1,10,100,1000].forEach(v=>{h.fillStyle="#d9b88a";h.fillRect(16*K+bin(v)*bw,base+K,K,2*K)});
+  // vertical line for each guess, then its number badge on top
+  guesses.forEach((g,gi)=>{const x=16*K+bin(links[g.i])*bw+Math.round((bw-K)/2)+K/2;
+    h.fillStyle=g.col;h.globalAlpha=gi===guesses.length-1?1:.8;h.fillRect(x-1.5,top+6,3,base-top-6);h.globalAlpha=1});
+  h.textAlign="center";h.textBaseline="middle";h.font="bold 17px 'Courier New',monospace";
+  guesses.forEach((g,gi)=>{const b=bin(links[g.i]),x=16*K+b*bw+Math.round((bw-K)/2)+K/2;
+    const dup=guesses.slice(0,gi).filter(o=>bin(links[o.i])===b).length,y=top+6+dup*24;
+    h.beginPath();h.arc(x,y,11,0,Math.PI*2);h.fillStyle="#1a0d06";h.fill();
+    h.lineWidth=gi===guesses.length-1?3.5:2.5;h.strokeStyle=gi===guesses.length-1?"#fff":g.col;h.stroke();
+    h.fillStyle=g.col;h.fillText(gi+1,x,y+1)});
+}
+function render(){
+  $("log").innerHTML=guesses.map((g,i)=>`<div class="row"><span><span style="color:${g.col}">${i+1}.</span> ${g.name} <span class="small">(${links[g.i]} links)</span></span><span class="score" style="color:${g.col}">${g.s}</span></div>`).join("");
+  const tot=guesses.reduce((a,g)=>a+g.s,0);
+  $("total").textContent=guesses.length?`Potency: ${tot}`:"";
+  drawHist();
+  const done=guesses.length>=ROUNDS;$("again").style.display=done?"":"none";$("q").disabled=done;
+  if(done)$("msg").style.color="#ffd24a",$("msg").textContent=tot>=400?"A truly devilish brew!":tot>=300?"Quite the potion.":tot>=200?"Drinkable. Barely.":"Too famous — the cauldron yawns.";
+}
+function submit(txt){
+  const key=norm(txt); if(!key)return;
+  let i=aliasMap.get(key); const m=$("msg"); m.style.color="#ff7a5a";
+  if(i===undefined){m.textContent=`No such ${cat.noun} in the Wikipedia list.`;return}
+  if(used.has(i)){m.textContent="Already in the cauldron!";return}
+  used.add(i); const s=score(i); const col=rarity(s); guesses.push({i,s,col,name:pages[i][0]}); burstCol=col; flash=30;burstUntil=slow()+5;
+  m.style.color="#ffb347";m.textContent=`${pages[i][0]}: ${s}% of ${cat.label} are more famous.`;
+  $("q").value="";hideS();render();
+}
+// autocomplete
+let sel=-1;
+function hideS(){$("sugg").style.display="none";sel=-1}
+$("q").addEventListener("input",e=>{
+  const v=norm(e.target.value);if(v.length<2)return hideS();
+  const hits=names.filter(n=>norm(n).startsWith(v)).slice(0,6);
+  $("sugg").innerHTML=hits.map(n=>`<div>${n}</div>`).join("");$("sugg").style.display=hits.length?"block":"none";sel=-1;
+});
+$("sugg").addEventListener("mousedown",e=>{if(e.target.tagName==="DIV"){$("q").value=e.target.textContent;hideS();$("q").focus()}});
+$("q").addEventListener("keydown",e=>{
+  const items=[...$("sugg").children];if(!items.length)return;
+  if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();sel=(sel+(e.key==="ArrowDown"?1:-1)+items.length)%items.length;items.forEach((d,i)=>d.classList.toggle("on",i===sel))}
+  else if(e.key==="Tab"&&items.length){e.preventDefault();$("q").value=items[Math.max(sel,0)].textContent;hideS()}
+  else if(e.key==="Enter"&&sel>=0){e.preventDefault();$("q").value=items[sel].textContent;hideS()}
+});
+$("f").addEventListener("submit",e=>{e.preventDefault();submit($("q").value)});
+$("again").onclick=()=>{setCat(cat.key);$("q").focus()};
+Object.keys(CATS).forEach(k=>{const b=document.createElement("button");b.dataset.k=k;b.type="button";b.textContent=CATS[k].title;b.style.marginRight="8px";b.onclick=()=>{setCat(k);$("q").focus()};$("cats").appendChild(b)});
+setCat(Object.keys(CATS)[0]);drawScene();
+</script></body></html>
