@@ -26,6 +26,7 @@ c = load_cat("../countries/countries_inlinks.csv","raw_inlinks","Countries","cou
 if c: data["countries"] = {**c, "list":"List_of_sovereign_states"}  # the Wikipedia page each category was taken from
 i = load_cat("../islands/islands_inlinks.csv","raw_inlinks","Islands","islands","islands","island","an island")
 if i: data["islands"] = {**i, "list":"List_of_islands_by_area"}
-html = open("template.html").read().replace("/*FONT*/", open("libertinus700.b64").read()).replace("/*SPLOSH*/", open("splosh.b64").read().strip()).replace("/*VERSION*/", open("VERSION").read().strip()).replace("/*DATA*/null", json.dumps(data, separators=(",", ":")))
+data = {k: data[k] for k in ("countries", "dinosaurs", "islands") if k in data}  # tab order; the first is the landing page
+html = open("template.html").read().replace("/*FONT*/", open("libertinus700.b64").read()).replace("/*SPLOSH*/", open("splosh.b64").read().strip()).replace("/*FROG*/", open("frog.b64").read().strip()).replace("/*VERSION*/", open("VERSION").read().strip()).replace("/*DATA*/null", json.dumps(data, separators=(",", ":")))
 open("wikin.html", "w").write(html)
 print(len(pages), "pages", len(aliases), "aliases")
