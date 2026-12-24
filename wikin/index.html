@@ -69,16 +69,16 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
   #left .box{margin-top:0}
   #ui>#right{padding:0 12px 16px}
 }
-/* opening: black but for the logo and version, then the cabin fades up with the sound */
-#veil{position:fixed;inset:0;background:#000;z-index:8;opacity:0;pointer-events:none;transition:opacity 3.5s ease-in-out}
-#name{position:relative;z-index:9}#snd{transition:opacity 3.5s ease-in-out}
+/* opening: black but for the logo and version, then the cabin comes up in six visible steps */
+#veil{position:fixed;inset:0;background:#000;z-index:8;opacity:0;pointer-events:none;transition:opacity 3.5s steps(6,start)}
+#name{position:relative;z-index:9}#snd{transition:opacity 3.5s steps(6,start)}
 body.dark #veil{opacity:1;pointer-events:auto}body.dark #snd{opacity:0!important;pointer-events:none!important}
 </style></head><body class="dark">
 <canvas id="scene" width="240" height="135"></canvas>
 <div id="ui">
 <div id="veil"></div>
 <div id="top">
- <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.2.6<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
+ <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.2.7<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
  <div id="cats"></div>
 </div>
 <section id="left">
@@ -422,16 +422,20 @@ function twinkle(sec,slot,every,life,at,last=Infinity){ // at(r1,r2) -> [x,y,max
   if(z){R(sc,x-z,y,z*2+1,1,"#ffd24a");R(sc,x,y-z,1,z*2+1,"#ffd24a")}if(z>1){R(sc,x-1,y,3,1,"#fff1b0");R(sc,x,y-1,1,3,"#fff1b0")}R(sc,x,y,1,1,"#ffffff");
 }
 var burstCol="#ffb347";
-// a guess lights the potion from inside, throwing its color up over the witch and wall. Instant flash, then two dimmer held frames: [seconds, brightness, height]
-const GLOW=[[.24,1,62],[.24,.55,56],[.26,.22,48]];
+// a guess lights the potion from inside, throwing its color up over the witch and wall: an instant flash, then two dimmer held frames.
+// The rarer the answer the bigger it gets, per tier: height, spread, brightness, time stretch, light on the whole room
+const GLOW=[[.24,1,1],[.24,.55,.9],[.26,.22,.77]]; // [seconds, brightness, height]
+const GLOWT=[[24,.12,.6,.7,0],[38,.2,.75,.85,0],[54,.3,.9,1,0],[74,.42,1.1,1.2,.07],[92,.62,1.35,1.5,.16]];
 const tint=(c,k)=>{const n=parseInt(c.slice(1),16),m=v=>Math.round(v+(255-v)*k);return `rgb(${m(n>>16)},${m(n>>8&255)},${m(n&255)})`};
 function potionGlow(t,cx,cy,col){
+  const [high,spread,bright,slowT,room]=GLOWT[Math.max(0,TIERS.indexOf(col))];t/=slowT;
   let f=0;while(f<GLOW.length&&t>=GLOW[f][0])t-=GLOW[f++][0];if(f>=GLOW.length)return;
-  const [,v,top]=GLOW[f],X=cx+17.5;
+  const v=GLOW[f][1],top=high*GLOW[f][2],X=cx+17.5;
   sc.globalCompositeOperation="screen";sc.fillStyle=col;
-  for(let y=0;y<top;y+=2){const h=y/top;for(let k=0;k<3;k++){const w=Math.round((15+y*.32)*(1-k*.24));sc.globalAlpha=.3*v*Math.pow(1-h,1.4);sc.fillRect(Math.round(X-w),cy+5-y,w*2,2)}}
+  if(room){sc.globalAlpha=room*v;sc.fillRect(0,0,W,H)}
+  for(let y=0;y<top;y+=2){const h=y/top;for(let k=0;k<3;k++){const w=Math.round((15+y*spread)*(1-k*.24));sc.globalAlpha=Math.min(1,.3*bright*v*Math.pow(1-h,1.4));sc.fillRect(Math.round(X-w),cy+5-y,w*2,2)}}
   sc.globalCompositeOperation="source-over";
-  sc.globalAlpha=.85*v;R(sc,cx+4,cy+6,28,3,tint(col,.65));R(sc,cx+9,cy+6,18,2,"#fff");sc.globalAlpha=1}
+  sc.globalAlpha=Math.min(1,.85*bright*v);R(sc,cx+4,cy+6,28,3,tint(col,.65));R(sc,cx+9,cy+6,18,2,"#fff");sc.globalAlpha=1}
 function drawScene(){
   sc.drawImage(bg,0,0);tickEv(slow());
   drawPenta(prog('penta'));
@@ -667,21 +671,19 @@ function syncSound(){
   if(soundOn&&!document.hidden){
     const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
     if(!audio){audio=new AC();engine=makeSound(audio);engine.hush();
-      let first=true;const on=()=>{if(first&&audio.state==="running"){first=false;engine.fadeIn(3.5);lift()}};audio.addEventListener("statechange",on);on(); // picture and sound come up together
+      let first=true;const on=()=>{if(first&&audio.state==="running"){first=false;engine.fadeIn(performance.now()<2000?3.5:1.5)}};audio.addEventListener("statechange",on);on(); // with the picture if the browser allows, else on the first tap or key
       soundTimer=setInterval(soundTick,100)}
     audio.resume();
   }else if(audio)audio.suspend();
 }
-function lift(){document.body.classList.remove("dark")}
-// browsers only allow sound after a tap, click or key press; the first one also raises the curtain
-["click","keydown","touchend"].forEach(n=>document.addEventListener(n,()=>{if(!soundOn||!(window.AudioContext||window.webkitAudioContext))lift()},true));
+// browsers only allow sound after a tap, click or key press
 const wake=e=>{if(!soundOn||(e.target.closest&&e.target.closest("#snd")))return;if(!audio||audio.state!=="running")syncSound()};
 ["click","keydown","touchend"].forEach(n=>document.addEventListener(n,wake,true));
 $("snd").addEventListener("click",()=>{if(soundOn&&!audio){syncSound();return}soundOn=!soundOn;try{localStorage.setItem("wikin-sound",soundOn?"on":"off")}catch(e){}syncSound()});
 document.addEventListener("visibilitychange",()=>{if(audio)syncSound()});
 $("snd").title="Mute sound";$("snd").classList.toggle("muted",!soundOn);
 setCat(Object.keys(CATS)[0]);drawScene();
-// opening: where the browser lets sound play unprompted it starts by itself; otherwise wait for a first tap or key, but never stay black for long
+// opening: the fade starts as soon as the page is showing
 const begin=()=>{if(document.hidden){document.addEventListener("visibilitychange",begin,{once:true});return}
-  setTimeout(()=>{if(soundOn)syncSound();else lift()},1200);setTimeout(lift,5000)};begin();
+  if(soundOn)syncSound();requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.remove("dark")))};begin();
 </script></body></html>
