@@ -594,15 +594,13 @@ function makeSound(ac){
     for(let i=0;i<9;i++)tone(t+i*.028,"sawtooth",f*(1+i*.012),f*.85,.004,.02,peak*Math.sin(Math.PI*(i+1)/10),fl)};
   const hoot=t=>{[[0,.34,1],[.62,.14,.8],[.82,.75,1]].forEach(([d,len,v])=>{
     tone(t+d,"sine",405,362,.08,len,.3*v,far);tone(t+d,"sine",810,724,.08,len*.7,.035*v,far);tone(t+d,"triangle",402,360,.09,len,.07*v,far)})};
-  // something heavy dropped in the pot: slap, low gulp, then a few droplets falling back
-  const sploosh=t=>{
-    const src=ac.createBufferSource(),lp=filt("lowpass",5200,.8);src.buffer=noise;src.connect(lp);lp.frequency.setValueAtTime(5200,t);lp.frequency.exponentialRampToValueAtTime(350,t+.42);
-    lp.connect(env(t,.012,.6,.5));src.start(t,rand(0,1));src.stop(t+.6);
-    tone(t,"sine",260,55,.008,.26,.55);tone(t+.09,"sine",130,390,.02,.14,.22);burst(t+.03,.22,"bandpass",1500,.8,.3,.02);
-    for(let i=0;i<7;i++){const f=rand(350,1100);tone(t+rand(.18,.75),"sine",f,f*rand(1.5,2.2),.004,rand(.03,.07),rand(.05,.13))}};
+  // an ingredient dropping into the pot: a recorded splosh, pitched a touch differently each time
+  let splash=null;
+  const ready=ac.decodeAudioData(Uint8Array.from(atob("/*SPLOSH*/"),c=>c.charCodeAt(0)).buffer).then(b=>{splash=b},()=>{});
+  const sploosh=t=>{if(!splash)return;const src=ac.createBufferSource(),g=gain(.8);src.buffer=splash;src.playbackRate.value=rand(.94,1.06);src.connect(g);g.connect(out);src.start(t)};
   const next={},at=(k,first)=>next[k]===undefined?(next[k]=ac.currentTime+first):(next[k]=Math.max(next[k],ac.currentTime));
   function run(k,first,until,fn){let t=at(k,first);while(t<until)t+=fn(t);next[k]=t}
-  return {croak,hoot,sploosh,
+  return {croak,hoot,sploosh,ready,
     schedule(until,busy){
       // fire: small ticks in clusters, with the odd loud snap
       run("crackle",.1,until,t=>{const r=Math.random();

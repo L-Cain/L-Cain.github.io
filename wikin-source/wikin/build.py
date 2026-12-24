@@ -26,6 +26,6 @@ c = load_cat("../countries/countries_inlinks.csv","raw_inlinks","Countries","cou
 if c: data["countries"] = c
 i = load_cat("../islands/islands_inlinks.csv","raw_inlinks","Islands","islands","islands","island","an island")
 if i: data["islands"] = i
-html = open("template.html").read().replace("/*FONT*/", open("libertinus700.b64").read()).replace("/*VERSION*/", open("VERSION").read().strip()).replace("/*DATA*/null", json.dumps(data, separators=(",", ":")))
+html = open("template.html").read().replace("/*FONT*/", open("libertinus700.b64").read()).replace("/*SPLOSH*/", open("splosh.b64").read().strip()).replace("/*VERSION*/", open("VERSION").read().strip()).replace("/*DATA*/null", json.dumps(data, separators=(",", ":")))
 open("wikin.html", "w").write(html)
 print(len(pages), "pages", len(aliases), "aliases")
