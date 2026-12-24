@@ -40,7 +40,7 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
 .small{color:var(--dim);font-size:13px}
 .note{background:var(--panel);border:4px solid #7a4a22;padding:8px 10px}
 .brief{display:none}
-#how{margin-bottom:13px}#how summary{display:none}
+#how{margin-bottom:13px}#how summary{cursor:pointer}#how[open] summary{margin-bottom:6px}
 @media (max-width:860px){
   /* phones: title strip, the whole cabin scene, then the answer field and the graph */
   body{display:flex;flex-direction:column;height:auto;min-height:100%}
@@ -55,7 +55,6 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
   .sub{font-size:13px}
   #again{width:100%}
   .long{display:none!important}.brief{display:block!important}
-  #how{cursor:default}#how summary{display:list-item;cursor:pointer}#how[open] summary{margin-bottom:6px}
 }
 /* upright phones: the cabin sits behind the answer window, with the graph right after it */
 @media (max-width:860px) and (orientation:portrait){
@@ -69,16 +68,16 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
   #left .box{margin-top:0}
   #ui>#right{padding:0 12px 16px}
 }
-/* opening: black but for the logo and version, then the cabin comes up in six visible steps */
-#veil{position:fixed;inset:0;background:#000;z-index:8;opacity:0;pointer-events:none;transition:opacity 3.5s steps(6,start)}
-#name{position:relative;z-index:9}#snd{transition:opacity 3.5s steps(6,start)}
+/* opening: black but for the logo and version, then the cabin fades up with the sound */
+#veil{position:fixed;inset:0;background:#000;z-index:8;opacity:0;pointer-events:none;transition:opacity 3.5s ease-in-out}
+#name{position:relative;z-index:9}#snd{transition:opacity 3.5s ease-in-out}
 body.dark #veil{opacity:1;pointer-events:auto}body.dark #snd{opacity:0!important;pointer-events:none!important}
 </style></head><body class="dark">
 <canvas id="scene" width="240" height="135"></canvas>
 <div id="ui">
 <div id="veil"></div>
 <div id="top">
- <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.2.7<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
+ <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.3.0<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
  <div id="cats"></div>
 </div>
 <section id="left">
@@ -122,7 +121,7 @@ function setCat(key){
 var guesses=[], used=new Set(), t=0;
 const $=id=>document.getElementById(id), sc=$("scene").getContext("2d"), hc=$("hist").getContext("2d");
 // score explanation: always shown on desktop, a dropdown on phones
-const narrow=matchMedia("(max-width:860px)"),setHow=()=>{$("how").open=!narrow.matches};setHow();narrow.addEventListener("change",setHow);
+const narrow=matchMedia("(max-width:860px)");
 // floorboard tile, so the cabin floor carries on below the scene on phones (same pattern as buildBG)
 {const f=document.createElement("canvas");f.width=36;f.height=12;const c=f.getContext("2d"),r=(x,y,w,h,k)=>{c.fillStyle=k;c.fillRect(x,y,w,h)};
  r(0,0,36,12,"#5a3a20");r(0,0,36,1,"#2e1b0e");r(0,6,36,1,"#2e1b0e");r(24,0,1,6,"#2e1b0e");r(6,6,1,6,"#2e1b0e");
@@ -671,19 +670,21 @@ function syncSound(){
   if(soundOn&&!document.hidden){
     const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
     if(!audio){audio=new AC();engine=makeSound(audio);engine.hush();
-      let first=true;const on=()=>{if(first&&audio.state==="running"){first=false;engine.fadeIn(performance.now()<2000?3.5:1.5)}};audio.addEventListener("statechange",on);on(); // with the picture if the browser allows, else on the first tap or key
+      let first=true;const on=()=>{if(first&&audio.state==="running"){first=false;engine.fadeIn(3.5);lift()}};audio.addEventListener("statechange",on);on(); // picture and sound come up together
       soundTimer=setInterval(soundTick,100)}
     audio.resume();
   }else if(audio)audio.suspend();
 }
-// browsers only allow sound after a tap, click or key press
+function lift(){document.body.classList.remove("dark")}
+// browsers only allow sound after a tap, click or key press; the first one also raises the curtain
+["click","keydown","touchend"].forEach(n=>document.addEventListener(n,()=>{if(!soundOn||!(window.AudioContext||window.webkitAudioContext))lift()},true));
 const wake=e=>{if(!soundOn||(e.target.closest&&e.target.closest("#snd")))return;if(!audio||audio.state!=="running")syncSound()};
 ["click","keydown","touchend"].forEach(n=>document.addEventListener(n,wake,true));
 $("snd").addEventListener("click",()=>{if(soundOn&&!audio){syncSound();return}soundOn=!soundOn;try{localStorage.setItem("wikin-sound",soundOn?"on":"off")}catch(e){}syncSound()});
 document.addEventListener("visibilitychange",()=>{if(audio)syncSound()});
 $("snd").title="Mute sound";$("snd").classList.toggle("muted",!soundOn);
 setCat(Object.keys(CATS)[0]);drawScene();
-// opening: the fade starts as soon as the page is showing
+// opening: where the browser lets sound play unprompted it starts by itself; otherwise wait for a first tap or key, but never stay black for long
 const begin=()=>{if(document.hidden){document.addEventListener("visibilitychange",begin,{once:true});return}
-  if(soundOn)syncSound();requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.remove("dark")))};begin();
+  setTimeout(()=>{if(soundOn)syncSound();else lift()},1200);setTimeout(lift,5000)};begin();
 </script></body></html>
