@@ -69,9 +69,14 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
   #left .box{margin-top:0}
   #ui>#right{padding:0 12px 16px}
 }
-</style></head><body>
+/* opening: black but for the logo and version, then the cabin fades up with the sound */
+#veil{position:fixed;inset:0;background:#000;z-index:8;opacity:0;pointer-events:none;transition:opacity 3.5s ease-in-out}
+#name{position:relative;z-index:9}#snd{transition:opacity 3.5s ease-in-out}
+body.dark #veil{opacity:1;pointer-events:auto}body.dark #snd{opacity:0!important;pointer-events:none!important}
+</style></head><body class="dark">
 <canvas id="scene" width="240" height="135"></canvas>
 <div id="ui">
+<div id="veil"></div>
 <div id="top">
  <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v/*VERSION*/<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
  <div id="cats"></div>
@@ -229,7 +234,7 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
 // only the parts showing on bare wall, not where shelf, books or skull are in front (the jars are drawn over it later)
 const onWall=(()=>{const d=bg.getContext("2d").getImageData(0,0,W,H).data;return px=>px.filter(([x,y])=>{const i=(y*W+x)*4;return d[i]===PSEEN[i]&&d[i+1]===PSEEN[i+1]&&d[i+2]===PSEEN[i+2]})})();
 const PENTA=onWall(pentagram(33,27,12,12)),      // behind the books and the first potion
-      PENTANARROW=onWall(pentagram(148,47,12,12)); // phones crop the books off, so there it hangs beside the witch
+      PENTANARROW=onWall(pentagram(187,87,12,12)); // phones crop the books off, so there it is under the window
 // the whole pentagram swells to a dim red and fades, twice in quick succession
 function drawPenta(q){ // q: -1 at rest, else 0..1
   const px=narrow.matches?PENTANARROW:PENTA;px.forEach(([x,y])=>R(sc,x,y,1,1,"rgba(18,4,0,.13)"));if(q<0)return;
@@ -396,7 +401,7 @@ function drawBat(c,x,y,up){
   if(up){R(c,x,y,4,2,k);R(c,x+1,y+2,3,1,k);R(c,x+7,y,4,2,k);R(c,x+7,y+2,3,1,k);R(c,x-1,y-1,2,1,k);R(c,x+10,y-1,2,1,k)}
   else{R(c,x,y+3,4,2,k);R(c,x+1,y+2,3,1,k);R(c,x+7,y+3,4,2,k);R(c,x+7,y+2,3,1,k);R(c,x-1,y+5,2,1,k);R(c,x+10,y+5,2,1,k)}
 }
-var flash=0,burstUntil=0,nextB=0;const bubs=[];
+var glowT=-9,burstUntil=0,nextB=0;const bubs=[];
 const slots=[0,1,2,3,4].map(i=>({x:34+i*12,y:30}));
 const ease=p=>Math.sin(Math.PI*p);
 // candle flicker: each flame re-rolls its height and lean at random moments, with the odd deep gutter
@@ -417,6 +422,16 @@ function twinkle(sec,slot,every,life,at,last=Infinity){ // at(r1,r2) -> [x,y,max
   if(z){R(sc,x-z,y,z*2+1,1,"#ffd24a");R(sc,x,y-z,1,z*2+1,"#ffd24a")}if(z>1){R(sc,x-1,y,3,1,"#fff1b0");R(sc,x,y-1,1,3,"#fff1b0")}R(sc,x,y,1,1,"#ffffff");
 }
 var burstCol="#ffb347";
+// a guess lights the potion from inside, throwing its color up over the witch and wall. Instant flash, then two dimmer held frames: [seconds, brightness, height]
+const GLOW=[[.24,1,62],[.24,.55,56],[.26,.22,48]];
+const tint=(c,k)=>{const n=parseInt(c.slice(1),16),m=v=>Math.round(v+(255-v)*k);return `rgb(${m(n>>16)},${m(n>>8&255)},${m(n&255)})`};
+function potionGlow(t,cx,cy,col){
+  let f=0;while(f<GLOW.length&&t>=GLOW[f][0])t-=GLOW[f++][0];if(f>=GLOW.length)return;
+  const [,v,top]=GLOW[f],X=cx+17.5;
+  sc.globalCompositeOperation="screen";sc.fillStyle=col;
+  for(let y=0;y<top;y+=2){const h=y/top;for(let k=0;k<3;k++){const w=Math.round((15+y*.32)*(1-k*.24));sc.globalAlpha=.3*v*Math.pow(1-h,1.4);sc.fillRect(Math.round(X-w),cy+5-y,w*2,2)}}
+  sc.globalCompositeOperation="source-over";
+  sc.globalAlpha=.85*v;R(sc,cx+4,cy+6,28,3,tint(col,.65));R(sc,cx+9,cy+6,18,2,"#fff");sc.globalAlpha=1}
 function drawScene(){
   sc.drawImage(bg,0,0);tickEv(slow());
   drawPenta(prog('penta'));
@@ -521,7 +536,7 @@ function drawScene(){
     const px=cx+3+Math.round(o.x+Math.sin(q*5+o.x)*1.5),py=cy+5-Math.round(q*(bursting?13:9)),z=o.big?3:2;
     R(sc,px,py,z,z,brew);if(o.big){R(sc,px,py+2,3,1,"rgba(30,8,20,.22)");R(sc,px+2,py,1,2,"rgba(30,8,20,.22)")}R(sc,px,py,1,1,"#fff");if(q<.12){sc.globalAlpha=.5;R(sc,px-1,cy+6,z+2,1,"#fff6e0");sc.globalAlpha=1}}
   for(let i=0;i<3;i++){const q=(sec*.22+i/3)%1;sc.fillStyle=`rgba(255,230,190,${(bursting?.4:.22)*(1-q)})`;sc.fillRect(cx+10+i*10+Math.round(Math.sin(q*4+i)*3),cy-Math.round(q*28),4,2)}
-  if(flash>0){sc.globalAlpha=flash/60;sc.fillStyle=burstCol;sc.fillRect(cx-2,cy-30,40,36);sc.globalAlpha=1;flash--}
+  potionGlow(sec-glowT,cx,cy,burstCol);
   // orange brew: the potion glitters and sparkles ring the cauldron briefly after the guess
   if(lvl&&guesses[lvl-1].col===LEGEND){
     for(let i=0;i<5;i++)twinkle(sec,i,1.1,.6,(a,b)=>[cx+3+Math.floor(a*30),cy+6+Math.floor(b*2),1]);
@@ -569,7 +584,7 @@ function submit(txt){
   let i=aliasMap.get(key); const m=$("msg"); m.style.color="#ff7a5a";
   if(i===undefined){m.textContent=`No such ${cat.noun} in the Wikipedia list.`;return}
   if(used.has(i)){m.textContent="Already in the cauldron!";return}
-  used.add(i); const s=score(i); const col=rarity(s); guesses.push({i,s,col,name:pages[i][0]}); burstCol=col; flash=30;burstUntil=slow()+5;
+  used.add(i); const s=score(i); const col=rarity(s); guesses.push({i,s,col,name:pages[i][0]}); burstCol=col; glowT=slow();burstUntil=slow()+5;
   m.style.color="#ffb347";m.textContent=`${pages[i][0]}: ${s}% of ${cat.label} are more famous.`;
   if(soundOn&&engine)engine.sploosh(audio.currentTime+.02);
   $("q").value="";hideS();render();
@@ -623,6 +638,7 @@ function makeSound(ac){
   const next={},at=(k,first)=>next[k]===undefined?(next[k]=ac.currentTime+first):(next[k]=Math.max(next[k],ac.currentTime));
   function run(k,first,until,fn){let t=at(k,first);while(t<until)t+=fn(t);next[k]=t}
   return {croak,hoot,sploosh,ready,
+    hush(){out.gain.value=0},fadeIn(sec){const t=ac.currentTime;out.gain.cancelScheduledValues(0);out.gain.setValueAtTime(0,t);out.gain.linearRampToValueAtTime(.8,t+sec)},
     schedule(until,busy){
       // fire: small ticks in clusters, with the odd loud snap
       run("crackle",.1,until,t=>{const r=Math.random();
@@ -650,15 +666,22 @@ function syncSound(){
   $("snd").classList.toggle("muted",!soundOn);$("snd").title=soundOn?"Mute sound":"Turn sound on";
   if(soundOn&&!document.hidden){
     const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
-    if(!audio){audio=new AC();engine=makeSound(audio);soundTimer=setInterval(soundTick,100)}
+    if(!audio){audio=new AC();engine=makeSound(audio);engine.hush();
+      let first=true;const on=()=>{if(first&&audio.state==="running"){first=false;engine.fadeIn(3.5);lift()}};audio.addEventListener("statechange",on);on(); // picture and sound come up together
+      soundTimer=setInterval(soundTick,100)}
     audio.resume();
   }else if(audio)audio.suspend();
 }
-// browsers only allow sound after a tap, click or key press
+function lift(){document.body.classList.remove("dark")}
+// browsers only allow sound after a tap, click or key press; the first one also raises the curtain
+["click","keydown","touchend"].forEach(n=>document.addEventListener(n,()=>{if(!soundOn||!(window.AudioContext||window.webkitAudioContext))lift()},true));
 const wake=e=>{if(!soundOn||(e.target.closest&&e.target.closest("#snd")))return;if(!audio||audio.state!=="running")syncSound()};
 ["click","keydown","touchend"].forEach(n=>document.addEventListener(n,wake,true));
 $("snd").addEventListener("click",()=>{if(soundOn&&!audio){syncSound();return}soundOn=!soundOn;try{localStorage.setItem("wikin-sound",soundOn?"on":"off")}catch(e){}syncSound()});
 document.addEventListener("visibilitychange",()=>{if(audio)syncSound()});
 $("snd").title="Mute sound";$("snd").classList.toggle("muted",!soundOn);
 setCat(Object.keys(CATS)[0]);drawScene();
+// opening: where the browser lets sound play unprompted it starts by itself; otherwise wait for a first tap or key, but never stay black for long
+const begin=()=>{if(document.hidden){document.addEventListener("visibilitychange",begin,{once:true});return}
+  setTimeout(()=>{if(soundOn)syncSound();else lift()},1200);setTimeout(lift,5000)};begin();
 </script></body></html>
