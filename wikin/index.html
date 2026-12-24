@@ -20,6 +20,7 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges;display:block}
 h1 .bigw{font-size:1.45em;line-height:0;margin-right:1px}
 h1 .w{font-family:'WikiSerif','Libertinus Serif','Linux Libertine',Georgia,serif;font-size:1.3em;letter-spacing:1px}
 h1{margin:0;font-size:32px;letter-spacing:4px;color:var(--green);text-shadow:4px 4px 0 #6b2a0a}
+#name h1{line-height:1.12}#ver{font-size:11px;line-height:1;color:var(--dim);margin:1px 0 0 5px}
 .sub{color:var(--dim);margin:0 0 8px;font-size:14px}
 .box{background:var(--panel);border:4px solid #7a4a22;padding:10px;margin:10px 0}
 #hist{width:100%;image-rendering:auto;background:#1a0d06;border:4px solid #7a4a22}
@@ -43,7 +44,7 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
   body{display:flex;flex-direction:column;height:auto;min-height:100%}
   #ui{display:contents}
   #top{order:0;position:static;justify-content:space-between;gap:10px;padding:6px 10px 8px}
-  #top h1{font-size:23px;text-shadow:3px 3px 0 #6b2a0a}
+  #top h1{font-size:23px;line-height:1;text-shadow:3px 3px 0 #6b2a0a}#ver{font-size:10px;margin-left:3px}
   #cats{display:flex;gap:6px}#cats button{font-size:12px;padding:8px 9px;margin:0!important}
   #scene{order:1;position:static;align-self:center;width:min(100vw,106vh);height:auto;aspect-ratio:16/9;flex:none}
   #left{order:2}#right{order:3}
@@ -54,11 +55,25 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
   .long{display:none!important}.brief{display:block!important}
   #how{cursor:default}#how summary{display:list-item;cursor:pointer}#how[open] summary{margin-bottom:6px}
 }
+#more{display:none}
+/* upright phones: the cabin fills the first screen behind the answer window; the graph waits below the fold */
+@media (max-width:860px) and (orientation:portrait){
+  :root{--u:calc(140vw / 240);--bar:50px} /* one scene pixel; 171 of 240 columns show: jars to window */
+  body{display:block;background:#2a170c}
+  #ui{display:block;padding:0;min-height:0}
+  #top{height:var(--bar);padding:4px 10px 0}
+  #scene{position:absolute;inset:auto;top:var(--bar);left:0;width:100vw;height:calc(135*var(--u));aspect-ratio:auto;object-fit:cover;object-position:48% 50%}
+  #ui>#left{position:relative;display:flex;flex-direction:column;min-height:calc(100vh - var(--bar));min-height:calc(100svh - var(--bar));padding:calc(124*var(--u)) 12px 0;padding-top:clamp(124*var(--u),100svh - 480px,134*var(--u))}
+  #left::before{content:"";position:absolute;z-index:-1;inset:calc(135*var(--u)) 0 0;background:var(--floor) calc(-33*var(--u)) calc(-7*var(--u))/calc(36*var(--u)) calc(12*var(--u));image-rendering:pixelated}
+  #left .box{margin-top:0}
+  #more{display:block;margin:auto auto 0;padding:14px 12px 10px;color:var(--ink);font-size:13px;text-decoration:none;text-shadow:0 0 4px #000,0 0 4px #000}
+  #ui>#right{background:var(--bg);border-top:4px solid #7a4a22;padding:6px 12px 16px}
+}
 </style></head><body>
 <canvas id="scene" width="240" height="135"></canvas>
 <div id="ui">
 <div id="top">
- <h1 style="display:flex;align-items:center;gap:10px"><span class="w"><span class="bigw">W</span>ikin</span></h1>
+ <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.0.2</div></div>
  <div id="cats"></div>
 </div>
 <section id="left">
@@ -70,6 +85,7 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
   <div class="total" id="total"></div>
  </div>
  <button id="again" style="display:none">Brew again</button>
+ <a id="more" href="#right">▼ Graph</a>
 </section>
 <section id="right">
  <div class="box"><div class="small long" style="margin-bottom:6px"><span id="histcap"></span></div>
@@ -103,6 +119,11 @@ var guesses=[], used=new Set(), t=0;
 const $=id=>document.getElementById(id), sc=$("scene").getContext("2d"), hc=$("hist").getContext("2d");
 // score explanation: always shown on desktop, a dropdown on phones
 const narrow=matchMedia("(max-width:860px)"),setHow=()=>{$("how").open=!narrow.matches};setHow();narrow.addEventListener("change",setHow);
+// floorboard tile, so the cabin floor carries on below the scene on phones (same pattern as buildBG)
+{const f=document.createElement("canvas");f.width=36;f.height=12;const c=f.getContext("2d"),r=(x,y,w,h,k)=>{c.fillStyle=k;c.fillRect(x,y,w,h)};
+ r(0,0,36,12,"#5a3a20");r(0,0,36,1,"#2e1b0e");r(0,6,36,1,"#2e1b0e");r(24,0,1,6,"#2e1b0e");r(6,6,1,6,"#2e1b0e");
+ [[4,3],[15,2],[30,4],[12,9],[21,10],[31,8]].forEach(([x,y])=>r(x,y,2,1,"#6d4828"));
+ document.documentElement.style.setProperty("--floor",`url(${f.toDataURL()})`)}
 // ---- pixel scene: witch's hut ----
 const W=240,H=135,FLOOR=104;
 const bg=document.createElement("canvas");bg.width=W;bg.height=H;const g=bg.getContext("2d");
