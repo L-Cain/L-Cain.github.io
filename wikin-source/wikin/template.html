@@ -632,6 +632,9 @@ function makeSound(ac){
   bed("lowpass",320,.24);bed("bandpass",750,.07);bed("bandpass",180,.1);bed("bandpass",2600,.012);
   const croak=(t,f=rand(95,125),peak=.09,dest=out)=>{const fl=filt("bandpass",f*5,2.5);fl.connect(dest);
     for(let i=0;i<9;i++)tone(t+i*.028,"sawtooth",f*(1+i*.012),f*.85,.004,.02,peak*Math.sin(Math.PI*(i+1)/10),fl)};
+  // a nearer frog outside the window: a two-part "rib-bit", the second part longer and rising
+  const ribbit=(t,f=rand(125,165),peak=1.9)=>{const fl=filt("bandpass",900,1.6);fl.frequency.setValueAtTime(750,t);fl.frequency.linearRampToValueAtTime(1350,t+.42);fl.connect(far);
+    [[0,5,1,.7],[.17,10,1.12,1]].forEach(([d,n,k,v])=>{for(let i=0;i<n;i++)tone(t+d+i*.021,"sawtooth",f*k*(1+i*.02),f*k*.9,.003,.016,peak*v*Math.sin(Math.PI*(i+1)/(n+1)),fl)})};
   const hoot=t=>{[[0,.34,1],[.62,.14,.8],[.82,.75,1]].forEach(([d,len,v])=>{
     tone(t+d,"sine",405,362,.08,len,.3*v,far);tone(t+d,"sine",810,724,.08,len*.7,.035*v,far);tone(t+d,"triangle",402,360,.09,len,.07*v,far)})};
   // an ingredient dropping into the pot: a recorded splosh, pitched a touch differently each time
@@ -640,7 +643,7 @@ function makeSound(ac){
   const sploosh=t=>{if(!splash)return;const src=ac.createBufferSource(),g=gain(.8);src.buffer=splash;src.playbackRate.value=rand(.94,1.06);src.connect(g);g.connect(out);src.start(t)};
   const next={},at=(k,first)=>next[k]===undefined?(next[k]=ac.currentTime+first):(next[k]=Math.max(next[k],ac.currentTime));
   function run(k,first,until,fn){let t=at(k,first);while(t<until)t+=fn(t);next[k]=t}
-  return {croak,hoot,sploosh,ready,
+  return {croak,ribbit,hoot,sploosh,ready,
     hush(){out.gain.value=0},fadeIn(sec){const t=ac.currentTime;out.gain.cancelScheduledValues(0);out.gain.setValueAtTime(0,t);out.gain.linearRampToValueAtTime(.8,t+sec)},
     schedule(until,busy){
       // fire: small ticks in clusters, with the odd loud snap
@@ -655,7 +658,8 @@ function makeSound(ac){
       [[4350,.03],[3950,.026],[3600,.022],[4650,.018],[3250,.016]].forEach(([f,v],k)=>run("cricket"+k,.2+k*.27,until,t=>{
         const n=k%2?4:3;for(let i=0;i<n;i++)tone(t+i*.034,"sine",f*rand(.99,1.01),f*.985,.005,.024,v*rand(.7,1),far);return Math.random()<.07?rand(1.2,2.6):rand(.3,.62)}));
       run("frog",5,until,t=>{const f=rand(100,150);croak(t,f,.07,far);if(Math.random()<.6)croak(t+.4,f*1.04,.055,far);return rand(6,14)});
-      run("owl",7,until,t=>{hoot(t);return rand(28,55)});
+      run("ribbit",rand(6,10),until,t=>{const f=rand(125,165);ribbit(t,f);if(Math.random()<.5)ribbit(t+rand(.7,.95),f);return rand(14,32)}); // now and then, up close
+      run("owl",11,until,t=>{hoot(t);return rand(28,55)});
     }};
 }
 let soundOn=true,audio=null,engine=null,soundTimer=0,croaked=0;
@@ -665,26 +669,28 @@ function soundTick(){
   engine.schedule(audio.currentTime+.35,slow()<burstUntil);
   if(curEv&&curEv.n==="frog"&&croaked!==curEv.s){croaked=curEv.s;[.2,.2+curEv.d/2].forEach(d=>engine.croak(audio.currentTime+d,112,.11))} // the shelf frog
 }
+// the speaker shows what is really happening: crossed out while muted or still held back by the browser
+function showSound(){const on=soundOn&&audio&&audio.state==="running";$("snd").classList.toggle("muted",!on);$("snd").title=on?"Mute sound":"Turn sound on"}
 function syncSound(){
-  $("snd").classList.toggle("muted",!soundOn);$("snd").title=soundOn?"Mute sound":"Turn sound on";
   if(soundOn&&!document.hidden){
     const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
     if(!audio){audio=new AC();engine=makeSound(audio);engine.hush();
-      let first=true;const on=()=>{if(first&&audio.state==="running"){first=false;engine.fadeIn(3.5);lift()}};audio.addEventListener("statechange",on);on(); // picture and sound come up together
+      let first=true;const on=()=>{if(first&&audio.state==="running"){first=false;engine.fadeIn(performance.now()-liftedAt<800?3.5:1.5)}showSound()};audio.addEventListener("statechange",on);on();
       soundTimer=setInterval(soundTick,100)}
     audio.resume();
   }else if(audio)audio.suspend();
+  showSound();
 }
-function lift(){document.body.classList.remove("dark")}
-// browsers only allow sound after a tap, click or key press; the first one also raises the curtain
-["click","keydown","touchend"].forEach(n=>document.addEventListener(n,()=>{if(!soundOn||!(window.AudioContext||window.webkitAudioContext))lift()},true));
+// browsers only allow sound after a tap, click or key press
+let liftedAt=1e12;
 const wake=e=>{if(!soundOn||(e.target.closest&&e.target.closest("#snd")))return;if(!audio||audio.state!=="running")syncSound()};
-["click","keydown","touchend"].forEach(n=>document.addEventListener(n,wake,true));
-$("snd").addEventListener("click",()=>{if(soundOn&&!audio){syncSound();return}soundOn=!soundOn;try{localStorage.setItem("wikin-sound",soundOn?"on":"off")}catch(e){}syncSound()});
+["pointerdown","pointerup","touchend","click","keydown"].forEach(n=>document.addEventListener(n,wake,true));
+$("snd").addEventListener("click",()=>{if(soundOn&&(!audio||audio.state!=="running")){syncSound();return}soundOn=!soundOn;try{localStorage.setItem("wikin-sound",soundOn?"on":"off")}catch(e){}syncSound()});
 document.addEventListener("visibilitychange",()=>{if(audio)syncSound()});
-$("snd").title="Mute sound";$("snd").classList.toggle("muted",!soundOn);
+showSound();
 setCat(Object.keys(CATS)[0]);drawScene();
-// opening: where the browser lets sound play unprompted it starts by itself; otherwise wait for a first tap or key, but never stay black for long
+// opening: a moment of black, then picture and sound fade up together with no press needed.
+// Browsers may refuse sound on a page nobody has touched; then it fades in at the first click, tap or key instead.
 const begin=()=>{if(document.hidden){document.addEventListener("visibilitychange",begin,{once:true});return}
-  setTimeout(()=>{if(soundOn)syncSound();else lift()},1200);setTimeout(lift,5000)};begin();
+  setTimeout(()=>{if(soundOn)syncSound();liftedAt=performance.now();document.body.classList.remove("dark")},900)};begin();
 </script></body></html>
