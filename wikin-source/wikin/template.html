@@ -194,20 +194,20 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
   sky([[0,"#101c2a"],[7,"#122130"],[13,"#152736"],[18,"#192e3b"],[23,"#1d3540"]]);
   for(let y=-6;y<=6;y++)for(let x=-6;x<=6;x++)if(x*x+y*y<=38&&(x-3)*(x-3)+(y+2)*(y+2)>29)p(27+x,12+y,1,1,"#f6e8b4"); // crescent moon
   for(let x=0;x<ww;x++)p(x,26-Math.round(2*Math.abs(Math.sin(x*.55))+1.5*Math.sin(x*.21)),1,8,"#142928");
-  p(0,31,ww,13,"#132c37");p(0,30,ww,1,"#42605a");p(0,29,ww,1,"#2a4643");
+  p(0,31,ww,13,"#0d202a");p(0,30,ww,1,"#35504c");p(0,29,ww,1,"#233c3a");
   [[24,32,7],[25,34,6],[23,36,7],[26,38,4],[24,40,5]].forEach(([x,y,w])=>p(x,y,w,1,"#c8b880"));
-  [[14,32,4],[16,35,3],[22,33,2],[31,35,4],[24,37,2],[30,40,3]].forEach(([x,y,w])=>p(x,y,w,1,"#23464f"));
+  [[14,32,4],[16,35,3],[22,33,2],[31,35,4],[24,37,2],[30,40,3]].forEach(([x,y,w])=>p(x,y,w,1,"#183540"));
   // dark flat bank the tree stands on: runs in from the left and stops at the water's edge, with a mossy rim along the shore
-  [12,14,15,16,17,17,18,18,18,18,18].forEach((e,k)=>{p(0,33+k,e+1,1,"#0d1812");p(e,33+k,1,1,"#2c4630")});p(0,33,13,1,"#2c4630");
-  [[5,32],[14,33],[16,35]].forEach(([x,y])=>p(x,y,1,1,"#2c4630"));
+  [14,16,17,17,18,18,18,18,18,18,18,18,18].forEach((e,k)=>{p(0,31+k,e+1,1,"#0a130e");p(e,31+k,1,1,"#21362a")});p(0,31,15,1,"#21362a");
+  [[6,30],[14,30],[17,32],[8,40],[15,41]].forEach(([x,y])=>p(x,y,1,1,"#21362a"));
   // bare tree, one connected shape kept clear of the curtains, with moss hanging from its limbs (rows start at x 6, y 5)
   [".#.......#...",".##......#...","..#..#...##..","..##.#..##...","...#.##.#....","...##.###....","....####.....","....###......",
    "....###....#.","....###...##.","....###..##..","#...######...","##..####.....",".######......","..#####......",
-   ...Array(11).fill("....###......"),"....####.....","...######....","..########..."]
-    .forEach((r,j)=>[...r].forEach((ch,i)=>{if(ch==="#")p(6+i,5+j,1,1,"#0a1210")}));
+   ...Array(15).fill("....###......"),"....####.....","...######....","..########..."]
+    .forEach((r,j)=>[...r].forEach((ch,i)=>{if(ch==="#")p(6+i,5+j,1,1,"#040706")}));
   [[8,9,3],[15,9,4],[16,16,2],[17,15,2],[6,18,4],[7,19,2]].forEach(([x,y,h])=>p(x,y,1,h,"#3c5440"));
   [[31,29,15],[33,26,18],[35,31,13],[28,34,10]].forEach(([x,y,h])=>{p(x,y,1,h,"#0c1a12");p(x,y,1,4,"#5a3a1e")});
-  p(24,42,4,1,"#3f7a44");p(22,40,3,1,"#3f7a44");
+  p(24,42,4,1,"#2c5834");p(22,40,3,1,"#2c5834");
   // shelves
   const shelf=(x,y,w)=>{R(g,x,y,w,3,"#6b4524");R(g,x,y,w,1,"#9a6a3a");R(g,x,y+3,w,1,"#1b0e06");R(g,x+3,y+4,2,5,"#2a170c");R(g,x+w-5,y+4,2,5,"#2a170c")};
   shelf(8,40,103);shelf(8,70,64);
@@ -437,7 +437,7 @@ function twinkle(sec,slot,every,life,at,last=Infinity){ // at(r1,r2) -> [x,y,max
 var burstCol="#ffb347";
 // a guess lights the potion from inside, throwing its color up over the witch and wall: an instant flash, then two dimmer held frames.
 // The rarer the answer the bigger it gets, per tier: height, spread, brightness, time stretch, light on the whole room
-const GLOW=[[.24,1,1],[.24,.55,.9],[.26,.22,.77]]; // [seconds, brightness, height]
+const GLOW=[[.144,1,1],[.144,.55,.9],[.156,.22,.77]]; // [seconds, brightness, height]
 const GLOWT=[[24,.12,.6,.7,0],[38,.2,.75,.85,0],[54,.3,.9,1,0],[74,.42,1.1,1.2,.07],[92,.62,1.35,1.5,.16]];
 const tint=(c,k)=>{const n=parseInt(c.slice(1),16),m=v=>Math.round(v+(255-v)*k);return `rgb(${m(n>>16)},${m(n>>8&255)},${m(n&255)})`};
 function potionGlow(t,cx,cy,col){
@@ -482,7 +482,8 @@ function drawScene(){
     if(shut){const z=wk>.36&&wk<.62?2:1;R(sc,104,34-z,1,z*2+1,"#ffb01e");R(sc,104-z,34,z*2+1,1,"#ffb01e");R(sc,104,34,1,1,"#ffffff")}}
   // fire glow + fire (always lit, gently)
   const flick=(Math.sin(sec*5)+Math.sin(sec*3.3))*.5;
-  for(let k=4;k>=1;k--){sc.fillStyle=`rgba(255,140,30,${.025+.01*flick})`;const r=k*20;sc.fillRect(120-r,FLOOR+10-r*.7,r*2,r*.7+(H-FLOOR))}
+  lc.clearRect(0,0,W,H);for(let k=4;k>=1;k--){lc.fillStyle=`rgba(255,140,30,${.025+.01*flick})`;const r=k*20;lc.fillRect(120-r,FLOOR+10-r*.7,r*2,r*.7+(H-FLOOR))}
+  lc.globalCompositeOperation="destination-out";lc.drawImage(GLASS,0,0);lc.globalCompositeOperation="source-over";sc.drawImage(lcv,0,0); // not on the view outside
   const stp=prog('stir'),pose=stirPose(poseOf(stp));
   const WX=108+pose.sway,WY=42+pose.dip;drawWitch(sc,WX,WY);
   // witch's concerned blink: worried brows, two slow blinks, a bead of sweat
