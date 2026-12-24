@@ -78,7 +78,7 @@ body.dark #veil{opacity:1;pointer-events:auto}body.dark #snd{opacity:0!important
 <div id="ui">
 <div id="veil"></div>
 <div id="top">
- <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.3.3<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
+ <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.3.4<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
  <div id="cats"></div>
 </div>
 <section id="left">
@@ -184,15 +184,18 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
   // moonlit swamp: crescent moon, far treeline, mist, water, bare mossy cypress, cattails, lily pads, fireflies
   const p=(x,y,w,h,c)=>{const x0=Math.max(0,x),y0=Math.max(0,y),x1=Math.min(ww,x+w),y1=Math.min(wh,y+h);if(x1>x0&&y1>y0)R(g,wx+x0,wy+y0,x1-x0,y1-y0,c)};
   const sky=b=>b.forEach(([y,c],i)=>p(0,y,ww,(b[i+1]?b[i+1][0]:wh)-y,c));
-  const ln=(x0,y0,x1,y1,w,c)=>{const n=Math.max(Math.abs(x1-x0),Math.abs(y1-y0))||1;for(let i=0;i<=n;i++)p(Math.round(x0+(x1-x0)*i/n),Math.round(y0+(y1-y0)*i/n),w,1,c)};
   sky([[0,"#0e1a28"],[9,"#152838"],[16,"#1f3c46"],[23,"#315652"]]);
   for(let y=-6;y<=6;y++)for(let x=-6;x<=6;x++)if(x*x+y*y<=38&&(x-3)*(x-3)+(y+2)*(y+2)>29)p(27+x,12+y,1,1,"#f6e8b4"); // crescent moon
   for(let x=0;x<ww;x++)p(x,26-Math.round(2*Math.abs(Math.sin(x*.55))+1.5*Math.sin(x*.21)),1,8,"#18302e");
   p(0,31,ww,13,"#10242a");p(0,30,ww,1,"#5a7a6c");p(0,29,ww,1,"#3a5a54");
   [[24,32,7],[25,34,6],[23,36,7],[26,38,4],[24,40,5]].forEach(([x,y,w])=>p(x,y,w,1,"#c8b880"));
   [[5,35,6],[13,33,5],[14,39,6]].forEach(([x,y,w])=>p(x,y,w,1,"#24444a"));
-  const T="#0a1210";ln(9,8,10,33,3,T);p(7,31,7,2,T);p(5,33,11,2,T);ln(10,15,16,9,1,T);ln(16,9,17,5,1,T);ln(14,11,18,12,1,T);ln(9,12,5,6,1,T);ln(10,20,15,18,1,T);ln(9,18,4,15,1,T);
-  [[15,11,5],[17,13,4],[13,19,5],[15,18,4],[5,16,6],[7,17,4]].forEach(([x,y,h])=>p(x,y,1,h,"#3c5440"));
+  // bare tree, one connected shape kept clear of the curtains, with moss hanging from its limbs (rows start at x 6, y 5)
+  [".#.......#...",".##......#...","..#..#...##..","..##.#..##...","...#.##.#....","...##.###....","....####.....","....###......",
+   "....###....#.","....###...##.","....###..##..","#...######...","##..####.....",".######......","..#####......",
+   ...Array(11).fill("....###......"),"....####.....","...#####.....","..#######....","..##...##...."]
+    .forEach((r,j)=>[...r].forEach((ch,i)=>{if(ch==="#")p(6+i,5+j,1,1,"#0a1210")}));
+  [[8,9,3],[15,9,4],[16,16,2],[17,15,2],[6,18,4],[7,19,2]].forEach(([x,y,h])=>p(x,y,1,h,"#3c5440"));
   [[31,29,15],[33,26,18],[35,31,13],[28,34,10]].forEach(([x,y,h])=>{p(x,y,1,h,"#0c1a12");p(x,y,1,4,"#5a3a1e")});
   p(18,41,5,1,"#2e5a34");p(27,42,4,1,"#2e5a34");
   // shelves
@@ -379,7 +382,7 @@ function tickEv(sec){
 const prog=n=>curEv&&curEv.n===n?Math.min(.999,(slow()-curEv.s)/curEv.d):-1;
 window.WIKIN_FORCE=n=>{curEv={n,s:slow(),d:EV[n]}};  // for testing
 // fire, candles, lantern, bubbles are always on
-const STARS=[[5,3],[14,5],[3,13],[17,18],[24,3],[33,6],[36,14],[32,19]]; // a few, spread over the open sky, clear of the moon, tree and curtains
+const STARS=[[5,3],[12,4],[3,13],[17,18],[24,3],[33,6],[36,14],[32,19]]; // a few, spread over the open sky, clear of the moon, tree and curtains
 const CAT=[
 "...k.......k.....","...kk.....kk.....","...kpk...kpk.....","...kkkkkkkkk.....","..kkkkkkkkkkk....",
 "..kkekkkkkekk....","..kkkkkpkkkkk....","...hkkkkkkkh.....","....kkkkkkk......","....kkkkkkk......",
