@@ -368,7 +368,7 @@ function pickEv(){
   return lastEv=bag.pop();
 }
 function tickEv(sec){
-  if(curEv&&sec>=curEv.s+curEv.d){curEv=null;nextAt=sec+1.5+Math.random()*3.5}      // 1.5-5 s of quiet between events
+  if(curEv&&sec>=curEv.s+curEv.d){curEv=null;nextAt=sec+3+Math.random()*7}      // 3-10 s of quiet between events
   if(!curEv&&sec>=nextAt){const n=pickEv();curEv={n,s:sec,d:EV[n]*(.9+Math.random()*.2)}}
 }
 const prog=n=>curEv&&curEv.n===n?Math.min(.999,(slow()-curEv.s)/curEv.d):-1;

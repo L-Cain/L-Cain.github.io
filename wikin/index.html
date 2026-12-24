@@ -73,7 +73,7 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
 <canvas id="scene" width="240" height="135"></canvas>
 <div id="ui">
 <div id="top">
- <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.2.4<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
+ <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.2.5<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
  <div id="cats"></div>
 </div>
 <section id="left">
@@ -368,7 +368,7 @@ function pickEv(){
   return lastEv=bag.pop();
 }
 function tickEv(sec){
-  if(curEv&&sec>=curEv.s+curEv.d){curEv=null;nextAt=sec+1.5+Math.random()*3.5}      // 1.5-5 s of quiet between events
+  if(curEv&&sec>=curEv.s+curEv.d){curEv=null;nextAt=sec+3+Math.random()*7}      // 3-10 s of quiet between events
   if(!curEv&&sec>=nextAt){const n=pickEv();curEv={n,s:sec,d:EV[n]*(.9+Math.random()*.2)}}
 }
 const prog=n=>curEv&&curEv.n===n?Math.min(.999,(slow()-curEv.s)/curEv.d):-1;
