@@ -73,7 +73,7 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
 <canvas id="scene" width="240" height="135"></canvas>
 <div id="ui">
 <div id="top">
- <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.0.4<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
+ <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.0.5<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
  <div id="cats"></div>
 </div>
 <section id="left">
@@ -549,6 +549,7 @@ function submit(txt){
   if(used.has(i)){m.textContent="Already in the cauldron!";return}
   used.add(i); const s=score(i); const col=rarity(s); guesses.push({i,s,col,name:pages[i][0]}); burstCol=col; flash=30;burstUntil=slow()+5;
   m.style.color="#ffb347";m.textContent=`${pages[i][0]}: ${s}% of ${cat.label} are more famous.`;
+  if(soundOn&&engine)engine.sploosh(audio.currentTime+.02);
   $("q").value="";hideS();render();
 }
 // autocomplete
@@ -579,31 +580,43 @@ function makeSound(ac){
    const f=sr/10|0;for(let i=0;i<f;i++){const k=i/f;b[i]=b[i]*k+b[b.length-f+i]*(1-k)}} // cross-fade so the loop has no click
   const filt=(type,f,q)=>{const n=ac.createBiquadFilter();n.type=type;n.frequency.value=f;n.Q.value=q;return n};
   const gain=v=>{const g=ac.createGain();g.gain.value=v;return g};
+  // "far away": highs rolled off, mostly heard through a generated night-air reverb
+  const far=filt("lowpass",3800,.5);
+  {const n=sr*2.2|0,ir=ac.createBuffer(2,n,sr);for(let c=0;c<2;c++){const d=ir.getChannelData(c);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/n,3)}
+   const rv=ac.createConvolver(),dry=gain(.35),wet=gain(.55);rv.buffer=ir;far.connect(dry);dry.connect(out);far.connect(rv);rv.connect(wet);wet.connect(out)}
   const env=(t,a,peak,d,dest)=>{const g=gain(0);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(peak,t+a);g.gain.exponentialRampToValueAtTime(.0001,t+a+d);g.connect(dest||out);return g};
   const burst=(t,d,type,f,q,peak,a=.002)=>{const src=ac.createBufferSource(),fl=filt(type,f,q);src.buffer=noise;src.connect(fl);fl.connect(env(t,a,peak,d));src.start(t,rand(0,1));src.stop(t+a+d+.05)};
   const tone=(t,type,f0,f1,a,d,peak,dest)=>{const o=ac.createOscillator();o.type=type;o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+a+d);o.connect(env(t,a,peak,d,dest));o.start(t);o.stop(t+a+d+.05)};
   // steady beds: the fire's low roar and a faint night breeze
   const bed=(type,f,v)=>{const src=ac.createBufferSource(),fl=filt(type,f,.5),g=gain(v);src.buffer=brown;src.loop=true;src.connect(fl);fl.connect(g);g.connect(out);src.start(0,rand(0,3))};
-  bed("lowpass",320,.16);bed("bandpass",650,.025);
-  const croak=(t,f=rand(95,125),peak=.09)=>{const fl=filt("bandpass",f*5,2.5);fl.connect(out);
+  bed("lowpass",320,.24);bed("bandpass",750,.07);bed("bandpass",180,.1);bed("bandpass",2600,.012);
+  const croak=(t,f=rand(95,125),peak=.09,dest=out)=>{const fl=filt("bandpass",f*5,2.5);fl.connect(dest);
     for(let i=0;i<9;i++)tone(t+i*.028,"sawtooth",f*(1+i*.012),f*.85,.004,.02,peak*Math.sin(Math.PI*(i+1)/10),fl)};
+  const hoot=t=>{[[0,.34,1],[.62,.14,.8],[.82,.75,1]].forEach(([d,len,v])=>{
+    tone(t+d,"sine",405,362,.08,len,.3*v,far);tone(t+d,"sine",810,724,.08,len*.7,.035*v,far);tone(t+d,"triangle",402,360,.09,len,.07*v,far)})};
+  // something heavy dropped in the pot: slap, low gulp, then a few droplets falling back
+  const sploosh=t=>{
+    const src=ac.createBufferSource(),lp=filt("lowpass",5200,.8);src.buffer=noise;src.connect(lp);lp.frequency.setValueAtTime(5200,t);lp.frequency.exponentialRampToValueAtTime(350,t+.42);
+    lp.connect(env(t,.012,.6,.5));src.start(t,rand(0,1));src.stop(t+.6);
+    tone(t,"sine",260,55,.008,.26,.55);tone(t+.09,"sine",130,390,.02,.14,.22);burst(t+.03,.22,"bandpass",1500,.8,.3,.02);
+    for(let i=0;i<7;i++){const f=rand(350,1100);tone(t+rand(.18,.75),"sine",f,f*rand(1.5,2.2),.004,rand(.03,.07),rand(.05,.13))}};
   const next={},at=(k,first)=>next[k]===undefined?(next[k]=ac.currentTime+first):(next[k]=Math.max(next[k],ac.currentTime));
   function run(k,first,until,fn){let t=at(k,first);while(t<until)t+=fn(t);next[k]=t}
-  return {croak,
+  return {croak,hoot,sploosh,
     schedule(until,busy){
       // fire: small ticks in clusters, with the odd loud snap
       run("crackle",.1,until,t=>{const r=Math.random();
         if(r<.05){burst(t,.05,"bandpass",rand(900,1800),1,.55);burst(t+.012,.02,"highpass",3000,.7,.25)}
         else burst(t,rand(.004,.022),"bandpass",rand(1400,5200),1.4,rand(.04,.22));
-        return Math.random()<.45?rand(.012,.06):rand(.08,.4)});
+        return Math.random()<.55?rand(.01,.05):rand(.05,.24)});
       // cauldron: rising "bloops", quicker and louder for a few seconds after an answer
       run("bubble",.3,until,t=>{const f=rand(150,420);tone(t,"sine",f,f*rand(1.8,2.6),.012,rand(.045,.09),rand(.05,.13)*(busy?1.3:1));
         return busy?rand(.035,.13):rand(.09,.5)});
-      // swamp night: two crickets, a distant frog, now and then an owl
-      for(const [k,f,v,first] of [["cricket1",4300,.014,1],["cricket2",3750,.008,2.3]])
-        run(k,first,until,t=>{for(let i=0;i<3;i++)tone(t+i*.036,"sine",f,f*.99,.004,.022,v);return Math.random()<.12?rand(2,4.5):rand(.55,.85)});
-      run("frog",5,until,t=>{const f=rand(100,150);croak(t,f,.035);if(Math.random()<.6)croak(t+.4,f*1.04,.028);return rand(6,14)});
-      run("owl",11,until,t=>{[[0,.22],[.42,.16],[.66,.5]].forEach(([d,len])=>tone(t+d,"sine",390,355,.07,len,.055));return rand(20,40)});
+      // swamp night, at a distance: a chorus of crickets, a frog, and once in a while an owl
+      [[4350,.03],[3950,.026],[3600,.022],[4650,.018],[3250,.016]].forEach(([f,v],k)=>run("cricket"+k,.2+k*.27,until,t=>{
+        const n=k%2?4:3;for(let i=0;i<n;i++)tone(t+i*.034,"sine",f*rand(.99,1.01),f*.985,.005,.024,v*rand(.7,1),far);return Math.random()<.07?rand(1.2,2.6):rand(.3,.62)}));
+      run("frog",5,until,t=>{const f=rand(100,150);croak(t,f,.07,far);if(Math.random()<.6)croak(t+.4,f*1.04,.055,far);return rand(6,14)});
+      run("owl",7,until,t=>{hoot(t);return rand(28,55)});
     }};
 }
 let soundOn=true,audio=null,engine=null,soundTimer=0,croaked=0;
