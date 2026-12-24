@@ -85,7 +85,7 @@ body.dark #veil{opacity:1;pointer-events:auto}body.dark #snd{opacity:0!important
 <div id="ui">
 <div id="veil"></div>
 <div id="top">
- <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.3.7<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
+ <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.3.8<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
  <div id="cats"></div>
 </div>
 <section id="left">
@@ -692,7 +692,7 @@ function makeSound(ac){
       // swamp night, at a distance: a chorus of crickets, a frog, and once in a while an owl
       [[4350,.03],[3950,.026],[3600,.022],[4650,.018],[3250,.016]].forEach(([f,v],k)=>run("cricket"+k,.2+k*.27,until,t=>{
         const n=k%2?4:3;for(let i=0;i<n;i++)tone(t+i*.034,"sine",f*rand(.99,1.01),f*.985,.005,.024,v*rand(.7,1),far);return Math.random()<.07?rand(1.2,2.6):rand(.3,.62)}));
-      run("ribbit",rand(5,9),until,t=>{ribbit(t,{twice:Math.random()<.5});return rand(12,28)}); // now and then, outside the window
+      run("ribbit",rand(5,9),until,t=>{ribbit(t,{twice:Math.random()<.5});return rand(16,37.3)}); // now and then, outside the window
       run("owl",11,until,t=>{hoot(t);return rand(28,55)});
     }};
 }

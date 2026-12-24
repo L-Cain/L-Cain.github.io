@@ -692,7 +692,7 @@ function makeSound(ac){
       // swamp night, at a distance: a chorus of crickets, a frog, and once in a while an owl
       [[4350,.03],[3950,.026],[3600,.022],[4650,.018],[3250,.016]].forEach(([f,v],k)=>run("cricket"+k,.2+k*.27,until,t=>{
         const n=k%2?4:3;for(let i=0;i<n;i++)tone(t+i*.034,"sine",f*rand(.99,1.01),f*.985,.005,.024,v*rand(.7,1),far);return Math.random()<.07?rand(1.2,2.6):rand(.3,.62)}));
-      run("ribbit",rand(5,9),until,t=>{ribbit(t,{twice:Math.random()<.5});return rand(12,28)}); // now and then, outside the window
+      run("ribbit",rand(5,9),until,t=>{ribbit(t,{twice:Math.random()<.5});return rand(16,37.3)}); // now and then, outside the window
       run("owl",11,until,t=>{hoot(t);return rand(28,55)});
     }};
 }
