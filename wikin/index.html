@@ -55,25 +55,23 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
   .long{display:none!important}.brief{display:block!important}
   #how{cursor:default}#how summary{display:list-item;cursor:pointer}#how[open] summary{margin-bottom:6px}
 }
-#more{display:none}
-/* upright phones: the cabin fills the first screen behind the answer window; the graph waits below the fold */
+/* upright phones: the cabin sits behind the answer window, with the graph right after it */
 @media (max-width:860px) and (orientation:portrait){
   :root{--u:calc(140vw / 240);--bar:50px} /* one scene pixel; 171 of 240 columns show: jars to window */
   body{display:block;background:#2a170c}
-  #ui{display:block;padding:0;min-height:0}
+  #ui{display:block;position:relative;padding:0;min-height:100vh;min-height:100svh}
   #top{height:var(--bar);padding:4px 10px 0}
   #scene{position:absolute;inset:auto;top:var(--bar);left:0;width:100vw;height:calc(135*var(--u));aspect-ratio:auto;object-fit:cover;object-position:48% 50%}
-  #ui>#left{position:relative;display:flex;flex-direction:column;min-height:calc(100vh - var(--bar));min-height:calc(100svh - var(--bar));padding:calc(124*var(--u)) 12px 0;padding-top:clamp(124*var(--u),100svh - 480px,134*var(--u))}
-  #left::before{content:"";position:absolute;z-index:-1;inset:calc(135*var(--u)) 0 0;background:var(--floor) calc(-33*var(--u)) calc(-7*var(--u))/calc(36*var(--u)) calc(12*var(--u));image-rendering:pixelated}
+  #ui>#left{position:relative;display:flex;flex-direction:column;padding:calc(124*var(--u)) 12px 0;padding-top:clamp(124*var(--u),100svh - 480px,134*var(--u))}
+  #ui::before{content:"";position:absolute;z-index:-1;inset:calc(var(--bar) + 135*var(--u)) 0 0;background:var(--floor) calc(-33*var(--u)) calc(-7*var(--u))/calc(36*var(--u)) calc(12*var(--u));image-rendering:pixelated}
   #left .box{margin-top:0}
-  #more{display:block;margin:auto auto 0;padding:14px 12px 10px;color:var(--ink);font-size:13px;text-decoration:none;text-shadow:0 0 4px #000,0 0 4px #000}
-  #ui>#right{background:var(--bg);border-top:4px solid #7a4a22;padding:6px 12px 16px}
+  #ui>#right{padding:0 12px 16px}
 }
 </style></head><body>
 <canvas id="scene" width="240" height="135"></canvas>
 <div id="ui">
 <div id="top">
- <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.0.2</div></div>
+ <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.0.3</div></div>
  <div id="cats"></div>
 </div>
 <section id="left">
@@ -85,7 +83,6 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
   <div class="total" id="total"></div>
  </div>
  <button id="again" style="display:none">Brew again</button>
- <a id="more" href="#right">▼ Graph</a>
 </section>
 <section id="right">
  <div class="box"><div class="small long" style="margin-bottom:6px"><span id="histcap"></span></div>
@@ -185,22 +182,6 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
   [[15,11,5],[17,13,4],[13,19,5],[15,18,4],[5,16,6],[7,17,4]].forEach(([x,y,h])=>p(x,y,1,h,"#3c5440"));
   [[31,29,15],[33,26,18],[35,31,13],[28,34,10]].forEach(([x,y,h])=>{p(x,y,1,h,"#0c1a12");p(x,y,1,4,"#5a3a1e")});
   p(18,41,5,1,"#2e5a34");p(27,42,4,1,"#2e5a34");
-  [[12,27],[22,28],[17,36],[30,24]].forEach(([x,y])=>p(x,y,1,1,"#e4f070"));
-  // window cross + sill
-  R(g,wx+ww/2-1,wy,2,wh,"#24130a");R(g,wx,wy+wh/2-1,ww,2,"#24130a");
-  R(g,wx-5,wy+wh+3,ww+10,3,"#5a3822");R(g,wx-5,wy+wh+6,ww+10,1,"#22130b");
-  // curtains: two panels tied back, joined across the top by a scalloped valance
-  const CUR="#8a2a1a",CURd="#6a1f14",CURl="#aa3a22";
-  for(let y=0;y<wh+4;y++){const o=Math.round(1.5*Math.sin(y/4)),flare=y>26?Math.min(3,(y-26)>>2):0,nar=(y>18&&y<28)?2:0;
-    const lw=8+o+flare-nar,rw=8+o+flare-nar;
-    R(g,wx-5,wy-3+y,lw,1,CUR);R(g,wx+ww+5-rw,wy-3+y,rw,1,CUR);
-    R(g,wx-5,wy-3+y,1,1,CURl);R(g,wx+ww+4,wy-3+y,1,1,CURd);
-    if(y%4===1){R(g,wx-3,wy-3+y,1,1,CURd);R(g,wx+ww+1,wy-3+y,1,1,CURd)}}
-  // tiebacks
-  R(g,wx-5,wy+22,7,2,"#e8c060");R(g,wx+ww-2,wy+22,7,2,"#e8c060");
-  // valance across the top, scalloped lower edge
-  for(let x=-5;x<ww+5;x++){const d=4+Math.round(2*Math.abs(Math.sin((x+5)*Math.PI/8)));R(g,wx+x,wy-3,1,d,CUR);R(g,wx+x,wy-3,1,1,CURl);R(g,wx+x,wy-3+d-1,1,1,CURd)}
-  R(g,wx-7,wy-6,ww+14,3,"#3a2214");R(g,wx-8,wy-6,2,3,"#c8a040");R(g,wx+ww+6,wy-6,2,3,"#c8a040");
   // shelves
   const shelf=(x,y,w)=>{R(g,x,y,w,3,"#6b4524");R(g,x,y,w,1,"#9a6a3a");R(g,x,y+3,w,1,"#1b0e06");R(g,x+3,y+4,2,5,"#2a170c");R(g,x+w-5,y+4,2,5,"#2a170c")};
   shelf(8,40,103);shelf(8,70,64);
@@ -215,21 +196,6 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
   // lower shelf items
   jar(g,12,60,"#e8a23a",true);jar(g,22,60,"#ff7a5a",true);jar(g,48,60,"#d9703a",true);
   book(g,60,56,5,14,"#8a5a1f");book(g,65,58,4,12,"#6a4a2a");
-  // drying rods and hanging things
-  R(g,78,9,92,1,"#6b4a22"); // one long rod, clear of the title
-  const tie=(x,y)=>{R(g,x,y,1,2,"#c8a85a");R(g,x-1,y+2,3,1,"#8a6a3a")};
-  // sage bunch (grey-green leaves)
-  (function(x,y){tie(x+3,y);for(let r=0;r<12;r++){const w=2+Math.min(r,6);for(let i=0;i<w;i++){const px=x+3-(w>>1)+i;R(g,px,y+3+r,1,1,rnd()<.35?"#5a6a3a":rnd()<.5?"#8a9a6a":"#6f7f4a")}}})(84,10);
-  // chili string
-  (function(x,y){R(g,x,y,1,24,"#8a6a3a");for(let k=0;k<5;k++){const yy=y+3+k*4,l=k%2?-2:1;R(g,x+l,yy,2,1,"#4a7a2a");R(g,x+l,yy+1,2,3,"#c8301a");R(g,x+l+(l<0?0:1),yy+1,1,3,"#8a1a0a");R(g,x+l,yy+4,1,1,"#c8301a")}})(142,10);
-  // garlic braid
-  (function(x,y){R(g,x+1,y,2,4,"#c8a85a");for(let k=0;k<3;k++){const yy=y+4+k*4,l=k%2?-2:1;R(g,x+l,yy,4,4,"#e8dcc0");R(g,x+l,yy+3,4,1,"#b8a888");R(g,x+l+1,yy,2,1,"#fff1d6")}R(g,x+1,y+16,2,2,"#c8a85a")})(113,10);
-  // lavender bunch (dusty mauve flower spikes)
-  (function(x,y){tie(x+3,y);for(let i=0;i<7;i++){const px=x+i-0,len=8+(i%3)*2;R(g,px,y+3,1,3,"#6a7a3a");R(g,px,y+6,1,len-3,i%2?"#a8607a":"#8a4a6a");R(g,px,y+6+len-3,1,1,"#c8809a")}})(154,10);
-  // dried marigolds, heads down
-  (function(x,y){tie(x+3,y);for(let i=0;i<3;i++){const px=x+i*3;R(g,px+1,y+3,1,5+i%2,"#6a7a3a");const cy=y+8+i%2*2;R(g,px-0,cy,4,3,"#e8962a");R(g,px+1,cy+1,2,2,"#ffd24a");R(g,px,cy,1,1,"#c8601a")}})(96,10);
-  // wheat sheaf
-  (function(x,y){tie(x+3,y);for(let i=0;i<6;i++){const px=x+i,len=9+(i%2)*2;R(g,px,y+3,1,len,"#c8a03a");R(g,px,y+3+len-4,1,4,"#e8c060");R(g,px,y+3+len,1,2,"#a88020")}})(128,10);
   // lantern frame (light and flame are drawn live)
   R(g,LX-1,8,3,1,"#c8a040");R(g,LX,9,1,4,"#2a2a34");R(g,LX-1,12,3,1,"#2a2a34");R(g,LX-2,14,5,1,"#3a3a48");R(g,LX-3,15,7,1,"#2a2a34");
   R(g,LX-4,16,1,10,"#2a2a34");R(g,LX+4,16,1,10,"#2a2a34");R(g,LX-3,16,7,1,"#2a2a34");R(g,LX-3,25,7,1,"#2a2a34");R(g,LX-3,26,7,1,"#3a3a48");R(g,LX-2,27,5,1,"#2a2a34");
@@ -249,6 +215,53 @@ function herb(c,x,y,col){R(c,x+2,y,1,6,"#6b4a22");R(c,x,y+6,5,2,col);R(c,x+1,y+8
    for(let i=0;i<5;i++)inkLine(g,i,[4,3,4,3,4][i],true,"#a88a58");
   }
 })();
+// herbs on the rod: a tight row on desktop (the title covers the left), spread across the ceiling on phones
+const herbLayer=(rod,at)=>{const cv=document.createElement("canvas");cv.width=W;cv.height=H;const g=cv.getContext("2d");
+  R(g,rod[0],9,rod[1],1,"#6b4a22");
+  const tie=(x,y)=>{R(g,x,y,1,2,"#c8a85a");R(g,x-1,y+2,3,1,"#8a6a3a")};
+  // sage bunch (grey-green leaves)
+  (function(x,y){tie(x+3,y);for(let r=0;r<12;r++){const w=2+Math.min(r,6);for(let i=0;i<w;i++){const px=x+3-(w>>1)+i;R(g,px,y+3+r,1,1,rnd()<.35?"#5a6a3a":rnd()<.5?"#8a9a6a":"#6f7f4a")}}})(at.sage,10);
+  // chili string
+  (function(x,y){R(g,x,y,1,24,"#8a6a3a");for(let k=0;k<5;k++){const yy=y+3+k*4,l=k%2?-2:1;R(g,x+l,yy,2,1,"#4a7a2a");R(g,x+l,yy+1,2,3,"#c8301a");R(g,x+l+(l<0?0:1),yy+1,1,3,"#8a1a0a");R(g,x+l,yy+4,1,1,"#c8301a")}})(at.chili,10);
+  // garlic braid
+  (function(x,y){R(g,x+1,y,2,4,"#c8a85a");for(let k=0;k<3;k++){const yy=y+4+k*4,l=k%2?-2:1;R(g,x+l,yy,4,4,"#e8dcc0");R(g,x+l,yy+3,4,1,"#b8a888");R(g,x+l+1,yy,2,1,"#fff1d6")}R(g,x+1,y+16,2,2,"#c8a85a")})(at.garlic,10);
+  // lavender bunch (dusty mauve flower spikes)
+  (function(x,y){tie(x+3,y);for(let i=0;i<7;i++){const px=x+i-0,len=8+(i%3)*2;R(g,px,y+3,1,3,"#6a7a3a");R(g,px,y+6,1,len-3,i%2?"#a8607a":"#8a4a6a");R(g,px,y+6+len-3,1,1,"#c8809a")}})(at.lavender,10);
+  // dried marigolds, heads down
+  (function(x,y){tie(x+3,y);for(let i=0;i<3;i++){const px=x+i*3;R(g,px+1,y+3,1,5+i%2,"#6a7a3a");const cy=y+8+i%2*2;R(g,px-0,cy,4,3,"#e8962a");R(g,px+1,cy+1,2,2,"#ffd24a");R(g,px,cy,1,1,"#c8601a")}})(at.marigold,10);
+  // wheat sheaf
+  (function(x,y){tie(x+3,y);for(let i=0;i<6;i++){const px=x+i,len=9+(i%2)*2;R(g,px,y+3,1,len,"#c8a03a");R(g,px,y+3+len-4,1,4,"#e8c060");R(g,px,y+3+len,1,2,"#a88020")}})(at.wheat,10);
+  return cv};
+const HERBS=herbLayer([78,92],{sage:84,marigold:96,garlic:113,wheat:128,chili:142,lavender:154}),
+      HERBSNARROW=herbLayer([36,126],{sage:39,marigold:59,garlic:80,wheat:101,chili:126,lavender:148});
+// window cross, sill and curtains, drawn over the fireflies
+const WINFRONT=(()=>{const cv=document.createElement("canvas");cv.width=W;cv.height=H;const g=cv.getContext("2d");const wx=172,wy=20,ww=40,wh=44;
+  // window cross + sill
+  R(g,wx+ww/2-1,wy,2,wh,"#24130a");R(g,wx,wy+wh/2-1,ww,2,"#24130a");
+  R(g,wx-5,wy+wh+3,ww+10,3,"#5a3822");R(g,wx-5,wy+wh+6,ww+10,1,"#22130b");
+  // curtains: two panels tied back, joined across the top by a scalloped valance
+  const CUR="#8a2a1a",CURd="#6a1f14",CURl="#aa3a22";
+  for(let y=0;y<wh+4;y++){const o=Math.round(1.5*Math.sin(y/4)),flare=y>26?Math.min(3,(y-26)>>2):0,nar=(y>18&&y<28)?2:0;
+    const lw=8+o+flare-nar,rw=8+o+flare-nar;
+    R(g,wx-5,wy-3+y,lw,1,CUR);R(g,wx+ww+5-rw,wy-3+y,rw,1,CUR);
+    R(g,wx-5,wy-3+y,1,1,CURl);R(g,wx+ww+4,wy-3+y,1,1,CURd);
+    if(y%4===1){R(g,wx-3,wy-3+y,1,1,CURd);R(g,wx+ww+1,wy-3+y,1,1,CURd)}}
+  // tiebacks
+  R(g,wx-5,wy+22,7,2,"#e8c060");R(g,wx+ww-2,wy+22,7,2,"#e8c060");
+  // valance across the top, scalloped lower edge
+  for(let x=-5;x<ww+5;x++){const d=4+Math.round(2*Math.abs(Math.sin((x+5)*Math.PI/8)));R(g,wx+x,wy-3,1,d,CUR);R(g,wx+x,wy-3,1,1,CURl);R(g,wx+x,wy-3+d-1,1,1,CURd)}
+  R(g,wx-7,wy-6,ww+14,3,"#3a2214");R(g,wx-8,wy-6,2,3,"#c8a040");R(g,wx+ww+6,wy-6,2,3,"#c8a040");
+  return cv})();
+// fireflies wander slowly on their own loops and pulse: [x,y,range x,range y,speed,phase] relative to the window
+const FLIES=[[13,28,5,3,.31,0],[22,27,7,4,.23,2.1],[17,37,6,3,.27,4.4],[28,25,4,5,.19,1.3],[26,38,6,3,.35,5.2],[12,35,3,4,.22,3.3]];
+function fireflies(sec){
+  for(const [fx,fy,ax,ay,v,ph] of FLIES){
+    const x=172+Math.round(fx+ax*(.7*Math.sin(sec*v+ph)+.3*Math.sin(sec*v*2.7+ph*3))),
+          y=20+Math.round(fy+ay*(.7*Math.cos(sec*v*1.3+ph*2)+.3*Math.sin(sec*v*3.1+ph))),
+          glow=.5+.5*Math.sin(sec*(1.1+v*3)+ph*4);
+    if(glow>.55){sc.globalAlpha=(glow-.55)*.8;R(sc,x-1,y,3,1,"#e4f070");R(sc,x,y-1,1,3,"#e4f070")}
+    sc.globalAlpha=.35+.65*glow;R(sc,x,y,1,1,"#eef880");sc.globalAlpha=1}
+}
 // witch (procedural; her arms and spoon are drawn separately, over the pot)
 function drawWitch(c,x,y){
   const f=(a,b,w,h,col)=>R(c,x+a,y+b,w,h,col);
@@ -384,7 +397,7 @@ function twinkle(sec,slot,every,life,at){ // at(r1,r2) -> [x,y,maxSize]
 }
 var burstCol="#ffb347";
 function drawScene(){
-  sc.drawImage(bg,0,0);tickEv(slow());
+  sc.drawImage(bg,0,0);sc.drawImage(narrow.matches?HERBSNARROW:HERBS,0,0);tickEv(slow());
   const lvl=guesses.length, sec=slow();
   // stars (window at 172,20) - steady dim dots, twinkling one by one in their slot
   const sp=prog('stars');
@@ -393,6 +406,7 @@ function drawScene(){
     R(sc,X,Y,1,1,tw>.25?"#ffffff":"#d8c8b0");
     if(tw>.4){R(sc,X-1,Y,3,1,"#fff1d6");R(sc,X,Y-1,1,3,"#fff1d6")}
     if(tw>.8){R(sc,X-2,Y,1,1,"#ffb347");R(sc,X+2,Y,1,1,"#ffb347")}});
+  fireflies(sec);sc.drawImage(WINFRONT,0,0);
   // jars on top shelf (slots)
   slots.forEach((p,i)=>{jar(sc,p.x,p.y,guesses[i]?guesses[i].col:jarCols[i],i<lvl);
     if(guesses[i]&&guesses[i].col===LEGEND)twinkle(sec,90+i,1.7,.7,(a,b)=>[p.x+1+Math.floor(a*5),p.y+3+Math.floor(b*5),2])});
