@@ -41,6 +41,7 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
 .note{background:var(--panel);border:4px solid #7a4a22;padding:8px 10px}
 .small a{color:var(--green)}.small a:hover{color:var(--gold)}
 .brief{display:none}
+#past summary{display:none}
 #how{margin-bottom:13px}#how summary{cursor:pointer}#how[open] summary{margin-bottom:6px}
 @media (max-width:860px){
   /* phones: title strip, the whole cabin scene, then the answer field and the graph */
@@ -55,6 +56,7 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
   #left .box,#right .box{margin-top:8px}#right{padding-bottom:16px!important}
   .sub{font-size:13px}
   #again{width:100%}
+  #past summary{display:list-item;cursor:pointer;color:var(--dim);font-size:14px;padding:4px 0}#past.none{display:none}
   .long{display:none!important}.brief{display:block!important}
 }
 /* upright phones: the cabin sits behind the answer window, with the graph right after it */
@@ -68,6 +70,11 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
   #ui::before{content:"";position:absolute;z-index:-1;inset:calc(var(--bar) + 135*var(--u)) 0 0;background:var(--floor) calc(-33*var(--u)) calc(-7*var(--u))/calc(36*var(--u)) calc(12*var(--u));image-rendering:pixelated}
   #left .box{margin-top:0}
   #ui>#right{padding:0 12px 16px}
+  /* while typing, the answer box rides just above the keyboard so the page never has to scroll away from the cabin */
+  body.typing #ui>#left{padding-top:var(--lift)}
+  body.typing #left .sub,body.typing #left .msg:empty{display:none}
+  body.typing #left .box{display:flex;flex-direction:column}body.typing #left .msg{order:-1}
+  body.typing #sugg{top:auto;bottom:100%}
 }
 /* opening: black but for the logo and version, then the cabin fades up with the sound */
 #veil{position:fixed;inset:0;background:#000;z-index:8;opacity:0;pointer-events:none;transition:opacity 3.5s ease-in-out}
@@ -78,15 +85,15 @@ body.dark #veil{opacity:1;pointer-events:auto}body.dark #snd{opacity:0!important
 <div id="ui">
 <div id="veil"></div>
 <div id="top">
- <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.3.5<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
+ <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v1.3.6<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
  <div id="cats"></div>
 </div>
 <section id="left">
  <div class="box">
   <p class="sub" id="sub"></p>
-  <form id="f" autocomplete="off"><input id="q" placeholder="Name a country…" autofocus><button>Brew</button><div id="sugg"></div></form>
+  <form id="f" autocomplete="off"><input id="q" placeholder="Name a country…"><button>Brew</button><div id="sugg"></div></form>
   <div class="msg" id="msg"></div>
-  <div id="log"></div>
+  <details id="past" open><summary></summary><div id="log"></div></details>
   <div class="total" id="total"></div>
  </div>
  <button id="again" style="display:none">Brew again</button>
@@ -122,7 +129,7 @@ function setCat(key){
 var guesses=[], used=new Set(), t=0;
 const $=id=>document.getElementById(id), sc=$("scene").getContext("2d"), hc=$("hist").getContext("2d");
 // score explanation: always shown on desktop, a dropdown on phones
-const narrow=matchMedia("(max-width:860px)");
+const narrow=matchMedia("(max-width:860px)"),phone=matchMedia("(max-width:860px) and (orientation:portrait)");
 // floorboard tile, so the cabin floor carries on below the scene on phones (same pattern as buildBG)
 {const f=document.createElement("canvas");f.width=36;f.height=12;const c=f.getContext("2d"),r=(x,y,w,h,k)=>{c.fillStyle=k;c.fillRect(x,y,w,h)};
  r(0,0,36,12,"#5a3a20");r(0,0,36,1,"#2e1b0e");r(0,6,36,1,"#2e1b0e");r(24,0,1,6,"#2e1b0e");r(6,6,1,6,"#2e1b0e");
@@ -582,6 +589,7 @@ function drawHist(){
 }
 function render(){
   $("log").innerHTML=guesses.map((g,i)=>`<div class="row"><span><span style="color:${g.col}">${i+1}.</span> ${g.name} <span class="small">(${links[g.i]} links)</span></span><span class="score" style="color:${g.col}">${g.s}</span></div>`).join("");
+  $("past").firstChild.textContent=`Your guesses (${guesses.length})`;$("past").classList.toggle("none",!guesses.length);
   const tot=guesses.reduce((a,g)=>a+g.s,0);
   $("total").textContent=guesses.length?`Potency: ${tot}`:"";
   drawHist();
@@ -591,12 +599,13 @@ function render(){
 function submit(txt){
   const key=norm(txt); if(!key)return;
   let i=aliasMap.get(key); const m=$("msg"); m.style.color="#ff7a5a";
-  if(i===undefined){m.textContent=`No such ${cat.noun} in the Wikipedia list.`;return}
-  if(used.has(i)){m.textContent="Already in the cauldron!";return}
+  if(i===undefined){m.textContent=`No such ${cat.noun} in the Wikipedia list.`;lift();return}
+  if(used.has(i)){m.textContent="Already in the cauldron!";lift();return}
   used.add(i); const s=score(i); const col=rarity(s); guesses.push({i,s,col,name:pages[i][0]}); burstCol=col; glowT=slow();burstUntil=slow()+5;
   m.style.color="#ffb347";m.textContent=`${pages[i][0]}: ${s}% of ${cat.label} are more famous.`;
   if(soundOn&&engine)engine.sploosh(audio.currentTime+.02);
   $("q").value="";hideS();render();
+  if(phone.matches){$("q").blur();scrollTo(0,0)} // put the keyboard away and show the cabin reacting
 }
 // autocomplete
 let sel=-1;
@@ -606,7 +615,7 @@ $("q").addEventListener("input",e=>{
   const hits=names.filter(n=>norm(n).startsWith(v)).slice(0,6);
   $("sugg").innerHTML=hits.map(n=>`<div>${n}</div>`).join("");$("sugg").style.display=hits.length?"block":"none";sel=-1;
 });
-$("sugg").addEventListener("mousedown",e=>{if(e.target.tagName==="DIV"){$("q").value=e.target.textContent;hideS();$("q").focus()}});
+$("sugg").addEventListener("mousedown",e=>{e.preventDefault();if(e.target.tagName==="DIV"){$("q").value=e.target.textContent;hideS();$("q").focus()}});
 $("q").addEventListener("keydown",e=>{
   const items=[...$("sugg").children];if(!items.length)return;
   if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();sel=(sel+(e.key==="ArrowDown"?1:-1)+items.length)%items.length;items.forEach((d,i)=>d.classList.toggle("on",i===sel))}
@@ -614,8 +623,27 @@ $("q").addEventListener("keydown",e=>{
   else if(e.key==="Enter"&&sel>=0){e.preventDefault();$("q").value=items[sel].textContent;hideS()}
 });
 $("f").addEventListener("submit",e=>{e.preventDefault();submit($("q").value)});
-$("again").onclick=()=>{setCat(cat.key);$("q").focus()};
-Object.keys(CATS).forEach(k=>{const b=document.createElement("button");b.dataset.k=k;b.type="button";b.textContent=CATS[k].title;b.style.marginRight="8px";b.onclick=()=>{setCat(k);$("q").focus()};$("cats").appendChild(b)});
+$("again").onclick=()=>{setCat(cat.key);ready()};
+// phones: no keyboard until the box is tapped
+function ready(){if(!narrow.matches)$("q").focus();else if(phone.matches)scrollTo(0,0)}
+// guess history: always showing on wide screens, a closed dropdown on phones
+const setPast=()=>{$("past").open=!narrow.matches};setPast();narrow.addEventListener("change",setPast);
+// phones: lift the answer box to sit just above the keyboard while typing
+const vv=window.visualViewport;
+function lift(){
+  if(!document.body.classList.contains("typing"))return;
+  const seen=vv?vv.height:innerHeight,room=seen<innerHeight*.8?seen:innerHeight*.5; // before the keyboard has opened, guess its size
+  const L=$("left"),box=L.querySelector(".box").getBoundingClientRect(),form=$("f").getBoundingClientRect();
+  const most=parseFloat(L.dataset.pad),top=L.getBoundingClientRect().top+scrollY;
+  L.style.setProperty("--lift",Math.max(60,Math.min(most,room-14-(form.bottom-box.top)-top))+"px");
+  if(scrollY)scrollTo(0,0);
+}
+$("q").addEventListener("focus",()=>{if(!phone.matches)return;const b=document.body.classList;
+  if(!b.contains("typing")){$("left").dataset.pad=parseFloat(getComputedStyle($("left")).paddingTop);b.add("typing")}lift()});
+$("q").addEventListener("blur",()=>setTimeout(()=>{if(document.activeElement!==$("q"))document.body.classList.remove("typing")},60));
+$("f").querySelector("button").addEventListener("mousedown",e=>e.preventDefault()); // keep the keyboard (and layout) still while Brew is pressed
+if(vv)["resize","scroll"].forEach(n=>vv.addEventListener(n,lift));
+Object.keys(CATS).forEach(k=>{const b=document.createElement("button");b.dataset.k=k;b.type="button";b.textContent=CATS[k].title;b.style.marginRight="8px";b.onclick=()=>{setCat(k);ready()};$("cats").appendChild(b)});
 // ---- background sound, synthesised with Web Audio: fire, cauldron, swamp ----
 function makeSound(ac){
   const out=ac.createGain(),comp=ac.createDynamicsCompressor();out.gain.value=.8;out.connect(comp);comp.connect(ac.destination);
@@ -693,7 +721,7 @@ const wake=e=>{if(!soundOn||(e.target.closest&&e.target.closest("#snd")))return;
 $("snd").addEventListener("click",()=>{if(soundOn&&(!audio||audio.state!=="running")){syncSound();return}soundOn=!soundOn;try{localStorage.setItem("wikin-sound",soundOn?"on":"off")}catch(e){}syncSound()});
 document.addEventListener("visibilitychange",()=>{if(audio)syncSound()});
 showSound();
-setCat(Object.keys(CATS)[0]);drawScene();
+setCat(Object.keys(CATS)[0]);ready();drawScene();
 // opening: a moment of black, then picture and sound fade up together with no press needed.
 // Browsers may refuse sound on a page nobody has touched; then it fades in at the first click, tap or key instead.
 const begin=()=>{if(document.hidden){document.addEventListener("visibilitychange",begin,{once:true});return}
