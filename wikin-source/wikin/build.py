@@ -24,9 +24,19 @@ def load_cat(path, col, title, plural, label, noun, ph, extra_alias=None):
 c = load_cat("../countries/countries_inlinks.csv","raw_inlinks","Countries","countries","countries","country","a country",
      {"USA":"United States","America":"United States","UK":"United Kingdom","Britain":"United Kingdom","England":"United Kingdom","Holland":"Netherlands","Burma":"Myanmar","Czechia":"Czech Republic","Swaziland":"Eswatini","East Timor":"Timor-Leste","UAE":"United Arab Emirates","Congo":"Republic of the Congo","DRC":"Democratic Republic of the Congo","Cote d'Ivoire":"Ivory Coast","Macedonia":"North Macedonia","Turkiye":"Turkey","Vatican":"Vatican City"})
 if c: data["countries"] = {**c, "list":"List_of_sovereign_states"}  # the Wikipedia page each category was taken from
+P = load_cat("../presidents/presidents_inlinks.csv","raw_inlinks","US Presidents","US presidents","US presidents","US president","a US president",
+     {**{n.split()[-1]: n for n in json.load(open("../presidents/names.json")) if n.split()[-1] not in ("Adams","Harrison","Johnson","Roosevelt","Bush","Buren")},
+      "Van Buren":"Martin Van Buren","Quincy Adams":"John Quincy Adams","JQA":"John Quincy Adams","William Harrison":"William Henry Harrison","James Polk":"James K. Polk","Ulysses Grant":"Ulysses S. Grant",
+      "Rutherford Hayes":"Rutherford B. Hayes","James Garfield":"James A. Garfield","Chester Arthur":"Chester A. Arthur","Teddy Roosevelt":"Theodore Roosevelt","TR":"Theodore Roosevelt","William Taft":"William Howard Taft",
+      "Warren Harding":"Warren G. Harding","FDR":"Franklin D. Roosevelt","Franklin Roosevelt":"Franklin D. Roosevelt","Franklin Delano Roosevelt":"Franklin D. Roosevelt","Harry Truman":"Harry S. Truman",
+      "Dwight Eisenhower":"Dwight D. Eisenhower","Ike":"Dwight D. Eisenhower","JFK":"John F. Kennedy","John Kennedy":"John F. Kennedy","John Fitzgerald Kennedy":"John F. Kennedy","LBJ":"Lyndon B. Johnson","Lyndon Johnson":"Lyndon B. Johnson",
+      "Richard M. Nixon":"Richard Nixon","Gerald R. Ford":"Gerald Ford","George Bush Sr.":"George H. W. Bush","George Herbert Walker Bush":"George H. W. Bush","George Walker Bush":"George W. Bush","Dubya":"George W. Bush",
+      "William Jefferson Clinton":"Bill Clinton","Joseph Biden":"Joe Biden","Joseph R. Biden":"Joe Biden","Donald J. Trump":"Donald Trump"})
+if P: data["presidents"] = {**P, "list":"List_of_presidents_of_the_United_States", "which":{"adams":"John Adams or John Quincy Adams","harrison":"William Henry Harrison or Benjamin Harrison",
+     "johnson":"Andrew Johnson or Lyndon B. Johnson","roosevelt":"Theodore Roosevelt or Franklin D. Roosevelt","bush":"George H. W. Bush or George W. Bush","georgebush":"George H. W. Bush or George W. Bush"}}
 i = load_cat("../islands/islands_inlinks.csv","raw_inlinks","Islands","islands","islands","island","an island")
 if i: data["islands"] = {**i, "list":"List_of_islands_by_area"}
-data = {k: data[k] for k in ("countries", "dinosaurs", "islands") if k in data}  # tab order; the first is the landing page
+data = {k: data[k] for k in ("countries", "presidents", "dinosaurs", "islands") if k in data}  # tab order; the first is the landing page
 html = open("template.html").read().replace("/*FONT*/", open("libertinus700.b64").read()).replace("/*SPLOSH*/", open("splosh.b64").read().strip()).replace("/*FROG*/", open("frog.b64").read().strip()).replace("/*VERSION*/", open("VERSION").read().strip()).replace("/*DATA*/null", json.dumps(data, separators=(",", ":")))
 open("wikin.html", "w").write(html)
 print(len(pages), "pages", len(aliases), "aliases")

@@ -40,6 +40,10 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
 .small{color:var(--dim);font-size:13px}
 .note{background:var(--panel);border:4px solid #7a4a22;padding:8px 10px}
 .small a{color:var(--green)}.small a:hover{color:var(--gold)}
+/* topic dropdown, drawn like the buttons with a pixel arrow */
+#cats{appearance:none;-webkit-appearance:none;font:inherit;text-transform:uppercase;color:#2a1206;border:0;border-radius:0;cursor:pointer;padding:10px 40px 10px 16px;box-shadow:0 4px 0 #a8641a;
+  background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 4' shape-rendering='crispEdges'%3E%3Cpath fill='%232a1206' d='M0 0h7v1H0zM1 1h5v1H1zM2 2h3v1H2zM3 3h1v1H3z'/%3E%3C/svg%3E") no-repeat right 14px center/14px 8px}
+#cats:focus-visible{outline:3px solid var(--ink);outline-offset:2px}#cats option{background:#1a0d06;color:var(--ink);text-transform:none}
 .brief{display:none}
 #past summary{display:none}
 #how{margin-bottom:13px}#how summary{cursor:pointer}#how[open] summary{margin-bottom:6px}
@@ -49,7 +53,7 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #a8641a}
   #ui{display:contents}
   #top{order:0;position:static;justify-content:space-between;gap:10px;padding:6px 10px 8px}
   #top h1{font-size:23px;line-height:1;text-shadow:3px 3px 0 #6b2a0a}#ver{font-size:10px;margin-left:3px}
-  #cats{display:flex;gap:6px}#cats button{font-size:12px;padding:8px 9px;margin:0!important}
+  #cats{font-size:16px;padding:6px 34px 6px 12px;background-position:right 11px center;line-height:1.2}
   #scene{order:1;position:static;align-self:center;width:min(100vw,106vh);height:auto;aspect-ratio:16/9;flex:none}
   #left{order:2}#right{order:3}
   #ui>section{width:auto;align-self:stretch;padding:0 10px}
@@ -86,7 +90,7 @@ body.dark #veil{opacity:1;pointer-events:auto}body.dark #snd{opacity:0!important
 <div id="veil"></div>
 <div id="top">
  <div id="name"><h1><span class="w"><span class="bigw">W</span>ikin</span></h1><div id="ver">v/*VERSION*/<button id="snd" type="button" aria-label="Sound"><svg viewBox="0 0 11 9" width="16" height="13" shape-rendering="crispEdges" fill="currentColor"><path d="M0 3h2v3H0zM2 2h1v5H2zM3 1h1v7H3zM4 0h1v9H4z"/><path class="on" d="M6 3h1v3H6zM8 2h1v5H8zM10 1h1v7h-1z"/><path class="off" d="M6 3h1v1H6zM7 4h1v1H7zM8 5h1v1H8zM8 3h1v1H8zM6 5h1v1H6z"/></svg></button></div></div>
- <div id="cats"></div>
+ <select id="cats" aria-label="Topic"></select>
 </div>
 <section id="left">
  <div class="box">
@@ -108,22 +112,27 @@ body.dark #veil{opacity:1;pointer-events:auto}body.dark #snd{opacity:0!important
 const CATS=/*DATA*/null, ROUNDS=5;
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]/g,"");
 let cat,pages,links,N,aliasMap,sorted,NB=40,maxL,minL,counts,names;
+const along=x=>Math.max(0,Math.min(1,(Math.log10(Math.max(x,1))-minL)/(maxL-minL))); // position on the graph's log axis, 0..1
 const bin=x=>Math.max(0,Math.min(NB-1,Math.floor((Math.log10(Math.max(x,1))-minL)/(maxL-minL)*NB)));
 function score(i){ // % of items strictly more linked than this one (ties split)
   const x=links[i]; let lo=0,hi=N; while(lo<hi){const m=(lo+hi)>>1; sorted[m]<x?lo=m+1:hi=m}
   let h=lo; while(h<N&&sorted[h]===x)h++;
   const more=N-h, tie=h-lo; return Math.round(100*(more+tie/2)/N);
 }
+// axis labels: powers of ten, plus the 2s and 5s between them when the range is too narrow for that
+function axisMarks(){const lo=Math.pow(10,minL)*.9,top=Math.max(...links),all=(k,hi)=>[0,1,2,3,4,5].flatMap(p=>k.map(m=>m*Math.pow(10,p))).filter(v=>v>=lo&&v<=hi);
+  const tens=all([1],top*1.5);return tens.length>2?tens:all([1,2,5],top*1.02)}
 function setCat(key){
   cat=CATS[key];cat.key=key;pages=cat.pages;links=pages.map(p=>p[1]);N=pages.length;
   aliasMap=new Map(cat.aliases.map(([n,i])=>[norm(n),i]));names=cat.aliases.map(a=>a[0]);
   sorted=[...links].sort((a,b)=>a-b);maxL=Math.log10(Math.max(...links)+1);minL=Math.max(0,Math.log10(Math.max(1,Math.min(...links)))-0.15);
-  counts=new Array(NB).fill(0);links.forEach(x=>counts[bin(x)]++);
+  // as many bars as possible up to 40, but few enough that the tallest holds at least 5
+  for(NB=40;NB>1;NB--){counts=new Array(NB).fill(0);links.forEach(x=>counts[bin(x)]++);if(Math.max(...counts)>=5)break}
   $("sub").innerHTML=`Brew <b>5 ${cat.plural}</b>. The more obscure, the more potent the potion.`;
   $("histcap").innerHTML=`Where your reagents fall among <a href="https://en.wikipedia.org/wiki/${cat.list}" target="_blank" rel="noopener">all ${cat.label}</a> on Wikipedia (more obscure on the left):`;
   $("catnoun").textContent=cat.label;$("catnote").textContent=cat.note;$("q").placeholder=`Name ${cat.ph}…`;
-  $("ticks").innerHTML="";[1,10,100,1000,10000,100000].filter(v=>v<=Math.max(...links)*1.5&&v>=Math.pow(10,minL)*0.9).forEach(v=>{const d=document.createElement("div");d.textContent=v>=1e6?(v/1e6)+"M":v>=1000?(v/1000)+"k":v;d.style.cssText=`position:absolute;transform:translateX(-50%);left:${(16+bin(v)*3+1)/160*100}%`;$("ticks").appendChild(d)});
-  document.querySelectorAll("#cats button").forEach(b=>b.style.opacity=b.dataset.k===key?1:.45);
+  $("ticks").innerHTML="";axisMarks().forEach(v=>{const d=document.createElement("div");d.textContent=v>=1e6?(v/1e6)+"M":v>=1000?(v/1000)+"k":v;d.style.cssText=`position:absolute;transform:translateX(-50%);left:${(16.5+along(v)*119)/160*100}%`;$("ticks").appendChild(d)});
+  $("cats").value=key;
   guesses=[];used=new Set();$("msg").textContent="";$("q").disabled=false;hideS();render();
 }
 var guesses=[], used=new Set(), t=0;
@@ -574,11 +583,11 @@ function drawScene(){
 }
 const DIG={1:[".#.","##.",".#.",".#.","###"],2:["##.","..#",".#.","#..","###"],3:["##.","..#",".#.","..#","##."],4:["#.#","#.#","###","..#","..#"],5:["###","#..","##.","..#","##."]};
 function drawHist(){
-  const K=4,h=hc,W=160*K,H=64*K,base=54*K,top=4*K,mx=Math.max(...counts),bw=3*K;
+  const K=4,h=hc,W=160*K,H=64*K,base=54*K,top=4*K,mx=Math.max(...counts),bw=120*K/NB,edge=i=>16*K+Math.round(i*bw);
   h.fillStyle="#1a0d06";h.fillRect(0,0,W,H);
-  counts.forEach((c,i)=>{const bh=Math.round(c/mx*(base-top-6*K));h.fillStyle="#7a4a22";h.fillRect(16*K+i*bw,base-bh,bw-K,bh)});
-  h.fillStyle="#d9b88a";h.fillRect(16*K,base,NB*bw,K);
-  [1,10,100,1000].forEach(v=>{h.fillStyle="#d9b88a";h.fillRect(16*K+bin(v)*bw,base+K,K,2*K)});
+  counts.forEach((c,i)=>{const bh=Math.round(c/mx*(base-top-6*K));h.fillStyle="#7a4a22";h.fillRect(edge(i),base-bh,edge(i+1)-edge(i)-K,bh)});
+  h.fillStyle="#d9b88a";h.fillRect(16*K,base,120*K,K);
+  axisMarks().forEach(v=>{h.fillStyle="#d9b88a";h.fillRect(16*K+Math.round(along(v)*119*K),base+K,K,2*K)});
   // vertical line for each guess, then its number badge on top
   guesses.forEach((g,gi)=>{const x=16*K+bin(links[g.i])*bw+Math.round((bw-K)/2)+K/2;
     h.fillStyle=g.col;h.globalAlpha=gi===guesses.length-1?1:.8;h.fillRect(x-1.5,top+6,3,base-top-6);h.globalAlpha=1});
@@ -601,6 +610,7 @@ function render(){
 function submit(txt){
   const key=norm(txt); if(!key)return;
   let i=aliasMap.get(key); const m=$("msg"); m.style.color="#ff7a5a";
+  if(cat.which&&cat.which[key]){m.textContent=`Which one: ${cat.which[key]}?`;lift();return} // a surname shared by several
   if(i===undefined){m.textContent=`No such ${cat.noun} in the Wikipedia list.`;lift();return}
   if(used.has(i)){m.textContent="Already in the cauldron!";lift();return}
   used.add(i); const s=score(i); const col=rarity(s); guesses.push({i,s,col,name:pages[i][0]}); burstCol=col; glowT=slow();burstUntil=slow()+5;
@@ -645,7 +655,8 @@ $("q").addEventListener("focus",()=>{if(!phone.matches)return;const b=document.b
 $("q").addEventListener("blur",()=>setTimeout(()=>{if(document.activeElement!==$("q"))document.body.classList.remove("typing")},60));
 $("f").querySelector("button").addEventListener("mousedown",e=>e.preventDefault()); // keep the keyboard (and layout) still while Brew is pressed
 if(vv)["resize","scroll"].forEach(n=>vv.addEventListener(n,lift));
-Object.keys(CATS).forEach(k=>{const b=document.createElement("button");b.dataset.k=k;b.type="button";b.textContent=CATS[k].title;b.style.marginRight="8px";b.onclick=()=>{setCat(k);ready()};$("cats").appendChild(b)});
+Object.keys(CATS).forEach(k=>$("cats").add(new Option(CATS[k].title,k)));
+$("cats").addEventListener("change",e=>{setCat(e.target.value);ready()});
 // ---- background sound, synthesised with Web Audio: fire, cauldron, swamp ----
 function makeSound(ac){
   const out=ac.createGain(),comp=ac.createDynamicsCompressor();out.gain.value=.8;out.connect(comp);comp.connect(ac.destination);
