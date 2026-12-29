@@ -36,7 +36,7 @@ if P: data["presidents"] = {**P, "list":"List_of_presidents_of_the_United_States
      "johnson":"Andrew Johnson or Lyndon B. Johnson","roosevelt":"Theodore Roosevelt or Franklin D. Roosevelt","bush":"George H. W. Bush or George W. Bush","georgebush":"George H. W. Bush or George W. Bush"}}
 i = load_cat("../islands/islands_inlinks.csv","raw_inlinks","Islands","islands","islands","island","an island")
 if i: data["islands"] = {**i, "list":"List_of_islands_by_area"}
-data = {k: data[k] for k in ("countries", "presidents", "dinosaurs", "islands") if k in data}  # tab order; the first is the landing page
+data = {k: data[k] for k in ("presidents", "countries", "dinosaurs", "islands") if k in data}  # dropdown order, newest first: put each new category at the front, since the first is the landing page
 html = open("template.html").read().replace("/*FONT*/", open("libertinus700.b64").read()).replace("/*SPLOSH*/", open("splosh.b64").read().strip()).replace("/*FROG*/", open("frog.b64").read().strip()).replace("/*WOLF*/", open("wolf.b64").read().strip()).replace("/*ICON*/", __import__("base64").b64encode(open("icon.png","rb").read()).decode()).replace("/*VERSION*/", open("VERSION").read().strip()).replace("/*DATA*/null", json.dumps(data, separators=(",", ":")))
 open("wikin.html", "w").write(html)
 print(len(pages), "pages", len(aliases), "aliases")
